@@ -1,0 +1,13 @@
+name: test-wahapedia
+on:
+  push:
+    branches: [claude/project-thread-z2u76t]
+  workflow_dispatch:
+jobs:
+  probe:
+    runs-on: ubuntu-latest
+    steps:
+      - run: |
+          for u in https://wahapedia.ru/aos4/factions/skaven/ https://wahapedia.ru/aos4/factions/ https://www.warhammer-community.com/en-gb/downloads/warhammer-age-of-sigmar/; do
+            echo "$u -> $(curl -s -o /dev/null -w '%{http_code} %{size_download}' -A 'Mozilla/5.0' "$u")"
+          done
