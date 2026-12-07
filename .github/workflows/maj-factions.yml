@@ -10,9 +10,6 @@ on:
         required: false
         default: ''
 
-  push:
-    branches: [claude/project-thread-z2u76t]   # TEMPORAIRE : essai, à retirer avant fusion
-
 permissions:
   contents: write
   pull-requests: write
@@ -27,7 +24,7 @@ jobs:
         with: { node-version: 20 }
       - name: Lire Wahapedia et comparer au catalogue
         id: run
-        run: node tools/factions-update/update.mjs --report "$RUNNER_TEMP/rapport.md" ${{ github.event.inputs.factions && format('--factions {0}', github.event.inputs.factions) || (github.event_name == 'push' && '--factions soulblight-gravelords,kruleboyz,stormcast-eternals,slaves-to-darkness,seraphon,skaven' || '') }}
+        run: node tools/factions-update/update.mjs --report "$RUNNER_TEMP/rapport.md" ${{ github.event.inputs.factions && format('--factions {0}', github.event.inputs.factions) || '' }}
       - name: Ouvrir une PR si quelque chose a changé
         if: steps.run.outputs.findings == 'true' && github.ref == 'refs/heads/main'
         env:
