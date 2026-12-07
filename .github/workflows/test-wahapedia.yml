@@ -8,6 +8,9 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - run: |
-          for u in https://wahapedia.ru/aos4/factions/skaven/ https://wahapedia.ru/aos4/factions/ https://www.warhammer-community.com/en-gb/downloads/warhammer-age-of-sigmar/; do
-            echo "$u -> $(curl -s -o /dev/null -w '%{http_code} %{size_download}' -A 'Mozilla/5.0' "$u")"
-          done
+          mkdir out
+          curl -s -A 'Mozilla/5.0' https://wahapedia.ru/aos4/factions/skaven/ -o out/skaven.html
+          curl -s -A 'Mozilla/5.0' https://wahapedia.ru/aos4/factions/daughters-of-khaine/ -o out/dok.html
+          curl -s -A 'Mozilla/5.0' https://www.warhammer-community.com/en-gb/downloads/warhammer-age-of-sigmar/ -o out/gw.html
+      - uses: actions/upload-artifact@v4
+        with: {name: pages, path: out}
