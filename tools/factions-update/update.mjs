@@ -5,7 +5,7 @@
 import fs from 'node:fs';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
-import { unitLinks, parseUnit, compareUnit, buildIndex, normName, text } from './lib.mjs';
+import { unitLinks, parseUnit, compareUnit, buildIndex, normName, linkKey, text } from './lib.mjs';
 
 const arg = (k, d) => { const i = process.argv.indexOf('--' + k); return i < 0 ? d : (process.argv[i + 1]?.startsWith('--') || process.argv[i + 1] === undefined ? true : process.argv[i + 1]); };
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..', '..');
@@ -47,7 +47,7 @@ for (const slug of files) {
     for (const l of links) {
       const h = await get('https://wahapedia.ru' + l);
       const u = h && parseUnit(h);
-      if (u) pages.set(normName(u.name), { ...u, link: l });
+      if (u && !pages.has(linkKey(l))) pages.set(linkKey(l), { ...u, link: l });
     }
     const st = readJson(path.join(STATE, slug + '.json'), null);
     const known = new Set(data.units.map((u) => normName(u.name)));

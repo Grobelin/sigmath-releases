@@ -10,6 +10,9 @@ on:
         required: false
         default: ''
 
+  push:
+    branches: [claude/project-thread-z2u76t]   # TEMPORAIRE : essai, à retirer avant fusion
+
 permissions:
   contents: write
   pull-requests: write

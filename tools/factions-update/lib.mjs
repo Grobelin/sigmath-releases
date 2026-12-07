@@ -17,11 +17,12 @@ export function unitLinks(html, slug) {
 
 /** Extrait la fiche de bataille (hors Spearhead) d'une page d'unité. Renvoie null si ce n'est pas une unité. */
 export function parseUnit(html) {
-  const start = html.indexOf('class="AoS_profile"');
+  const start = html.search(/class="AoS_profile(?:_Ward)?"/);
   if (start < 0) return null;
   const head = html.slice(start, start + 600);
   const wounds = /class="wsWounds">([^<]*)</.exec(head)?.[1];
   const save = /class="wsSave">([^<]*)</.exec(head)?.[1];
+  const ward = /class="wsWard">([^<]*)</.exec(head)?.[1];
   const name = /wsHeaderIn">([^<]+)</.exec(html.slice(start))?.[1];
   if (!wounds || !name) return null;
   const tStart = html.indexOf('<table class="wTable"', start);
@@ -29,7 +30,7 @@ export function parseUnit(html) {
   const weapons = [];
   let kind = 'M';
   const tbl = tStart < 0 ? '' : html.slice(tStart, tEnd);
-  const re = /<tr class="dsColorBgST wsHeaderRow">([\s\S]*?)<\/tr>|<tr class="wsDataRow dsColorFrST">([\s\S]*?)<\/tr>/g;
+  const re = /<tr class="dsColorBg\w* wsHeaderRow">([\s\S]*?)<\/tr>|<tr class="wsDataRow dsColorFr\w*">([\s\S]*?)<\/tr>/g;
   for (const m of tbl.matchAll(re)) {
     if (m[1] !== undefined) { kind = /RANGED/.test(m[1]) ? 'R' : 'M'; continue; }
     const cells = [...m[2].matchAll(/<td class="([^"]*)"[^>]*>([\s\S]*?)<\/td>/g)];
@@ -40,7 +41,7 @@ export function parseUnit(html) {
     const [atk, hit, wnd, rnd, dmg] = stats;
     weapons.push({ kind, name: text(first), tags: text(rest.join(' ')), atk, hit, wnd, rnd, dmg });
   }
-  return { name: text(name), health: parseInt(wounds, 10), save: num(save), weapons };
+  return { name: text(name), health: parseInt(wounds, 10), save: num(save), ward: ward ? num(ward) : 0, weapons };
 }
 
 const CRIT = { auto: 'Crit (Auto-Blessure)', mortal: 'Crit (Mortelle)', '2hits': 'Crit (2 Touches)' };
@@ -57,6 +58,7 @@ export function compareUnit(unit, page) {
   };
   set(unit, 'health', page.health, 'Santé');
   set(unit.defense, 'save', page.save, 'Sauvegarde');
+  set(unit.defense, 'ward', page.ward, 'Ward');
   const byName = new Map(page.weapons.map((w) => [normName(w.name), w]));
   const seen = new Set();
   for (const w of unit.weapons) {
@@ -110,3 +112,6 @@ export function buildIndex(dir, today) {
   fs.writeFileSync(idxPath, JSON.stringify(index, null, 1) + '\n');
   return index;
 }
+
+/** Nom d'unité déduit de la fin du lien (le titre des pages de variantes montées est parfois celui de l'unité de base). */
+export const linkKey = (link) => normName(decodeURIComponent(link.split('/').pop()).replace(/-\d+$/, '').replace(/-/g, ' '));
