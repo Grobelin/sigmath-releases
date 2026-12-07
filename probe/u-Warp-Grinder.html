@@ -1,0 +1,1278 @@
+﻿<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<meta name="description" content="Wahapedia: Age of Sigmar 4th edition, Skaven — Warp-Grinder (unit characteristics, wargear options, wargear profiles, abilities, battle profile and keywords)." />
+<meta name="keywords" content="Wahapedia, Age of Sigmar 4th edition, CHAOS, SKAVEN, DAEMON, MASTERCLAN, ESHIN, VERMINUS, SKRYRE, MOULDER, PESTILENS, WAR MACHINE, CHAOS, SKAVEN, SKRYRE" />
+<style type="text/css">
+|#siteNav {min-height:96px;}
+</style>
+
+<script data-cfasync="false" src="https://cmp.gatekeeperconsent.com/min.js"></script>
+<script data-cfasync="false" src="https://the.gatekeeperconsent.com/cmp.min.js"></script>
+<script async src="//www.ezojs.com/ezoic/sa.min.js"></script>
+<script>
+	window.ezstandalone = window.ezstandalone || {};
+	ezstandalone.cmd = ezstandalone.cmd || [];
+</script>
+<script src="//ezoicanalytics.com/analytics.js"></script>
+<link rel="stylesheet" type="text/css" href="/aos4/css/fonts1.css">
+<link name="magnus_did_what" rel="stylesheet" href="/aos4/css/magnus_did_not1.css">
+<link rel="stylesheet" href="/aos4/css/main1.css">
+<link rel="stylesheet" href="/aos4/css/header1.css">
+<link rel="stylesheet" href="/aos4/css/profile1.css">
+<link rel="stylesheet" href="/aos4/css/noprint1.css">
+<link rel="icon" type="image/png" href="/aos4/img/favicon.png" />
+<link rel="stylesheet" type="text/css" href="/tooltipster/dist/css/tooltipster.bundle.min.css" />
+<link rel="manifest" href="/manifest_AoS.json">
+<link rel="apple-touch-icon" sizes="57x57" href="/img/web-app/wahapedia-icon-57.png">
+<link rel="apple-touch-icon" sizes="76x76" href="/img/web-app/wahapedia-icon-76.png">
+<link rel="apple-touch-icon" sizes="114x114" href="/img/web-app/wahapedia-icon-114.png">
+<link rel="apple-touch-icon" sizes="120x120" href="/img/web-app/wahapedia-icon-120.png">
+<link rel="apple-touch-icon" sizes="128x128" href="/img/web-app/wahapedia-icon-128.png">
+<link rel="apple-touch-icon" sizes="152x152" href="/img/web-app/wahapedia-icon-152.png">
+<link rel="apple-touch-icon" sizes="167x167" href="/img/web-app/wahapedia-icon-167.png">
+<link rel="apple-touch-icon" sizes="180x180" href="/img/web-app/wahapedia-icon-180.png">
+<link rel="apple-touch-icon" sizes="192x192" href="/img/web-app/wahapedia-icon-192.png">
+<script type="text/javascript" src="https://code.jquery.com/jquery-3.4.1.min.js"></script>
+<script type="text/javascript" src="/tooltipster/dist/js/tooltipster.bundle.min.js"></script>
+<script type="text/javascript" src="/tooltipster-scrollableTip/tooltipster-scrollableTip.min.js"></script>
+<script type="text/javascript" src="https://wahapedia.ru/scripts/jquery.cookie.js"></script><script>window.yaContextCb=window.yaContextCb||[]</script>
+<script src="https://yandex.ru/ads/system/context.js" async></script>
+
+<link rel="stylesheet" type="text/css" href="/tooltipster/dist/css/plugins/tooltipster/sideTip/themes/tooltipster-sideTip-noir.min.css" />
+<link rel="stylesheet" href="/aos4/css/tooltipster-noir1.css">
+<link href="/aos4/pagefind/pagefind-ui.css" rel="stylesheet">
+<script src="/aos4/pagefind-boot.js"></script>
+<script src="/aos4/pagefind/pagefind-ui.js"></script>
+<title>Warp-Grinder — Skaven [Age of Sigmar 4th edition]</title>
+<link rel="preload" href="/aos4/nav.html" as="fetch" crossorigin="anonymous">
+
+<script type="text/javascript">
+window._wahapediaNavHtml = null;
+window._wahapediaNavPromise = jQuery.get('/aos4/nav.html').done(function(html) {
+	window._wahapediaNavHtml = html;
+});
+</script>
+<script src="https://www.google.com/recaptcha/api.js?render=6LfARRUkAAAAAD0Li_kOGLUDH_77uo1aMO8YZsA4"></script>
+<script>   
+function closeLoginTooltip() {
+	$('.tooltipLogin.tooltipstered').each(function(){
+		try { $(this).tooltipster('close'); } catch (e) {}
+	});
+}
+function submitCaptcha(e) {
+	e.preventDefault();
+	var $form = $(e.currentTarget).closest('form');
+	if (!$form.length) {
+		$form = $(e.currentTarget).closest('.tooltipster-base').find('#disable-ads');
+	}
+	grecaptcha.ready(function() {
+		grecaptcha.execute('6LfARRUkAAAAAD0Li_kOGLUDH_77uo1aMO8YZsA4', {action: 'submit'}).then(function(token) {    
+			$form.find("#captcha-box").val(token);
+			if ($form.length) { $form[0].submit(); }
+		});
+	});
+}
+function loadErrors() {
+  if($(location).attr('hash') != ""){ return; }
+  let searchParams = new URLSearchParams(window.location.search);
+     if(searchParams.has('error')){
+         var $err = $('#error-login');
+         if ($err.length && !$err.text()) {
+             $err.append(document.createTextNode(searchParams.get('error')));
+             $err.show();
+         }
+     }
+     if(searchParams.has('message')){
+         var $msg = $('#email-sent');
+         if ($msg.length && !$msg.text()) {
+             $msg.append(document.createTextNode(searchParams.get('message')));
+             $msg.show();
+         }
+     }
+}
+
+$(document).on( 'click', '#btnCloseLogin', function(e) {
+  e.preventDefault();
+  e.stopPropagation();
+  closeLoginTooltip();
+});
+
+$(document).on( 'click', '#btnGetPin', function(e) {
+  $(".tooltipster-box #password-text-field").val("");
+  submitCaptcha(e);
+});
+
+$(document).on( 'click', '#btnDisableAds', function(e) {
+  submitCaptcha(e);
+});
+</script>
+<script type="text/javascript">
+function switchColorTheme(){
+		var userTheme = localStorage.ColorTheme;
+		if (userTheme == undefined) {userTheme = 'default'; localStorage.ColorTheme = userTheme};
+		if ((userTheme == 'dark') || (userTheme == 'light')) {
+			document.documentElement.setAttribute('data-theme', userTheme);}
+		else if (!window.matchMedia) {
+			document.documentElement.setAttribute('data-theme', 'light');}
+		else if (window.matchMedia('(prefers-color-scheme: dark)').matches) {
+				document.documentElement.setAttribute('data-theme', 'dark');}
+			else {
+				document.documentElement.setAttribute('data-theme', 'light');}
+   };
+	switchColorTheme();
+$(document).ready(function(){
+touchHover(); loadErrors(); $.get('https://wahapedia.ru/relog.php');
+window.syncUserSiteSettings = function() {
+	var data = localStorage.ShowFluff;
+	if (data == undefined) {data = 'true'; localStorage.ShowFluff = data};
+
+	var StrData; if (data == 'true') {StrData = true} else {StrData = false};
+	$('.ShowFluff').prop('checked', StrData);
+	ChangeShowFluff();
+
+	$(document).off('change.wahUsr', '.ShowFluff').on('change.wahUsr', '.ShowFluff', function () {
+      localStorage.ShowFluff = $(this).prop('checked') ? 'true' : 'false';
+	   ChangeShowFluff();
+   });
+
+	function ChangeShowFluff() {
+	if (localStorage.ShowFluff == 'true')
+		{$('.ShowFluff').css('display', '');}
+	else
+		{$('.ShowFluff').css('display', 'none');}
+	}
+	window.ChangeShowFAQErrata = function() {
+	if (localStorage.ShowFAQErrata == 'true')
+		{$('.faqErrataSpoiler, .faqErrataStrat').css('display', '');}
+	else
+		{$('.faqErrataSpoiler, .faqErrataStrat').css('display', 'none');}
+	};
+	var data = localStorage.ShowFAQErrata;
+	if (data == undefined) {data = 'true'; localStorage.ShowFAQErrata = data};
+
+	var StrData; if (data == 'true') {StrData = true} else {StrData = false};
+	$('.ShowFAQErrata').prop('checked', StrData);
+	window.ChangeShowFAQErrata();
+
+	$(document).off('change.wahUsr', '.ShowFAQErrata').on('change.wahUsr', '.ShowFAQErrata', function () {
+      localStorage.ShowFAQErrata = $(this).prop('checked') ? 'true' : 'false';
+	   window.ChangeShowFAQErrata();
+   });
+
+	var data = localStorage.ShowLegendaryDatasheets;
+	if (data == undefined) {data = 'false'; localStorage.ShowLegendaryDatasheets = data};
+
+	var StrData; if (data == 'true') {StrData = true} else {StrData = false};
+	$('.ShowLegendaryDatasheets').prop('checked', StrData);
+
+	$(document).off('change.wahUsr', '.ShowLegendaryDatasheets').on('change.wahUsr', '.ShowLegendaryDatasheets', function () {
+      localStorage.ShowLegendaryDatasheets = $(this).prop('checked') ? 'true' : 'false';
+	   FilterApply(false);
+   });
+	var data = localStorage.HideRarelyUsedRules;
+	if (data == undefined) {data = 'false'; localStorage.HideRarelyUsedRules = data};
+
+	var StrData; if (data == 'true') {StrData = true} else {StrData = false};
+	$('.HideRarelyUsedRules').prop('checked', StrData);
+
+	$(document).off('change.wahUsr', '.HideRarelyUsedRules').on('change.wahUsr', '.HideRarelyUsedRules', function () {
+      localStorage.HideRarelyUsedRules = $(this).prop('checked') ? 'true' : 'false';
+	   FilterApply(false);
+   });
+	var data = localStorage.ShowSpearheadRules;
+	if (data == undefined) {data = 'true'; localStorage.ShowSpearheadRules = data};
+
+	var StrData; if (data == 'true') {StrData = true} else {StrData = false};
+	$('.ShowSpearheadRules').prop('checked', StrData);
+
+	$(document).off('change.wahUsr', '.ShowSpearheadRules').on('change.wahUsr', '.ShowSpearheadRules', function () {
+      localStorage.ShowSpearheadRules = $(this).prop('checked') ? 'true' : 'false';
+	   FilterApply(false);
+   });
+	var data = localStorage.ShowPathToGlory;
+	if (data == undefined) {data = 'true'; localStorage.ShowPathToGlory = data};
+
+	var StrData; if (data == 'true') {StrData = true} else {StrData = false};
+	$('.ShowPathToGlory').prop('checked', StrData);
+
+	$(document).off('change.wahUsr', '.ShowPathToGlory').on('change.wahUsr', '.ShowPathToGlory', function () {
+      localStorage.ShowPathToGlory = $(this).prop('checked') ? 'true' : 'false';
+	   FilterApply(false);
+   });
+	var data = localStorage.ShowPitchedBattleProfile;
+	if (data == undefined) {data = 'true'; localStorage.ShowPitchedBattleProfile = data};
+
+	var StrData; if (data == 'true') {StrData = true} else {StrData = false};
+	$('.ShowPitchedBattleProfile').prop('checked', StrData);
+	ChangeShowPitchedBattleProfile();
+
+	$(document).off('change.wahUsr', '.ShowPitchedBattleProfile').on('change.wahUsr', '.ShowPitchedBattleProfile', function () {
+      localStorage.ShowPitchedBattleProfile = $(this).prop('checked') ? 'true' : 'false';
+	   ChangeShowPitchedBattleProfile();
+   });
+
+	function ChangeShowPitchedBattleProfile() {
+	if (localStorage.ShowPitchedBattleProfile == 'true')
+		{$('.ShowPitchedBattleProfile').css('display', '');}
+	else
+		{$('.ShowPitchedBattleProfile').css('display', 'none');}
+	}
+	var data = localStorage.ShowBaseSize;
+	if (data == undefined) {data = 'true'; localStorage.ShowBaseSize = data};
+
+	var StrData; if (data == 'true') {StrData = true} else {StrData = false};
+	$('.ShowBaseSize').prop('checked', StrData);
+	ChangeShowBaseSize();
+
+	$(document).off('change.wahUsr', '.ShowBaseSize').on('change.wahUsr', '.ShowBaseSize', function () {
+      localStorage.ShowBaseSize = $(this).prop('checked') ? 'true' : 'false';
+	   ChangeShowBaseSize();
+   });
+
+	function ChangeShowBaseSize() {
+	if (localStorage.ShowBaseSize == 'true')
+		{$('.ShowBaseSize').css('display', '');}
+	else
+		{$('.ShowBaseSize').css('display', 'none');}
+	}
+	var data = localStorage.ShowForgeWorldDatasheets;
+	if (data == undefined) {data = 'true'; localStorage.ShowForgeWorldDatasheets = data};
+
+	var StrData; if (data == 'true') {StrData = true} else {StrData = false};
+	$('.ShowForgeWorldDatasheets').prop('checked', StrData);
+
+	$(document).off('change.wahUsr', '.ShowForgeWorldDatasheets').on('change.wahUsr', '.ShowForgeWorldDatasheets', function () {
+      localStorage.ShowForgeWorldDatasheets = $(this).prop('checked') ? 'true' : 'false';
+	   FilterSelect(false);
+	   FilterApply(false);
+   });
+	$('.ColorTheme').prop('value', localStorage.ColorTheme);
+	$(document).off('change.wahUsr', '.ColorTheme').on('change.wahUsr', '.ColorTheme', function () {
+		localStorage.ColorTheme = $(this).prop('value');
+		switchColorTheme();
+	});
+};
+window.syncUserSiteSettings();
+
+	window.wahInitPagefind = function(){
+		var boot = window.wahPagefindBoot;
+		if (typeof PagefindUI === 'undefined') {
+			if (boot) {
+				boot.showWaiting();
+				boot.watch('/aos4/pagefind/', function(){ window.wahInitPagefind(); });
+			}
+			return;
+		}
+		if (boot) { boot.hideWaiting(); boot.stopWatch(); }
+		var desk = document.querySelector('#pagefind-search-desktop');
+		if (desk && !desk.getAttribute('data-wah-pf')) {
+			new PagefindUI({
+				element: '#pagefind-search-desktop',
+				bundlePath: '/aos4/pagefind/',
+				baseUrl: '/aos4/',
+				showImages: false,
+				showSubResults: true,
+				translations: { placeholder: 'Search this site...' },
+				processResult: function(result){
+				if (!result) { return result; }
+				var fixPath = function(u){
+					if (!u) { return u; }
+					var s = String(u), hash = '', i = s.indexOf('#');
+					if (i >= 0) { hash = s.slice(i); s = s.slice(0, i); }
+					s = s.replace(/\.html?$/i, '');
+					if (s && s.charAt(s.length - 1) !== '/') { s += '/'; }
+					return s + hash;
+				};
+				var leafTitle = function(url){
+					var path = String(url || '').split('#')[0].replace(/\/+$/, '');
+					var seg = path.split('/').pop() || '';
+					if (!seg) { return ''; }
+					return seg.replace(/[-_]+/g, ' ').replace(/\b[a-z]/g, function(c){ return c.toUpperCase(); });
+				};
+				var pageUrl = fixPath((result.meta && result.meta.url) || result.url || '');
+				if (pageUrl) {
+					result.url = pageUrl;
+					if (!result.meta) { result.meta = {}; }
+					result.meta.url = pageUrl;
+				}
+				if (result.meta) {
+					var cur = String(result.meta.title || '').trim();
+					var derived = leafTitle(pageUrl);
+					if (derived) {
+						if (!cur) { result.meta.title = derived; }
+						else if (cur.toLowerCase() !== derived.toLowerCase()) {
+							var parentSlug = cur.toLowerCase().replace(/\s+/g, '-');
+							var path = String(pageUrl || '').toLowerCase();
+							if (parentSlug && path.indexOf('/' + parentSlug + '/') >= 0 && !path.endsWith('/' + parentSlug + '/')) {
+								result.meta.title = derived;
+							}
+						}
+					}
+					if (result.meta.title) {
+						result.meta.title = String(result.meta.title).replace(/\s*\d+\s*DP\b/gi, '').replace(/\s+/g, ' ').trim();
+					}
+				}
+				if (result.sub_results && result.sub_results.length) {
+					for (var i = 0; i < result.sub_results.length; i++) {
+						var sr = result.sub_results[i];
+						if (!sr) { continue; }
+						if (sr.title) {
+							sr.title = String(sr.title).replace(/\s*\d+\s*DP\b/gi, '').replace(/\s+/g, ' ').trim();
+						}
+						if (!sr.url) { continue; }
+						var fixed = fixPath(sr.url);
+						var hashAt = fixed.indexOf('#');
+						if (hashAt < 0) { sr.url = pageUrl || fixed; }
+						else if (pageUrl) { sr.url = pageUrl + fixed.slice(hashAt); }
+						else { sr.url = fixed; }
+					}
+				}
+				return result;
+			}
+			});
+			desk.setAttribute('data-wah-pf', '1');
+		}
+		var mob = document.querySelector('#pagefind-search-mobile');
+		if (mob && !mob.getAttribute('data-wah-pf')) {
+			new PagefindUI({
+				element: '#pagefind-search-mobile',
+				bundlePath: '/aos4/pagefind/',
+				baseUrl: '/aos4/',
+				showImages: false,
+				showSubResults: true,
+				translations: { placeholder: 'Search this site...' },
+				processResult: function(result){
+				if (!result) { return result; }
+				var fixPath = function(u){
+					if (!u) { return u; }
+					var s = String(u), hash = '', i = s.indexOf('#');
+					if (i >= 0) { hash = s.slice(i); s = s.slice(0, i); }
+					s = s.replace(/\.html?$/i, '');
+					if (s && s.charAt(s.length - 1) !== '/') { s += '/'; }
+					return s + hash;
+				};
+				var leafTitle = function(url){
+					var path = String(url || '').split('#')[0].replace(/\/+$/, '');
+					var seg = path.split('/').pop() || '';
+					if (!seg) { return ''; }
+					return seg.replace(/[-_]+/g, ' ').replace(/\b[a-z]/g, function(c){ return c.toUpperCase(); });
+				};
+				var pageUrl = fixPath((result.meta && result.meta.url) || result.url || '');
+				if (pageUrl) {
+					result.url = pageUrl;
+					if (!result.meta) { result.meta = {}; }
+					result.meta.url = pageUrl;
+				}
+				if (result.meta) {
+					var cur = String(result.meta.title || '').trim();
+					var derived = leafTitle(pageUrl);
+					if (derived) {
+						if (!cur) { result.meta.title = derived; }
+						else if (cur.toLowerCase() !== derived.toLowerCase()) {
+							var parentSlug = cur.toLowerCase().replace(/\s+/g, '-');
+							var path = String(pageUrl || '').toLowerCase();
+							if (parentSlug && path.indexOf('/' + parentSlug + '/') >= 0 && !path.endsWith('/' + parentSlug + '/')) {
+								result.meta.title = derived;
+							}
+						}
+					}
+					if (result.meta.title) {
+						result.meta.title = String(result.meta.title).replace(/\s*\d+\s*DP\b/gi, '').replace(/\s+/g, ' ').trim();
+					}
+				}
+				if (result.sub_results && result.sub_results.length) {
+					for (var i = 0; i < result.sub_results.length; i++) {
+						var sr = result.sub_results[i];
+						if (!sr) { continue; }
+						if (sr.title) {
+							sr.title = String(sr.title).replace(/\s*\d+\s*DP\b/gi, '').replace(/\s+/g, ' ').trim();
+						}
+						if (!sr.url) { continue; }
+						var fixed = fixPath(sr.url);
+						var hashAt = fixed.indexOf('#');
+						if (hashAt < 0) { sr.url = pageUrl || fixed; }
+						else if (pageUrl) { sr.url = pageUrl + fixed.slice(hashAt); }
+						else { sr.url = fixed; }
+					}
+				}
+				return result;
+			}
+			});
+			mob.setAttribute('data-wah-pf', '1');
+		}
+	};
+	wahInitPagefind();
+
+
+
+window.wahUnlockFiltersPaint=function(){if(window._wahFiltersPainted)return;window._wahFiltersPainted=true;$('.DetFilterBlock').addClass('DetFilterReady');document.documentElement.classList.remove('wah-boot');};
+function FilterSelect(IsInit) {};
+function FilterApply(IsInit) {
+var clFlags = '';
+var comma = '';
+var clAllFlags = '.sLegendary, .sForgeWorld, .sShowPathToGlory, .sRarelyUsed, .sSpearhead';
+if (localStorage.ShowSpearheadRules == 'false') {clFlags = clFlags + comma + '.sSpearhead'; comma = ', ';};
+if (localStorage.HideRarelyUsedRules == 'true') {clFlags = clFlags + comma + '.sRarelyUsed'; comma = ', ';};
+if (localStorage.ShowLegendaryDatasheets == 'false') {clFlags = clFlags + comma + '.sLegendary'; comma = ', ';};
+if (localStorage.ShowPathToGlory == 'false') {clFlags = clFlags + comma + '.sShowPathToGlory'; comma = ', ';};
+if (localStorage.ShowForgeWorldDatasheets == 'false') {clFlags = clFlags + comma + '.sForgeWorld'; comma = ', ';};
+
+	$(clAllFlags).show();
+	$(clFlags).hide();
+if (typeof window.wahUnlockFiltersPaint === 'function') {window.wahUnlockFiltersPaint();}
+
+if ($('.datasheet').is(":hidden") && !((localStorage.HideRarelyUsedRules == 'true' && $('.datasheet').is('.sRarelyUsed')) || (localStorage.ShowSpearheadRules == 'false' && $('.datasheet').is('.sSpearhead')))) {$('.datasheet').show(); $('.selectionWarning').show()} else {$('.selectionWarning').hide()}
+UpdateTooltipster(IsInit);
+	if (typeof window.syncTooltipContent === 'function') {
+		window.syncTooltipContent();
+	}
+};
+if (!($('#siteNav').attr('data-armylist-file'))) {
+	FilterApply(true);
+}
+
+function UpdateTooltipster(IsInit) {
+	if (IsInit) { return; }
+	if (typeof window.syncTooltipContent === 'function') {
+		window.syncTooltipContent();
+	}
+};
+(function(){
+	window.wahTryInjectTooltips = function() {
+		if (window._wahTooltipsInjected) { return; }
+		if (!window._wahFiltersPainted && typeof FilterApply === 'function') { return; }
+		var html = window._wahapediaTooltipsHtml;
+		if (html == null) { return; }
+		window._wahTooltipsInjected = true;
+		var host = $('#wahTooltipsHost');
+		if (!host.length) {
+			$('body').append('<div id="wahTooltipsHost"></div>');
+			host = $('#wahTooltipsHost');
+		}
+		setTimeout(function() {
+			if (window.wahAoS) { window.wahAoS.detach('document/late'); }
+			host.html(html);
+			if (window.wahAoS) { window.wahAoS.attach(host[0], 'document/late'); }
+			if (typeof FilterApply === 'function') {
+				window._wahFilterScope = '#wahTooltipsHost';
+				FilterApply(false);
+			} else {
+				if (typeof UpdateTooltipster === 'function') { UpdateTooltipster(false); }
+				if (typeof window.syncTooltipContent === 'function') { window.syncTooltipContent(); }
+			}
+		}, 0);
+	};
+	var _unlock = window.wahUnlockFiltersPaint;
+	window.wahUnlockFiltersPaint = function() {
+		if (typeof _unlock === 'function') { _unlock(); }
+		window.wahTryInjectTooltips();
+	};
+	document.addEventListener('click', function(e) {
+		var a = e.target && e.target.closest ? e.target.closest('a[href]') : null;
+		if (!a) { return; }
+		var href = a.getAttribute('href') || '';
+		var hash = '';
+		if (href.charAt(0) === '#') { hash = href.slice(1); }
+		else {
+			var hi = href.indexOf('#');
+			if (hi < 0) { return; }
+			var path = href.slice(0, hi);
+			if (path && path !== location.pathname && href.indexOf(location.pathname) < 0) { return; }
+			hash = href.slice(hi + 1);
+		}
+		if (!hash) { return; }
+		try { hash = decodeURIComponent(hash); } catch (err) {}
+		var t = document.getElementById(hash) || document.getElementsByName(hash)[0];
+		if (!t) { return; }
+		t.style.contentVisibility = 'visible';
+		t.scrollIntoView();
+	}, true);
+})();
+function applyArmyListHtml(html) {
+	var siteNav = $('#siteNav');
+	var showDatasheetsTab = siteNav.attr('data-armylist-nav') !== '0';
+	var navAl = $('#navArmyList');
+	if (navAl.length && showDatasheetsTab) {
+		if (window.wahAoS) { window.wahAoS.detach('document/army-list'); }
+		navAl.html(html);
+		if (window.wahAoS) { window.wahAoS.attach(navAl[0], 'document/army-list'); }
+	}
+	var host = $('#tooltip_contentArmyList');
+	if (!host.length) {
+		$('body').append('<div class="tooltip_templates"><span id="tooltip_contentArmyList"></span></div>');
+		host = $('#tooltip_contentArmyList');
+	}
+	host.html(html);
+	var btn = $('#btnArmyList');
+	if (btn.length) {
+		btn.attr('data-tooltip-content', '#tooltip_contentArmyList');
+	}
+	if (showDatasheetsTab) {
+		$('.NavWrapper_P').show();
+	} else {
+		$('.NavWrapper_P').hide();
+	}
+}
+window.wahRefreshTooltipFromHost = function(instance, origin) {
+	var o = origin ? $(origin) : $();
+	if (!o.length) { return; }
+	var sel = o.attr('data-tooltip-content');
+	if (!sel) { return; }
+	var host = $(sel);
+	if (!host.length) { return; }
+	if (window.wahAoS) { window.wahAoS.beforeTooltipContent(instance); }
+	try { instance.content(host); } catch (e) {}
+	if (window.wahAoS) { window.wahAoS.afterTooltipContent(instance); }
+};
+function syncTooltipContent() {
+	var entries = $.tooltipster.instances().map(function(instance) { return {instance:instance, origin:instance.elementOrigin()}; });
+	$.each(entries, function(_, entry) {
+		if (!entry.origin || !entry.origin.isConnected) { return; }
+		var el = $(entry.origin);
+		var sel = el.attr('data-tooltip-content');
+		if (!sel) { return; }
+		var host = $(sel);
+		if (!host.length) { return; }
+		var aosInstance = entry.instance;
+		if (window.wahAoS) { window.wahAoS.beforeTooltipContent(aosInstance); }
+		try { aosInstance.content(host); } catch (e) {}
+		if (window.wahAoS) { window.wahAoS.afterTooltipContent(aosInstance); }
+	});
+}
+window.syncTooltipContent = syncTooltipContent;
+function syncArmyListTooltipContent() {
+	syncTooltipContent();
+}
+window.syncArmyListTooltipContent = syncArmyListTooltipContent;
+function loadArmyList(url, thenFn) {
+	if (!url) {
+		$('.NavWrapper_P').hide();
+		if (typeof thenFn === 'function') { thenFn(); }
+		return;
+	}
+	jQuery.get(url).done(function(html) {
+		applyArmyListHtml(html);
+		if (typeof thenFn === 'function') { thenFn(); }
+	}).fail(function() {
+		$('.NavWrapper_P').hide();
+		if (typeof thenFn === 'function') { thenFn(); }
+	});
+}
+window.loadArmyList = loadArmyList;
+function finishAfterArmyList() {
+	if (typeof window.syncUserSiteSettings === 'function') {
+		window.syncUserSiteSettings();
+	}
+	var afterFilter = function() {
+		if (!window._wahapediaTooltipsReady) {
+			window._wahapediaTooltipsReady = true;
+if ($(window).width() >= 800) {
+	$('.no_tooltip').addClass('tooltip').removeClass('no_tooltip');
+	sidesArr = ['top', 'bottom', 'left', 'right'];
+	}
+else {
+	sidesArr = ['top', 'bottom'];
+	}
+;
+sidesArrButt = ['left'];
+$('.tooltip_').addClass('tooltip').removeClass('tooltip_');
+$('.wTable:visible').each(function (index1, element1) {
+	var trg = true;
+	$(element1).children('.bkg:visible').each(function (index2, element2) {
+		if (trg) {$(element2).addClass('bkg0').removeClass('bkg1')}
+		else {$(element2).addClass('bkg1').removeClass('bkg0')};
+		trg = !trg;
+		if ($(element2).hasClass('bkg_reset')) {trg = true};
+	});
+});
+
+if (!window._wahTooltipLazyBound) {
+	window._wahTooltipLazyBound = true;
+	window._wahTsOpts = {
+functionBefore: function(instance, helper){
+	var limits = window._wahTooltipWidthLimits || (window._wahTooltipWidthLimits = new WeakMap());
+	if (!limits.has(instance)) { limits.set(instance, instance.option("maxWidth") || 600); }
+	instance.option("maxWidth", Math.min(limits.get(instance), Math.max(1, document.documentElement.clientWidth - 2)));
+if (typeof window.wahRefreshTooltipFromHost === 'function') {window.wahRefreshTooltipFromHost(instance, helper.origin);}
+if (typeof window.wahCloseOtherTooltips === 'function') {window.wahCloseOtherTooltips(instance, helper.origin);}
+else {$.each($.tooltipster.instances(), function(i, inst){if (inst !== instance) {inst.close();}});}
+},
+		plugins: ['sideTip', 'scrollableTip'],
+		contentCloning: true,
+		position: sidesArr,
+		restoration: 'current',
+		maxWidth: 600,
+		viewportAware: true,
+		repositionOnScroll: false,
+		trigger: 'custom',
+		triggerOpen: { mouseenter: true, tap: true },
+		triggerClose: { click: true, mouseleave: true, tap: true }
+	};
+	window._wahTsOptsK = {
+functionBefore: function(instance, helper){
+	var limits = window._wahTooltipWidthLimits || (window._wahTooltipWidthLimits = new WeakMap());
+	if (!limits.has(instance)) { limits.set(instance, instance.option("maxWidth") || 600); }
+	instance.option("maxWidth", Math.min(limits.get(instance), Math.max(1, document.documentElement.clientWidth - 2)));
+if (typeof window.wahRefreshTooltipFromHost === 'function') {window.wahRefreshTooltipFromHost(instance, helper.origin);}
+if (typeof window.wahCloseOtherTooltips === 'function') {window.wahCloseOtherTooltips(instance, helper.origin);}
+else {$.each($.tooltipster.instances(), function(i, inst){if (inst !== instance) {inst.close();}});}
+},
+		plugins: ['sideTip', 'scrollableTip'],
+		contentCloning: true,
+		position: sidesArr,
+		restoration: 'current',
+		maxWidth: 600,
+		viewportAware: true,
+		repositionOnScroll: false,
+		trigger: 'custom',
+		triggerOpen: { click: true, tap: true },
+		triggerClose: { click: true, tap: true }
+	};
+	$(document).on('mouseover.wahTTLazy', '.tooltip:not(.tooltipstered)', function(){
+		var el = $(this);
+		if (el.hasClass('tooltipstered') || el.hasClass('tooltipk') || el.hasClass('tooltipLogin')
+			|| el.is('#btnContents, #btnArmyList, .tooltipContents, .tooltipArmyList')) { return; }
+		el.tooltipster(window._wahTsOpts);
+		el.tooltipster('open');
+	});
+	$(document).on('click.wahTTLazyK', '.tooltipk:not(.tooltipstered)', function(){
+		var el = $(this);
+		if (el.hasClass('tooltipstered')) { return; }
+		el.tooltipster(window._wahTsOptsK);
+		el.tooltipster('open');
+	});
+}
+if (!$('#btnContents').hasClass('tooltipstered'))
+$('#btnContents').tooltipster({
+functionBefore: function(instance, helper){
+	var limits = window._wahTooltipWidthLimits || (window._wahTooltipWidthLimits = new WeakMap());
+	if (!limits.has(instance)) { limits.set(instance, instance.option("maxWidth") || 600); }
+	instance.option("maxWidth", Math.min(limits.get(instance), Math.max(1, document.documentElement.clientWidth - 2)));
+if (typeof window.wahRefreshTooltipFromHost === 'function') {window.wahRefreshTooltipFromHost(instance, helper.origin);}
+if (typeof window.wahCloseOtherTooltips === 'function') {window.wahCloseOtherTooltips(instance, helper.origin);}
+else {$.each($.tooltipster.instances(), function(i, inst){if (inst !== instance) {inst.close();}});}
+},
+plugins: ['sideTip', 'scrollableTip'],
+position: 'left',
+restoration: 'current',
+viewportAware: true,
+arrow: false,
+positionTracker: true,
+contentCloning: true,
+repositionOnScroll: false,
+maxWidth: 1100,
+trigger: 'custom',
+triggerOpen: {
+    mouseenter: true,
+    tap: true
+},
+triggerClose: {
+    click: true,
+	 mouseleave: true,
+    tap: true
+}
+});
+if (!$('#btnArmyList').hasClass('tooltipstered'))
+$('#btnArmyList').tooltipster({
+functionBefore: function(instance, helper){
+	var limits = window._wahTooltipWidthLimits || (window._wahTooltipWidthLimits = new WeakMap());
+	if (!limits.has(instance)) { limits.set(instance, instance.option("maxWidth") || 600); }
+	instance.option("maxWidth", Math.min(limits.get(instance), Math.max(1, document.documentElement.clientWidth - 2)));
+if (typeof window.wahRefreshTooltipFromHost === 'function') {window.wahRefreshTooltipFromHost(instance, helper.origin);}
+if (typeof window.wahCloseOtherTooltips === 'function') {window.wahCloseOtherTooltips(instance, helper.origin);}
+else {$.each($.tooltipster.instances(), function(i, inst){if (inst !== instance) {inst.close();}});}
+},
+plugins: ['sideTip', 'scrollableTip'],
+position: 'left',
+restoration: 'current',
+viewportAware: true,
+arrow: false,
+positionTracker: true,
+contentCloning: true,
+repositionOnScroll: false,
+maxWidth: 1100,
+trigger: 'custom',
+triggerOpen: {
+    mouseenter: true,
+    tap: true
+},
+triggerClose: {
+    click: true,
+	 mouseleave: true,
+    tap: true
+}
+});
+$('.tooltipLogin').not('.tooltipstered').tooltipster({
+functionBefore: function(instance, helper){
+	var limits = window._wahTooltipWidthLimits || (window._wahTooltipWidthLimits = new WeakMap());
+	if (!limits.has(instance)) { limits.set(instance, instance.option("maxWidth") || 600); }
+	instance.option("maxWidth", Math.min(limits.get(instance), Math.max(1, document.documentElement.clientWidth - 2)));
+if (typeof window.wahRefreshTooltipFromHost === 'function') {window.wahRefreshTooltipFromHost(instance, helper.origin);}
+if (typeof window.wahCloseOtherTooltips === 'function') {window.wahCloseOtherTooltips(instance, helper.origin);}
+else {$.each($.tooltipster.instances(), function(i, inst){if (inst !== instance) {inst.close();}});}
+},
+plugins: ['sideTip', 'scrollableTip'],
+contentCloning: true,
+position: sidesArr,
+restoration: 'current',
+maxWidth: 600,
+viewportAware: true,
+repositionOnScroll: false,
+trigger: 'custom',
+triggerOpen: {
+    click: true,
+    tap: true
+},
+triggerClose: {
+}
+});
+if (typeof window.wahInitCardTips === 'function') { window.wahInitCardTips(); }
+var arrTT = [{tCl:"00001"},{tCl:"00002"},{tCl:"00003"},{tCl:"00004"},{tCl:"00005"},{tCl:"00006"},{tCl:"00007"},{tCl:"00008"},{tCl:"00009"},{tCl:"00010"},{tCl:"00011"},{tCl:"00012"},{tCl:"00013"},{tCl:"00014"},{tCl:"00015"},{tCl:"00016"},{tCl:"00017"},{tCl:"00018"},{tCl:"00019"},{tCl:"00020"},{tCl:"00021"},{tCl:"00022"},{tCl:"00023"},{tCl:"00024"},{tCl:"00025"},{tCl:"00026"},{tCl:"00027"},{tCl:"00028"},{tCl:"00029"},{tCl:"00030"},{tCl:"00031"},{tCl:"00032"},{tCl:"00033"},{tCl:"00034"},{tCl:"00035"},{tCl:"00036"},{tCl:"00037"},{tCl:"00038"},{tCl:"00039"},{tCl:"00040"},{tCl:"00041"},{tCl:"00042"},{tCl:"00043"},{tCl:"00044"},{tCl:"00045"},{tCl:"00046"},{tCl:"00047"},{tCl:"00048"},{tCl:"00049"},{tCl:"00050"},{tCl:"00051"},{tCl:"00052"},{tCl:"00053"},{tCl:"00054"},{tCl:"00055"},{tCl:"00056"},{tCl:"00057"},{tCl:"00058"},{tCl:"00059"},{tCl:"00060"},{tCl:"00061"},{tCl:"00062"},{tCl:"00063"},{tCl:"00064"},{tCl:"00065"},{tCl:"00066"},{tCl:"00067"},{tCl:"00068"},{tCl:"00069"},{tCl:"00070"},{tCl:"00071"},{tCl:"00072"},{tCl:"00073"},{tCl:"00074"},{tCl:"00075"},{tCl:"00076"},{tCl:"00077"},{tCl:"00078"},{tCl:"00079"},{tCl:"00080"},{tCl:"00081"},{tCl:"00082"},{tCl:"00083"},{tCl:"00084"},{tCl:"00085"},{tCl:"00086"},{tCl:"00087"},{tCl:"00088"},{tCl:"00089"},{tCl:"00090"},{tCl:"00091"},{tCl:"00092"},{tCl:"00093"},{tCl:"00094"},{tCl:"HERO"},{tCl:"INFANTRY"},{tCl:"CHAOS"},{tCl:"SKAVEN"},{tCl:"00095"},{tCl:"00096"},{tCl:"00097"},{tCl:"00098"},{tCl:"00099"},{tCl:"00100"},{tCl:"00101"},{tCl:"00102"},{tCl:"00103"},{tCl:"00104"},{tCl:"00105"},{tCl:"00106"},{tCl:"00107"},{tCl:"00108"},{tCl:"00109"},{tCl:"00110"},{tCl:"00111"},{tCl:"00112"},{tCl:"00113"},{tCl:"00114"},{tCl:"00115"},{tCl:"00116"},{tCl:"00117"},{tCl:"00118"},{tCl:"WARMACHINE"},{tCl:"PESTILENS"},{tCl:"00119"},{tCl:"00120"},{tCl:"00121"},{tCl:"SKRYRE"},{tCl:"00122"},{tCl:"CHAMPION"},{tCl:"00123"},{tCl:"MUSICIAN"},{tCl:"00124"},{tCl:"STANDARDBEARER"},{tCl:"VERMINUS"},{tCl:"MONSTER"},{tCl:"MOULDER"},{tCl:"00125"},{tCl:"00126"},{tCl:"00127"},{tCl:"WIZARD"},{tCl:"00128"},{tCl:"WARD"},{tCl:"ESHIN"},{tCl:"MASTERCLAN"},{tCl:"PRIEST"},{tCl:"UNIQUE"},{tCl:"00129"},{tCl:"00130"},{tCl:"00131"},{tCl:"WARMASTER"},{tCl:"DAEMON"},{tCl:"00132"},{tCl:"00133"},{tCl:"00134"},{tCl:"00135"},{tCl:"00136"},{tCl:"00137"},{tCl:"00138"},{tCl:"00139"},{tCl:"WEAPONTEAM"},{tCl:"00140"}];arrTT.forEach(function(item, i, arr) {
+$(document).off('mouseover.wahTT', '.tooltip'+item.tCl).on('mouseover.wahTT', '.tooltip'+item.tCl, function(){
+	var tooltipInstance;
+	if (!$(this).hasClass('tooltipstered')) 
+		{tooltipInstance = $(this).tooltipster({functionBefore: function(instance, helper){
+	var limits = window._wahTooltipWidthLimits || (window._wahTooltipWidthLimits = new WeakMap());
+	if (!limits.has(instance)) { limits.set(instance, instance.option("maxWidth") || 600); }
+	instance.option("maxWidth", Math.min(limits.get(instance), Math.max(1, document.documentElement.clientWidth - 2)));
+if (typeof window.wahRefreshTooltipFromHost === 'function') {window.wahRefreshTooltipFromHost(instance, helper.origin);}
+if (typeof window.wahCloseOtherTooltips === 'function') {window.wahCloseOtherTooltips(instance, helper.origin);}
+else {$.each($.tooltipster.instances(), function(i, inst){if (inst !== instance) {inst.close();}});}
+},plugins:['sideTip','scrollableTip'],contentCloning:true,position:sidesArr,restoration:'current',maxWidth:600,viewportAware:true,repositionOnScroll:false,trigger:'custom',triggerOpen:{mouseenter:true,tap:true},triggerClose:{click:true,mouseleave:true,tap:true}}); tooltipInstance.tooltipster('open')}
+	});
+$(document).off('click.wahTT', '.tooltipk'+item.tCl).on('click.wahTT', '.tooltipk'+item.tCl, function(){
+	var tooltipInstance;
+	if (!$(this).hasClass('tooltipstered')) 
+		{tooltipInstance = $(this).tooltipster({functionBefore: function(instance, helper){
+	var limits = window._wahTooltipWidthLimits || (window._wahTooltipWidthLimits = new WeakMap());
+	if (!limits.has(instance)) { limits.set(instance, instance.option("maxWidth") || 600); }
+	instance.option("maxWidth", Math.min(limits.get(instance), Math.max(1, document.documentElement.clientWidth - 2)));
+if (typeof window.wahRefreshTooltipFromHost === 'function') {window.wahRefreshTooltipFromHost(instance, helper.origin);}
+if (typeof window.wahCloseOtherTooltips === 'function') {window.wahCloseOtherTooltips(instance, helper.origin);}
+else {$.each($.tooltipster.instances(), function(i, inst){if (inst !== instance) {inst.close();}});}
+},plugins:['sideTip','scrollableTip'],contentCloning:true,position:sidesArr,restoration:'current',maxWidth:600,viewportAware:true,repositionOnScroll:false,trigger:'custom',triggerOpen:{click:true,tap:true},triggerClose:{click:true,tap:true}}); tooltipInstance.tooltipster('open')}
+	});
+});
+		} else if (typeof window.syncTooltipContent === 'function') {
+			window.syncTooltipContent();
+		}
+
+		if (typeof window.wahTryInjectTooltips === 'function') { window.wahTryInjectTooltips(); }
+	};
+	if (typeof FilterApply === 'function') {
+		FilterApply(true);
+		setTimeout(afterFilter, 0);
+	} else {
+		window._wahFiltersPainted = true;
+		if (typeof UpdateTooltipster === 'function') {
+			UpdateTooltipster(true);
+		}
+		afterFilter();
+	}
+}
+function initAfterNav() {
+	var siteNav = $('#siteNav');
+	var alFile = siteNav.attr('data-armylist-file') || '';
+	var alMapRaw = siteNav.attr('data-armylist-map') || '';
+	window._wahapediaArmyListMap = {};
+	if (alMapRaw) {
+		try { window._wahapediaArmyListMap = JSON.parse(alMapRaw); } catch (e) { window._wahapediaArmyListMap = {}; }
+	}
+	var filterKey = siteNav.attr('data-armylist-filter-key') || '';
+	if (filterKey && window._wahapediaArmyListMap) {
+		var cur = localStorage[filterKey];
+		if (cur && window._wahapediaArmyListMap[cur]) {
+			alFile = window._wahapediaArmyListMap[cur];
+		} else if (window._wahapediaArmyListMap['']) {
+			alFile = window._wahapediaArmyListMap[''];
+		}
+	}
+	if (alFile) {
+		loadArmyList(alFile, finishAfterArmyList);
+	} else {
+		$('.NavWrapper_P').hide();
+		finishAfterArmyList();
+	}
+}
+function applyNavAndInit() {
+	var siteNav = $('#siteNav');
+	if (window._wahapediaNavHtml) {
+		siteNav.html(window._wahapediaNavHtml);
+	}
+	if (typeof wahInitPagefind === 'function') { wahInitPagefind(); }
+	initAfterNav();
+	if (typeof loadErrors === 'function') { loadErrors(); }
+}
+var siteNav = $('#siteNav');
+var navSrc = siteNav.attr('data-nav-src');
+if (navSrc) {
+	if (window._wahapediaNavPromise) {
+		window._wahapediaNavPromise.always(applyNavAndInit);
+	} else {
+		jQuery.get(navSrc).done(function(html) {
+			siteNav.html(html);
+			applyNavAndInit();
+		}).fail(applyNavAndInit);
+	}
+} else {
+	if (typeof wahInitPagefind === 'function') { wahInitPagefind(); }
+	initAfterNav();
+}
+function faqErrataKeepTip(el) {
+	var tipEl = el && el.closest ? el.closest('.tooltipster-base') : null;
+	if (!tipEl || !$.tooltipster || !$.tooltipster.instances) { return; }
+	window._faqErrataTipGuard = Date.now();
+	$.each($.tooltipster.instances(), function(i, inst) {
+		var t = inst.elementTooltip && inst.elementTooltip();
+		if (t && (t === tipEl || $.contains(t, el))) {
+			try { inst.reposition(); } catch (err) {}
+		}
+	});
+	$(tipEl).trigger('mouseenter');
+}
+function faqErrataDoToggle(btn) {
+	var $btn = $(btn);
+	var $sp = $btn.closest('.faqErrataSpoiler');
+	$sp.toggleClass('faqErrataCollapsed');
+	var collapsed = $sp.hasClass('faqErrataCollapsed');
+	$btn.find('.FaqErrataToggleText').text(collapsed ? ($sp.attr('data-show') || 'Show') : ($sp.attr('data-hide') || 'Hide'));
+	faqErrataKeepTip(btn);
+}
+function faqErrataFromEvent(e) {
+	var t = e.target;
+	if (!t || !t.closest) { return null; }
+	return t.closest('.btnFaqErrataToggle') || t.closest('.faqErrataSpoiler');
+}
+function faqErrataStopTipClose(e) {
+	var el = faqErrataFromEvent(e);
+	if (el && el.closest('.tooltipster-base')) { e.stopPropagation(); }
+}
+document.addEventListener('mousedown', faqErrataStopTipClose, true);
+document.addEventListener('touchend', faqErrataStopTipClose, true);
+document.addEventListener('click', function(e) {
+	var t = e.target;
+	var btn = t && t.closest ? t.closest('.btnFaqErrataToggle') : null;
+	if (btn) {
+		e.preventDefault();
+		e.stopPropagation();
+		faqErrataDoToggle(btn);
+		return;
+	}
+	faqErrataStopTipClose(e);
+}, true);
+});
+window.wahTipNode = function(el) {
+	if (!el) { return null; }
+	return el.nodeType ? el : (el[0] || null);
+};
+window.wahTipBox = function(inst) {
+	try { return inst.elementTooltip && inst.elementTooltip(); } catch (e) { return null; }
+};
+window.wahTipOrigin = function(inst) {
+	try { return inst.elementOrigin && inst.elementOrigin(); } catch (e) { return null; }
+};
+window.wahTipIsOpen = function(inst) {
+	try {
+		var s = inst.status();
+		return !!(s && (s.open || s.state === 'appearing' || s.state === 'stable'));
+	} catch (e) { return false; }
+};
+window.wahTipIsAncestorOf = function(inst, node) {
+	var tip = window.wahTipBox(inst);
+	node = window.wahTipNode(node);
+	return !!(tip && node && (tip === node || $.contains(tip, node)));
+};
+if (!window._wahTipMouseBound) {
+	window._wahTipMouseBound = true;
+	document.addEventListener('mousemove', function(e) { window._wahTipLastEl = e.target; }, true);
+}
+window.wahTipPointerOver = function(el) {
+	if (!el) { return false; }
+	var t = window._wahTipLastEl;
+	if (t && (el === t || (el.contains && el.contains(t)))) { return true; }
+	try { return $(el).is(':hover'); } catch (e) { return false; }
+};
+window.wahCloseOtherTooltips = function(opening, origin) {
+	if (!$.tooltipster || !$.tooltipster.instances) { return; }
+	origin = window.wahTipNode(origin);
+	$.each($.tooltipster.instances(), function(i, inst) {
+		if (inst === opening) { return; }
+		if (origin && window.wahTipIsAncestorOf(inst, origin)) { return; }
+		try { inst.close(); } catch (e) {}
+	});
+};
+window.wahTipHasNestedKeep = function(inst) {
+	if (!$.tooltipster || !$.tooltipster.instances) { return false; }
+	var keep = false;
+	$.each($.tooltipster.instances(), function(i, other) {
+		if (other === inst || !window.wahTipIsOpen(other)) { return; }
+		if (window.wahTipIsAncestorOf(inst, window.wahTipOrigin(other))) {
+			keep = true;
+			return false;
+		}
+	});
+	return keep;
+};
+window.wahTipChainHovered = function(inst, seen) {
+	seen = seen || [];
+	if ($.inArray(inst, seen) !== -1) { return false; }
+	seen.push(inst);
+	if (window.wahTipPointerOver(window.wahTipOrigin(inst)) || window.wahTipPointerOver(window.wahTipBox(inst))) {
+		return true;
+	}
+	var nested = false;
+	$.each($.tooltipster.instances(), function(i, other) {
+		if (other === inst || !window.wahTipIsOpen(other)) { return; }
+		if (!window.wahTipIsAncestorOf(inst, window.wahTipOrigin(other))) { return; }
+		if (window.wahTipChainHovered(other, seen)) { nested = true; return false; }
+	});
+	return nested;
+};
+window.wahSweepOrphanTooltips = function() {
+	if (window._wahSweepTipsLock) { return; }
+	if (!$.tooltipster || !$.tooltipster.instances) { return; }
+	window._wahSweepTipsLock = true;
+	try {
+		var doomed = [];
+		$.each($.tooltipster.instances(), function(i, inst) {
+			if (!window.wahTipIsOpen(inst)) { return; }
+			if (window.wahTipChainHovered(inst)) { return; }
+			doomed.push(inst);
+		});
+		$.each(doomed, function(i, inst) { try { inst.close(); } catch (e) {} });
+	} finally {
+		window._wahSweepTipsLock = false;
+	}
+};
+window.wahTipRaiseNested = function(instance, origin) {
+	var node = window.wahTipNode(origin);
+	var z = 9999999;
+	if ($.tooltipster && $.tooltipster.instances) {
+		$.each($.tooltipster.instances(), function(i, inst) {
+			if (inst === instance) { return; }
+			if (!window.wahTipIsAncestorOf(inst, node)) { return; }
+			var box = window.wahTipBox(inst);
+			if (!box) { return; }
+			var pz = parseInt($(box).css('z-index'), 10);
+			if (!isNaN(pz) && pz >= z) { z = pz + 2; }
+		});
+	}
+	var myBox = window.wahTipBox(instance);
+	if (myBox) { $(myBox).css('z-index', z); }
+};
+
+window.wahWrapCgCard = function(html) {
+	if (typeof DOM_Wrap === 'function') { return DOM_Wrap(html || ''); }
+	if (typeof CA7_Wrap === 'function') { return CA7_Wrap(html || ''); }
+	if (typeof WEC_Wrap === 'function') { return WEC_Wrap(html || ''); }
+	if (typeof WBD_Wrap === 'function') { return WBD_Wrap(html || ''); }
+	if (typeof WTM_Wrap === 'function') { return WTM_Wrap(html || ''); }
+	return '<div class="cgCardCA7">' + (html || '') + '</div>';
+};
+window.wahFdCardHtml = function(key) {
+	if (!key || typeof ContentFD === 'undefined' || !ContentFD) { return ''; }
+	var keys = (typeof wahFDKey !== 'undefined' && wahFDKey) ? wahFDKey : [];
+	for (var i = 0; i < keys.length; i++) { if (keys[i] === key) { return ContentFD[i] || ''; } }
+	return '';
+};
+window.wahCardTipOpts = function(initFn) {
+	if (typeof sidesArr === 'undefined') { sidesArr = ['top', 'bottom', 'left', 'right']; }
+	return {
+		functionBefore: function(instance, helper) {
+			if (typeof window.wahRefreshTooltipFromHost === 'function') { window.wahRefreshTooltipFromHost(instance, helper.origin); }
+			if (typeof window.wahCloseOtherTooltips === 'function') { window.wahCloseOtherTooltips(instance, helper.origin); }
+			else { $.each($.tooltipster.instances(), function(i, inst) { if (inst !== instance) { inst.close(); } }); }
+		},
+		plugins: ['sideTip', 'scrollableTip'],
+		contentCloning: true,
+		position: sidesArr,
+		restoration: 'none',
+		maxWidth: 540,
+		viewportAware: true,
+		repositionOnScroll: false,
+		trigger: 'custom',
+		triggerOpen: { mouseenter: true, tap: true },
+		triggerClose: { click: true, mouseleave: true, tap: true },
+		functionInit: initFn
+	};
+};
+window.wahInitCardTips = function() {
+	if (!$.fn || !$.fn.tooltipster) { return; }
+	try { $('.ca7FdPickBtn.tooltipstered, .ca7FdTip.tooltipstered, .DOM_StashTip.tooltipstered').tooltipster('destroy'); } catch (e) {}
+	if (typeof ContentFD !== 'undefined' && ContentFD && ContentFD.length) {
+		$('.ca7FdPickBtn, .ca7FdTip').not('.tooltipstered').tooltipster(window.wahCardTipOpts(function(instance, helper) {
+			var key = $(helper.origin).attr('data-fd');
+			instance.content($('<div class="DOM_StashTipCard"></div>').html(window.wahWrapCgCard(window.wahFdCardHtml(key))));
+		}));
+	}
+	if ($('.DOM_StashTip').length) {
+		$('.DOM_StashTip').not('.tooltipstered').tooltipster(window.wahCardTipOpts(function(instance, helper) {
+			var el = $(helper.origin);
+			var k = el.attr('data-k');
+			var i = parseInt(el.attr('data-i'), 10);
+			var arr = (k === 'bh') ? (typeof ContentBH !== 'undefined' ? ContentBH : [])
+				: (k === 'bs') ? (typeof ContentBS !== 'undefined' ? ContentBS : [])
+				: (typeof ContentRL !== 'undefined' ? ContentRL : []);
+			instance.content($('<div class="DOM_StashTipCard"></div>').html(window.wahWrapCgCard(arr[i] || '')));
+		}));
+	}
+};
+function wahFitCardTooltip(instance) {
+	var tip = instance && instance.elementTooltip && instance.elementTooltip();
+	if (!tip) return;
+	var $tip = $(tip);
+	if (!$tip.find('.cgCardCA7, .cgCardLCA, .DOM_StashTipCard').length) return;
+	var cap = $tip.height();
+	if (!(cap > 0)) return;
+	$tip.css('min-height', 0);
+	$tip.children('.tooltipster-box').css({minHeight: 0, flex: '1 1 0%', overflow: 'hidden', maxHeight: cap + 'px'});
+	$tip.find('.tooltipster-content').css({
+		minHeight: 0,
+		maxHeight: cap + 'px',
+		overflowY: 'auto',
+		overflowX: 'hidden',
+		boxSizing: 'border-box',
+		webkitOverflowScrolling: 'touch'
+	});
+}
+$.tooltipster.setDefaults({
+arrow: true,
+delay: [200, 200],
+interactive: true,
+functionReady: function(instance, helper) {
+	if (window.wahAoS) { window.wahAoS.bindTooltip(instance); window.wahAoS.afterTooltipContent(instance); }
+	if (typeof window.ChangeShowFAQErrata === 'function') { window.ChangeShowFAQErrata(); }
+	if (typeof window.wahTipRaiseNested === 'function') { window.wahTipRaiseNested(instance, helper.origin); }
+	if (!instance._wahCloseBound) {
+		instance._wahCloseBound = true;
+		instance.on('close', function(event) {
+			if (Date.now() - (window._faqErrataTipGuard || 0) < 500) { event.stop(); return; }
+			if (event.event && event.event.target && $(event.event.target).closest('.faqErrataSpoiler, .btnFaqErrataToggle').length) { event.stop(); return; }
+			if (typeof window.wahTipHasNestedKeep === 'function' && window.wahTipHasNestedKeep(instance)) { event.stop(); }
+		});
+	}
+	if (typeof wahFitCardTooltip === 'function') {
+		if (!instance._wahCardFitBound) {
+			instance._wahCardFitBound = true;
+			instance.on('repositioned', function(){ wahFitCardTooltip(instance); });
+		}
+		wahFitCardTooltip(instance);
+		requestAnimationFrame(function(){ wahFitCardTooltip(instance); });
+	}
+},
+functionAfter: function() {
+	if (typeof window.wahSweepOrphanTooltips === 'function') { window.wahSweepOrphanTooltips(); }
+},
+theme: ['tooltipster-noir', 'tooltipster-noir-customized']
+});
+</script>
+<script type="text/javascript">
+var touchHover = function() {
+    $('.tooltip, .tooltipLogin').on('touchstart', function(e) {
+          e.preventDefault();
+          return false;
+    });
+};
+$(document).ready(function() { touchHover(); });
+</script>
+<link rel="stylesheet" href="/aos4/assets/aos-calculator/task076-v1/ui.css"><link rel="stylesheet" href="/aos4/assets/aos-calculator/task076-v1/integration.css"><script defer src="/aos4/assets/aos-calculator/task076-v1/core.js"></script><script defer src="/aos4/assets/aos-calculator/task076-v1/scenario.js"></script><script defer src="/aos4/assets/aos-calculator/task076-v1/ui.js"></script><script defer src="/aos4/assets/aos-calculator/task076-v1/integration.js"></script><script defer src="/aos4/assets/aos-calculator/task076-v1/surface-hooks.js"></script><script defer src="/aos4/assets/aos-calculator/task076-v1/surface-start.js"></script>
+</head>
+
+<body>
+<!--noindex-->
+
+<script type="text/javascript">
+$(document).ready(function(){
+var CookieSet = $.cookie('no_ads_for_boosters');
+
+if (jQuery.cookie('no_ads_for_boosters')!='turn_it_off') {
+window.yaContextCb.push(()=>{
+	Ya.Context.AdvManager.render({
+		"blockId": "R-A-3376916-3",
+		"renderTo": "yandex_rtb_R-A-3376916-3",
+		"type": "feed"
+	})
+})
+window.yaContextCb.push(()=>{
+	Ya.Context.AdvManager.render({
+		"blockId": "R-A-3376916-2",
+		"type": "fullscreen",
+		"platform": "desktop"
+	})
+})
+window.yaContextCb.push(()=>{
+	Ya.Context.AdvManager.render({
+		"blockId": "R-A-3376916-1",
+		"type": "fullscreen",
+		"platform": "touch"
+	})
+})
+window.yaContextCb.push(()=>{
+	Ya.Context.AdvManager.render({
+		"blockId": "R-A-3376916-5",
+		"type": "floorAd",
+		"platform": "touch"
+	})
+})
+window.yaContextCb.push(()=>{
+	Ya.Context.AdvManager.render({
+		"blockId": "R-A-3376916-6",
+		"type": "floorAd",
+		"platform": "desktop"
+	})
+})
+}});</script>
+
+<script type="text/javascript">
+$(document).ready(function(){
+var CookieSet = $.cookie('no_ads_for_boosters');
+
+if (jQuery.cookie('no_ads_for_boosters')=='turn_it_off') {
+	var oldlink = document.getElementsByTagName("link").namedItem('magnus_did_what');
+	oldlink.href = "/aos4/css/magnus_did1.css";
+}
+});
+</script>
+<div id="wrapper2">
+<div id="wrapper">
+<div class="noprint">
+<div id="siteNav" data-nav-src="/aos4/nav.html" data-armylist-file="/aos4/factions/skaven/armylist.html" data-armylist-map='{"":"/aos4/factions/skaven/armylist.html"}'></div>
+</div>
+<h1 class="page_header2"><span class="page_header_span2 kwbu tooltip" data-tooltip-content="#tooltip_contentFactionRules">Skaven</span><span class="page_header_span2"> – Warp-Grinder</span></h1>
+<div class="noprint">
+
+</div>
+<!--/noindex-->
+<div id="wahMainContent">
+<div class="noprint"><div class="selectionWarning"><div class="WahapediaWarningSign"></div>This warscroll does not meet the selection criteria (see <b>Settings</b> tab).</div></div>
+<div class="datasheet  " data-aos-owner="slot-1" data-aos-policy="aos4-ghb2026-27-sep26-champion-1"><div class="wsHeader_short"><div class="nails-header"><span class="nails">•</span>SKAVEN WARSCROLL<span class="nails">•</span></div><div class="wsHeaderWrap_c"><div class="wsHeader"><div class="wsHeaderIn">Warp-Grinder<a target="_blank" href="https://www.google.com/search?tbm=isch&q=Age%20of%20Sigmar%20Skaven%20Warp-Grinder%20miniature"><div title="Search for model’s image on the Internet" class="tooltip picSearch"></div></a></div></div></div></div><div class="wsCharLegend"><div class="BreakInsideAvoid Corner22f stretchTable" style="padding:0px;max-width:100%;width:100%;box-sizing:border-box;min-width:0;"><table class=" stretchTable collapse" border="0" cellpadding="0" cellspacing="0"  style="max-width:100%;width:100%;box-sizing:border-box"><tbody><tr><td class="Corner22f_1 dsColorCSSST"></td><td class="Corner22f_2 dsColorCSSST"></td><td class="Corner22f_3 dsColorCSSST"></td></tr><tr><td class="Corner22f_8 dsColorCSSST"></td><td class="Corner22f_9 dsColorBanST"><div class="AoS_profile"><div class="wsMove">5"</div><div class="wsWounds">8</div><div class="wsSave">4+</div><div class="wsBravery">2</div></div><div class="ShowFluff wsLegend">The primary function of a Warp-Grinder is as an arcane reality-borer. Manoeuvred by straining thralls and operated by Warlocks who have taken their obsession with undermining their foes to terrifying extremes, these bulky constructs project powerful - if erratic - blasts of energy to punch through the skin of reality. Using these devices, the Skaven can open gnawholes or tunnel into vulnerable regions of a battlefield to allow screeching warrior swarms to set upon enemies from quarters unforeseen.</div></td><td class="Corner22f_4 dsColorCSSST"></td></tr><tr><td class="Corner22f_7 dsColorCSSST"></td><td class="Corner22f_6 dsColorCSSST"></td><td class="Corner22f_5 dsColorCSSST"></td></tr></tbody></table></div></div><div class="wsBody"><div class="wsBodyTop"><div class="wsHeader_long"><div class="nails-header"><span class="nails">•</span>SKAVEN WARSCROLL<span class="nails">•</span></div><div class="wsHeaderWrap_c"><div class="wsHeader"><div class="wsHeaderIn">Warp-Grinder<a target="_blank" href="https://www.google.com/search?tbm=isch&q=Age%20of%20Sigmar%20Skaven%20Warp-Grinder%20miniature"><div title="Search for model’s image on the Internet" class="tooltip picSearch"></div></a></div></div></div></div><div class="wsTable"><div class="aos-integration-header noprint"><span>Damage calculator</span><span data-aos-slot="button"></span></div><table class="wTable" border="1" cellspacing="0" cellpadding="2" style="border-collapse:collapse;border-width:0px"><tr class="dsColorBgST wsHeaderRow"><td class="wsHeaderCellName_MeleeWeapons wsDataCell_long"></td><td class="wsHeaderCellName_NoRng"><div class="wsHeaderCellName_MeleeWeapons wsDataCell_short"></div><span class="wsDataCell_long">MELEE WEAPONS</span></td><td class="wsHeaderCell">Atk</td><td class="wsHeaderCell">Hit</td><td class="wsHeaderCell">Wnd</td><td class="wsHeaderCell">Rnd</td><td class="wsHeaderCell">Dmg</td></tr><tbody class="bkg"><tr class="wsDataRow wsDataRow_short"><td colspan="6" style="border-width:0px">Warpstone Drill-fang</td></tr><tr class="wsDataRow dsColorFrST"><td class="wsDataCell_long wsBorderN"></td><td class="wsDataCell_short wsBorderN dsColorFrST"></td><td class="wsDataCell_long wsBorderN dsColorFrST">Warpstone Drill-fang</td><td class="wsBorderM wsCell dsColorFrST">D3</td><td class="wsBorderM wsCell dsColorFrST">4+</td><td class="wsBorderM wsCell dsColorFrST">2+</td><td class="wsBorderM wsCell dsColorFrST">3</td><td class="wsBorderR wsCell dsColorFrST">5</td></tr></tbody><tbody class="bkg"><tr class="wsDataRow wsDataRow_short"><td colspan="6" style="border-width:0px">Crew’s Teeth and Knives</td></tr><tr class="wsDataRow dsColorFrST"><td class="wsDataCell_long wsBorderN_"></td><td class="wsDataCell_short wsBorderN_ dsColorFrST"></td><td class="wsDataCell_long wsBorderN_ dsColorFrST">Crew’s Teeth and Knives</td><td class="wsBorderM_ wsCell dsColorFrST">D6</td><td class="wsBorderM_ wsCell dsColorFrST">4+</td><td class="wsBorderM_ wsCell dsColorFrST">5+</td><td class="wsBorderM_ wsCell dsColorFrST">-</td><td class="wsBorderR_ wsCell dsColorFrST">1</td></tr></tbody></table><div class="aos-integration-panel noprint" data-aos-slot="panel"></div><script type="application/json" data-aos-payload="slot-1">{"baseline":{"base":{"allocations":[{"count":1,"loadoutId":"all","poolId":"p1"}],"champion":{"alive":0,"assignmentLoadoutId":null,"count":0,"evidenceRefs":["TASK-050B:source-derived-M04-D05-after-E01","owner-decision:OD064-01","owner-decision:OD064-02","owner-decision:OD064-04","TASK-064:read-empty-homogeneous-joint:f768ee5a-b171-11e9-9475-10bf48bc31e8","TASK-064:joint-owner-row:f768ee5a-b171-11e9-9475-10bf48bc31e8:1","TASK-064:joint-owner-row:f768ee5a-b171-11e9-9475-10bf48bc31e8:2"],"status":"none"},"decisionRefs":["TASK-050B:source-derived-M04-D05-after-E01","owner-decision:OD064-01","owner-decision:OD064-02","owner-decision:OD064-04","TASK-064:read-empty-homogeneous-joint:f768ee5a-b171-11e9-9475-10bf48bc31e8","TASK-064:joint-owner-row:f768ee5a-b171-11e9-9475-10bf48bc31e8:1","TASK-064:joint-owner-row:f768ee5a-b171-11e9-9475-10bf48bc31e8:2"],"diagnosticCodes":[],"poolSizes":[{"count":1,"poolId":"p1"}],"status":"ready","unitSize":1},"baselineId":"TASK-050B:source:f768ee5a-b171-11e9-9475-10bf48bc31e8","decisionRefs":["TASK-050B:source-derived-M04-D05-after-E01","owner-decision:OD064-01","owner-decision:OD064-02","owner-decision:OD064-04","TASK-064:read-empty-homogeneous-joint:f768ee5a-b171-11e9-9475-10bf48bc31e8","TASK-064:joint-owner-row:f768ee5a-b171-11e9-9475-10bf48bc31e8:1","TASK-064:joint-owner-row:f768ee5a-b171-11e9-9475-10bf48bc31e8:2","policy:aos4-ghb2026-27-sep26-champion-1"],"initialPreset":"base","initialWard":null,"loadouts":[{"evidenceRefs":["TASK-050B:source-derived-M04-D05-after-E01","owner-decision:OD064-01","owner-decision:OD064-02","owner-decision:OD064-04","TASK-064:read-empty-homogeneous-joint:f768ee5a-b171-11e9-9475-10bf48bc31e8","TASK-064:joint-owner-row:f768ee5a-b171-11e9-9475-10bf48bc31e8:1","TASK-064:joint-owner-row:f768ee5a-b171-11e9-9475-10bf48bc31e8:2"],"loadoutId":"all","poolId":"p1","relation":"joint","weaponIds":["f768ee5a-b171-11e9-9475-10bf48bc31e8:1","f768ee5a-b171-11e9-9475-10bf48bc31e8:2"]}],"policyVersion":"mapping-0.3.1","pools":[{"evidenceRefs":["TASK-050B:source-derived-M04-D05-after-E01","owner-decision:OD064-01","owner-decision:OD064-02","owner-decision:OD064-04","TASK-064:read-empty-homogeneous-joint:f768ee5a-b171-11e9-9475-10bf48bc31e8","TASK-064:joint-owner-row:f768ee5a-b171-11e9-9475-10bf48bc31e8:1","TASK-064:joint-owner-row:f768ee5a-b171-11e9-9475-10bf48bc31e8:2"],"label":"Models","poolId":"p1"}],"reinforced":{"allocations":[{"count":1,"loadoutId":"all","poolId":"p1"}],"champion":{"alive":0,"assignmentLoadoutId":null,"count":0,"evidenceRefs":["TASK-050B:source-derived-M04-D05-after-E01","owner-decision:OD064-01","owner-decision:OD064-02","owner-decision:OD064-04","TASK-064:read-empty-homogeneous-joint:f768ee5a-b171-11e9-9475-10bf48bc31e8","TASK-064:joint-owner-row:f768ee5a-b171-11e9-9475-10bf48bc31e8:1","TASK-064:joint-owner-row:f768ee5a-b171-11e9-9475-10bf48bc31e8:2"],"status":"none"},"decisionRefs":["TASK-050B:source-derived-M04-D05-after-E01","owner-decision:OD064-01","owner-decision:OD064-02","owner-decision:OD064-04","TASK-064:read-empty-homogeneous-joint:f768ee5a-b171-11e9-9475-10bf48bc31e8","TASK-064:joint-owner-row:f768ee5a-b171-11e9-9475-10bf48bc31e8:1","TASK-064:joint-owner-row:f768ee5a-b171-11e9-9475-10bf48bc31e8:2"],"diagnosticCodes":["REINFORCEMENT_FORBIDDEN"],"poolSizes":[{"count":1,"poolId":"p1"}],"status":"prohibited","unitSize":1}},"contractVersion":"0.3.1","diagnostics":[{"code":"CONTEXT_KEYWORDS_COMPLETE","evidenceRefs":["TASK-050B:source-derived-M04-D05-after-E01","owner-decision:OD064-01","owner-decision:OD064-02"],"message":"CONTEXT_KEYWORDS_COMPLETE","path":"/effective/contextFlags","resolution":"Supply the addressed fact or explicit supported scenario action.","scope":"payload","severity":"info","weaponId":null}],"effective":{"championEvidence":[],"compositionRaw":{"diagnosticCodes":[],"origin":{"field":"UnitComposition","ownerRef":"f768ee5a-b171-11e9-9475-10bf48bc31e8","row":null,"rule":"TASK-050A:captured-E01-selection","table":null},"raw":{"state":"empty","text":""},"status":"valid","value":""},"contextFlags":{"attackerWard":[],"beast":[]},"factionRef":{"diagnosticCodes":[],"origin":{"field":"Faction","ownerRef":"f768ee5a-b171-11e9-9475-10bf48bc31e8","row":null,"rule":"TASK-050A:captured-E01-selection","table":null},"raw":{"state":"value","text":"879669aa-b16b-11e9-9475-10bf48bc31e8"},"status":"valid","value":"879669aa-b16b-11e9-9475-10bf48bc31e8"},"kindRef":{"diagnosticCodes":[],"origin":{"field":"Вид","ownerRef":"f768ee5a-b171-11e9-9475-10bf48bc31e8","row":null,"rule":"TASK-050A:captured-E01-selection","table":null},"raw":{"state":"value","text":"d00a0875-790b-11ef-a75f-d85ed331da3f"},"status":"valid","value":"d00a0875-790b-11ef-a75f-d85ed331da3f"},"modelRows":[{"model":{"diagnosticCodes":[],"origin":{"field":"Model","ownerRef":"f768ee5a-b171-11e9-9475-10bf48bc31e8","row":1,"rule":"TASK-050A:captured-E01-selection","table":"Models"},"raw":{"state":"value","text":"Warp-Grinder"},"status":"valid","value":"Warp-Grinder"},"row":1,"size":{"diagnosticCodes":[],"origin":{"field":"ModelsPerUnit","ownerRef":"f768ee5a-b171-11e9-9475-10bf48bc31e8","row":1,"rule":"TASK-050A:captured-E01-selection","table":"Models"},"raw":{"state":"value","text":"1"},"status":"valid","value":1}}],"name":{"diagnosticCodes":[],"origin":{"field":"Description","ownerRef":"f768ee5a-b171-11e9-9475-10bf48bc31e8","row":null,"rule":"TASK-050A:captured-E01-selection","table":null},"raw":{"state":"value","text":"Warp-Grinder"},"status":"valid","value":"Warp-Grinder"},"reinforcementForbidden":{"diagnosticCodes":[],"origin":{"field":"НельзяReinforced","ownerRef":"f768ee5a-b171-11e9-9475-10bf48bc31e8","row":null,"rule":"TASK-050A:captured-E01-selection","table":null},"raw":{"state":"boolean","text":"true"},"status":"valid","value":true},"roleRef":{"diagnosticCodes":[],"origin":{"field":"Role","ownerRef":"f768ee5a-b171-11e9-9475-10bf48bc31e8","row":null,"rule":"TASK-050A:captured-E01-selection","table":null},"raw":{"state":"zero_guid","text":"00000000-0000-0000-0000-000000000000"},"status":"valid","value":"00000000-0000-0000-0000-000000000000"},"source":{"code":"000000286","factionRef":"879669aa-b16b-11e9-9475-10bf48bc31e8","kindRef":"d00a0875-790b-11ef-a75f-d85ed331da3f","ref":"f768ee5a-b171-11e9-9475-10bf48bc31e8","roleRef":"00000000-0000-0000-0000-000000000000","variant":{"evidenceRefs":["TASK-050B:source-derived-M04-D05-after-E01"],"kind":"standard"}},"templateRef":"00000000-0000-0000-0000-000000000000","weapons":[{"abilitiesRaw":{"diagnosticCodes":[],"origin":{"field":"WeaponAbilities","ownerRef":"f768ee5a-b171-11e9-9475-10bf48bc31e8","row":1,"rule":"TASK-050A:captured-E01-selection","table":"WeaponsAoS"},"raw":{"state":"empty","text":""},"status":"valid","value":""},"attackType":{"diagnosticCodes":[],"origin":{"field":"ТипОружия","ownerRef":"f768ee5a-b171-11e9-9475-10bf48bc31e8","row":1,"rule":"TASK-050A:captured-E01-selection","table":"WeaponsAoS"},"raw":{"state":"value","text":"Melee"},"status":"valid","value":"melee"},"attacks":{"diagnosticCodes":[],"origin":{"field":"Attacks","ownerRef":"f768ee5a-b171-11e9-9475-10bf48bc31e8","row":1,"rule":"TASK-050A:captured-E01-selection","table":"WeaponsAoS"},"raw":{"state":"value","text":"D3"},"status":"valid","value":{"add":0,"count":1,"kind":"dice","sides":3}},"companion":{"diagnosticCodes":[],"origin":{"field":"WeaponAbilities","ownerRef":"f768ee5a-b171-11e9-9475-10bf48bc31e8","row":1,"rule":"TASK-050A:captured-E01-selection","table":"WeaponsAoS"},"raw":{"state":"empty","text":""},"status":"valid","value":false},"crit":{"effect":"none","evidenceRefs":["TASK-050A:captured-E01-selection","CONTRACT-ADDENDUM-0.3.1.md#checked-empty-v1"],"status":"none","threshold":null},"damage":{"diagnosticCodes":[],"origin":{"field":"Damage","ownerRef":"f768ee5a-b171-11e9-9475-10bf48bc31e8","row":1,"rule":"TASK-050A:captured-E01-selection","table":"WeaponsAoS"},"raw":{"state":"value","text":"5"},"status":"valid","value":{"kind":"constant","value":5}},"hit":{"diagnosticCodes":[],"origin":{"field":"ToHit","ownerRef":"f768ee5a-b171-11e9-9475-10bf48bc31e8","row":1,"rule":"TASK-050A:captured-E01-selection","table":"WeaponsAoS"},"raw":{"state":"value","text":"4+"},"status":"valid","value":4},"name":{"diagnosticCodes":[],"origin":{"field":"Наименование","ownerRef":"f768ee5a-b171-11e9-9475-10bf48bc31e8","row":1,"rule":"TASK-050A:captured-E01-selection","table":"WeaponsAoS"},"raw":{"state":"value","text":"Warpstone Drill-fang"},"status":"valid","value":"Warpstone Drill-fang"},"origin":{"field":"\u002A","ownerRef":"f768ee5a-b171-11e9-9475-10bf48bc31e8","row":1,"rule":"TASK-050A:captured-E01-selection","table":"WeaponsAoS"},"rend":{"diagnosticCodes":[],"origin":{"field":"Rend","ownerRef":"f768ee5a-b171-11e9-9475-10bf48bc31e8","row":1,"rule":"TASK-050A:captured-E01-selection","table":"WeaponsAoS"},"raw":{"state":"value","text":"3"},"status":"valid","value":3},"weaponId":"f768ee5a-b171-11e9-9475-10bf48bc31e8:1","wound":{"diagnosticCodes":[],"origin":{"field":"ToWound","ownerRef":"f768ee5a-b171-11e9-9475-10bf48bc31e8","row":1,"rule":"TASK-050A:captured-E01-selection","table":"WeaponsAoS"},"raw":{"state":"value","text":"2+"},"status":"valid","value":2}},{"abilitiesRaw":{"diagnosticCodes":[],"origin":{"field":"WeaponAbilities","ownerRef":"f768ee5a-b171-11e9-9475-10bf48bc31e8","row":2,"rule":"TASK-050A:captured-E01-selection","table":"WeaponsAoS"},"raw":{"state":"empty","text":""},"status":"valid","value":""},"attackType":{"diagnosticCodes":[],"origin":{"field":"ТипОружия","ownerRef":"f768ee5a-b171-11e9-9475-10bf48bc31e8","row":2,"rule":"TASK-050A:captured-E01-selection","table":"WeaponsAoS"},"raw":{"state":"value","text":"Melee"},"status":"valid","value":"melee"},"attacks":{"diagnosticCodes":[],"origin":{"field":"Attacks","ownerRef":"f768ee5a-b171-11e9-9475-10bf48bc31e8","row":2,"rule":"TASK-050A:captured-E01-selection","table":"WeaponsAoS"},"raw":{"state":"value","text":"D6"},"status":"valid","value":{"add":0,"count":1,"kind":"dice","sides":6}},"companion":{"diagnosticCodes":[],"origin":{"field":"WeaponAbilities","ownerRef":"f768ee5a-b171-11e9-9475-10bf48bc31e8","row":2,"rule":"TASK-050A:captured-E01-selection","table":"WeaponsAoS"},"raw":{"state":"empty","text":""},"status":"valid","value":false},"crit":{"effect":"none","evidenceRefs":["TASK-050A:captured-E01-selection","CONTRACT-ADDENDUM-0.3.1.md#checked-empty-v1"],"status":"none","threshold":null},"damage":{"diagnosticCodes":[],"origin":{"field":"Damage","ownerRef":"f768ee5a-b171-11e9-9475-10bf48bc31e8","row":2,"rule":"TASK-050A:captured-E01-selection","table":"WeaponsAoS"},"raw":{"state":"value","text":"1"},"status":"valid","value":{"kind":"constant","value":1}},"hit":{"diagnosticCodes":[],"origin":{"field":"ToHit","ownerRef":"f768ee5a-b171-11e9-9475-10bf48bc31e8","row":2,"rule":"TASK-050A:captured-E01-selection","table":"WeaponsAoS"},"raw":{"state":"value","text":"4+"},"status":"valid","value":4},"name":{"diagnosticCodes":[],"origin":{"field":"Наименование","ownerRef":"f768ee5a-b171-11e9-9475-10bf48bc31e8","row":2,"rule":"TASK-050A:captured-E01-selection","table":"WeaponsAoS"},"raw":{"state":"value","text":"Crew’s Teeth and Knives"},"status":"valid","value":"Crew’s Teeth and Knives"},"origin":{"field":"\u002A","ownerRef":"f768ee5a-b171-11e9-9475-10bf48bc31e8","row":2,"rule":"TASK-050A:captured-E01-selection","table":"WeaponsAoS"},"rend":{"diagnosticCodes":[],"origin":{"field":"Rend","ownerRef":"f768ee5a-b171-11e9-9475-10bf48bc31e8","row":2,"rule":"TASK-050A:captured-E01-selection","table":"WeaponsAoS"},"raw":{"state":"value","text":"-"},"status":"valid","value":0},"weaponId":"f768ee5a-b171-11e9-9475-10bf48bc31e8:2","wound":{"diagnosticCodes":[],"origin":{"field":"ToWound","ownerRef":"f768ee5a-b171-11e9-9475-10bf48bc31e8","row":2,"rule":"TASK-050A:captured-E01-selection","table":"WeaponsAoS"},"raw":{"state":"value","text":"5+"},"status":"valid","value":5}}]},"payloadRevision":"sha256:62a7b689f6783e5b0c151120a33a27596d127be6c68c6f048b46e3587c3f4e95"}</script></div><div style="clear:both"></div><div class="Columns2_AoS"><div class="BreakInsideAvoid PitchedBattleProfile ShowPitchedBattleProfile"><div class="wsAbilityHeader">BATTLE PROFILE</div><a href="/aos4/the-rules/the-core-rules/#Battle-Profiles"><div class="tooltip_link_inline"></div></a><br><span class="redfont">Unit Size</span><b>: </b>1&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<span class="redfont">Points</span><b>: </b>100<br><span class="ShowBaseSize"><span class="redfont">Base size</span><b>: </b>90 × 52mm</span><br class="ShowBaseSize"><div><b>Can be reinforced: </b>No</div><div><b>Notes: </b>You cannot include more than 1 <span class="tooltip00063" data-aos-link-place="615dc1514ff2a456647adaa291ff0a578b31a09ac4872c28cd0c2a00681c3374:1" data-aos-link-place="122e632456a7edf7c2e288cc6d7e42936c72ae2239b5d40c86a130fba81a2317:1" data-tooltip-content="#tooltip_content00063" data-tooltip-anchor="#tooltip_content00063"><span class="kwb kwbu">SKRYRE</span> <span class="kwb kwbu">WAR</span> <span class="kwb kwbu">MACHINE</span></span> in a <span class="tooltip00119" data-aos-link-place="615dc1514ff2a456647adaa291ff0a578b31a09ac4872c28cd0c2a00681c3374:2" data-aos-link-place="122e632456a7edf7c2e288cc6d7e42936c72ae2239b5d40c86a130fba81a2317:2" data-tooltip-content="#tooltip_content00119"><span class="tt kwbu">regiment</span></span> led by a <span class="tooltip00120" data-aos-link-place="615dc1514ff2a456647adaa291ff0a578b31a09ac4872c28cd0c2a00681c3374:3" data-aos-link-place="122e632456a7edf7c2e288cc6d7e42936c72ae2239b5d40c86a130fba81a2317:3" data-tooltip-content="#tooltip_content00120" data-tooltip-anchor="#tooltip_content00120"><span class="kwnon">non-</span><span class="kwb kwbu">SKRYRE</span> <span class="kwb kwbu">HERO</span></span>.</div></div><div class="ShowPitchedBattleProfile"><br></div><div class="BreakInsideAvoid"><div class="BreakInsideAvoid"><table width="100%" border="0" cellspacing="0" cellpadding="0"><tbody><tr><td background="/aos4/img/abCutLeft.png" style="width:10px; filter: brightness(0) saturate(100%) invert(0%) sepia(0%) saturate(7474%) hue-rotate(193deg) brightness(92%) contrast(106%);"></td><td class="abHeader" bgcolor="#000000"><img class="abLogo" src="/aos4/img/abSpecial.png">Once Per Battle (Army), Deployment Phase</td><td background="/aos4/img/abCutRight.png" style="width:10px; filter: brightness(0) saturate(100%) invert(0%) sepia(0%) saturate(7474%) hue-rotate(193deg) brightness(92%) contrast(106%);"></td><td style="width:0px; position:absolute;"></td></tr></tbody></table><div style="border-color:#000000" class="abBody abNoReaction"><b>TUNNEL SKULKERS<span class="ShowFluff">:</span></b> <span class="ShowFluff legend4">A Warp-Grinder can be used to tunnel through reality, allowing the Skaven to strike from unexpected quarters.<br><div class="spc"></div></span><div><br></div><b>Declare:</b> Pick this unit and up to 1 friendly <span class="tooltip00046" data-aos-link-place="c9f3ec2921dadcec647c3dbdbd094c56348384e6427a8afa3335b7d48bb78203:1" data-tooltip-content="#tooltip_content00046" data-tooltip-anchor="#tooltip_content00046"><span class="kwnon">non-</span><span class="kwb kwbu">MONSTER</span> <span class="kwb kwbu">SKAVEN</span></span> unit if those units have not been deployed.<br><br><b>Effect:</b> Set up those units in reserve <a href="/aos4/factions/skaven/#Battle-Traits"><b>in the tunnels below</b></a>. They have now been deployed.</div><div class="abKeywords" style="border-color:#000000"><table width="100%" border="0" cellspacing="0" cellpadding="0"><tbody><tr><td bgcolor="#000000" class="abHeader abKeywordsBody"><span class="kwb">KEYWORDS</span></td><td class="abKeywordsBodyText abNoReaction"><span class="kwb">DEPLOY</span></td></tr></tbody></table></div><div><br></div></div></div><div class="BreakInsideAvoid"><table width="100%" border="0" cellspacing="0" cellpadding="0"><tbody><tr><td background="/aos4/img/abCutLeft.png" style="width:10px; filter: brightness(0) saturate(100%) invert(38%) sepia(0%) saturate(1927%) hue-rotate(171deg) brightness(95%) contrast(90%);"></td><td class="abHeader" bgcolor="#606362"><img class="abLogo" src="/aos4/img/abMovement.png">Your Movement Phase</td><td background="/aos4/img/abCutRight.png" style="width:10px; filter: brightness(0) saturate(100%) invert(38%) sepia(0%) saturate(1927%) hue-rotate(171deg) brightness(95%) contrast(90%);"></td><td style="width:0px; position:absolute;"></td></tr></tbody></table><div style="border-color:#606362" class="abBody abNoReaction"><b>WARP-AMBUSH<span class="ShowFluff">:</span></b> <span class="ShowFluff legend4">As the Warp-Grinder's tip tears open the realms, Skaven warriors burst forth shrieking and with blades drawn.<br><div class="spc"></div></span><div><br></div><b>Declare:</b> You can only use this ability if this unit is <a href="/aos4/factions/skaven/#Battle-Traits"><b>in the tunnels below</b></a>.<br><br><b>Effect:</b> Roll a dice and pick one of the following effects.<br><ul><li>On a 4+, pick an enemy unit that is more than 6" from all other enemy units. You can <a href="/aos4/the-rules/the-core-rules/#Setting-Up-Units">set up</a> this unit on the battlefield <span class="tooltip00003" data-aos-link-place="1e60808454c1fe939aaf7d6af2d6cdc2e83d1e013516f852475bab90cc6c5c85:1" data-tooltip-content="#tooltip_content00003"><span class="tt kwbu">in</span> <span class="tt kwbu">combat</span></span> with that enemy unit and not in combat with any other enemy units. Then, if another friendly unit was set up <b>in the tunnels below</b> with the ‘Tunnel Skulkers’ ability, you can set up that unit wholly within 6" of this unit, in combat with that enemy unit, and not in combat with any other enemy units.</li><li>You can set up this unit anywhere on the battlefield more than 9" from all enemy units. Then, if another friendly unit was set up <b>in the tunnels below</b> with the ‘Tunnel Skulkers’ ability, you can set up that unit wholly within 6" of this unit and more than 9" from all enemy units.</li></ul></div></div></div></div><div class="wsBodyBottom"><div style="clear:both"><br></div><table width=100% border="0" cellspacing="0" cellpadding="6"><tr><td rowspan="2" class="wsKeywordHeader dsColorBgST"><div style="font-weight:700; font-family:'Minion-Pro',serif;">KEYWORDS</div></td><td class="wsKeywordLine1 dsColorFrST"><span class="tooltipWARMACHINE" data-tooltip-content="#tooltip_contentWARMACHINE" data-tooltip-anchor="#tooltip_contentWARMACHINE"><span class="kwb kwbu">WAR</span> <span class="kwb kwbu">MACHINE</span></span></td></tr><tr><td class="wsKeywordLine2 dsColorFrST"><span class="tooltipCHAOS" data-tooltip-content="#tooltip_contentCHAOS" data-tooltip-anchor="#tooltip_contentCHAOS"><span class="kwb kwbu">CHAOS</span></span>, <span class="tooltipSKAVEN" data-tooltip-content="#tooltip_contentSKAVEN" data-tooltip-anchor="#tooltip_contentSKAVEN"><span class="kwb kwbu">SKAVEN</span></span>, <span class="tooltipSKRYRE" data-tooltip-content="#tooltip_contentSKRYRE" data-tooltip-anchor="#tooltip_contentSKRYRE"><span class="kwb kwbu">SKRYRE</span></span></td></tr></table></div></div><div class="Columns2 faqErrataColumns"><div class="faqErrataCol BreakInsideAvoid"><div class="faqErrataColH">FAQ</div><div class="faq BreakInsideAvoid"><table width="100%" border="0" bordercolor="#888" cellspacing="0" cellpadding="4"><tr class="faq_Q_line"><td align="center" class="faq_Q">Q:</td><td><i>If a <a href="/aos4/factions/skaven/Warp-Grinder">Warp-Grinder</a> picks another Warp-Grinder unit to be set up in the tunnels below using the ‘Tunnel Skulkers’ ability, can both of those units use the ‘Warp-Ambush’ ability to attempt to set up the units on the battlefield?</i></td></tr><tr><td align="center" class="faq_A">A:</td><td><div style="margin-top:1px">Yes.</div></td></tr></tbody></table></div>
+</div><div class="faqErrataCol BreakInsideAvoid"><div class="faqErrataColH">Errata</div><div class="BreakInsideAvoid"><div class="errata_H">Warp Grinder</div><div class="errata">Change the Warp-ambush ability to:<br><div class="BreakInsideAvoid"><div class="BreakInsideAvoid"><table width="100%" border="0" cellspacing="0" cellpadding="0"><tbody><tr><td background="/aos4/img/abCutLeft.png" style="width:10px; filter: brightness(0) saturate(100%) invert(38%) sepia(0%) saturate(1927%) hue-rotate(171deg) brightness(95%) contrast(90%);"></td><td class="abHeader" bgcolor="#606362"><img class="abLogo" src="/aos4/img/abMovement.png">Your Movement Phase</td><td background="/aos4/img/abCutRight.png" style="width:10px; filter: brightness(0) saturate(100%) invert(38%) sepia(0%) saturate(1927%) hue-rotate(171deg) brightness(95%) contrast(90%);"></td><td style="width:0px; position:absolute;"></td></tr></tbody></table><div style="border-color:#606362" class="abBody abNoReaction"><b>WARP-AMBUSH</b></br><b>Declare:</b> You can only use this ability if this unit is <b>in the tunnels below</b>.<br><br><b>Effect:</b> Roll a dice and pick one of the following effects.<br><br>•  On a 4+, pick an enemy unit that is more than 6" from all other enemy units. You can set up this unit on the battlefield in combat with that enemy unit and not in combat with any other enemy units. Then, if another friendly unit was set up <b>in the tunnels below</b> with the ‘Tunnel Skulkers’ ability, you can set up that unit wholly within 6" of this unit, in combat with that enemy unit, and not in combat with any other enemy units.<br><br>•  You can set up this unit anywhere on the battlefield more than 9" from all enemy units. Then, if another friendly unit was set up <b>in the tunnels below</b> with the ‘Tunnel Skulkers’ ability, you can set up that unit wholly within 6" of this unit and more than 9" from all enemy units.</div><div><br></div></div></div></div></div>
+</div></div><div style="clear:both"></div></div><div style="clear:both"></div>
+<!--noindex--><div class="tooltip_templates"><span id="tooltip_content00001"><div class="tooltip_header">17.2 Mortal Damage</div><a href="/aos4/the-rules/the-core-rules/#Mortal-Damage"><div class="tooltip_link"></div></a><div style="clear:both"></div>
+Some abilities inflict <b>mortal damage</b>. If an ability inflicts mortal damage on a unit, add that number of damage points to the unit’s damage pool for that ability (<a href="/aos4/the-rules/the-core-rules/#Allocating-Damage">see 18.2 Allocating Damage</a>).
+</span></div><div class="tooltip_templates"><span id="tooltip_content00002"><div class="BreakInsideAvoid"><table width="100%" border="0" cellspacing="0" cellpadding="0"><tbody><tr><td background="/aos4/img/abCutLeft.png" style="width:10px; filter: brightness(0) saturate(100%) invert(38%) sepia(0%) saturate(1927%) hue-rotate(171deg) brightness(95%) contrast(90%);"></td><td class="abHeader" bgcolor="#606362"><img class="abLogo" src="/aos4/img/abMovement.png">Your Movement Phase</td><td background="/aos4/img/abCutRight.png" style="width:10px; filter: brightness(0) saturate(100%) invert(38%) sepia(0%) saturate(1927%) hue-rotate(171deg) brightness(95%) contrast(90%);"></td><td style="width:0px; position:absolute;"></td></tr></tbody></table><div style="border-color:#606362" class="abBody abNoReaction"><b>RETREAT<span class="ShowFluff">:</span></b> <span class="ShowFluff legend4">The fighters disengage from combat, though at the cost of lowering their defences.<br><div class="spc"></div></span><div><br></div><b>Declare:</b> Pick a friendly unit that is <b>in combat</b> to use this ability.<br><br><b>Effect:</b> Inflict <b>D3 <span class="tooltip00001" data-tooltip-content="#tooltip_content00001"><span class="tt kwbu">mortal</span> <span class="tt kwbu">damage</span></span></b> on that unit. That unit can move a distance up to its <b>Move</b> characteristic. That unit <b>can</b> move through the <a href="/aos4/the-rules/the-core-rules/#Combat-Range">combat ranges</a> of any enemy units but <b>cannot</b> end that move within an enemy unit’s combat range.</div><div class="abKeywords" style="border-color:#606362"><table width="100%" border="0" cellspacing="0" cellpadding="0"><tbody><tr><td bgcolor="#606362" class="abHeader abKeywordsBody"><span class="kwb">KEYWORDS</span></td><td class="abKeywordsBodyText abNoReaction"><span class="kwb">CORE,</span> <span class="kwb">MOVE,</span> <span class="kwb">RETREAT</span></td></tr></tbody></table></div></div></span></div><div class="tooltip_templates"><span id="tooltip_content00003"><div class="tooltip_header">7.0 Combat Range</div><a href="/aos4/the-rules/the-core-rules/#Combat-Range"><div class="tooltip_link"></div></a><div style="clear:both"></div>
+<div class="Columns2"><div class="BreakInsideAvoid">Each model has a <b>combat range</b> that extends 3" horizontally from its base and any distance vertically from that circle to form a cylinder. The combat range of a unit extends 3" horizontally and any distance vertically from every model in that unit. Units from opposing armies that are within each other’s combat range and that are <b><a href="/aos4/the-rules/the-core-rules/#Visibility">visible</a></b> to each other are <b>in combat</b> with each other. When a unit that is not in combat enters the combat range of a visible enemy unit, it <b>moves into combat</b>.<br>A model is considered to be in combat with an enemy unit if that unit is within the model’s combat range and visible to it’<br><br></div><div class="BreakInsideAvoid Corner22r" style="padding:0px;"><table class=" collapse" border="0" cellpadding="0" cellspacing="0" ><tbody><tr><td class="Corner22r_1"></td><td class="Corner22r_2"></td><td class="Corner22r_3"></td></tr><tr><td class="Corner22r_8"></td><td class="Corner22r_9"><ul><li>A unit’s combat range extends 3" out from every model in that unit.</li><li>If any enemy models are within a unit’s combat range and visible to it, that unit is in combat.</li></ul></td><td class="Corner22r_4"></td></tr><tr><td class="Corner22r_7"></td><td class="Corner22r_6"></td><td class="Corner22r_5"></td></tr></tbody></table></div></div>
+<div class="faqErrataStrat"><div class="faqErrataSpoiler"><div class="faqErrataHead"><h3>FAQ / Errata</h3></div><div class="faqErrataSpoilerBody"><div class="faqErrataSecH">FAQ</div><div class="faq BreakInsideAvoid"><table width="100%" border="0" bordercolor="#888" cellspacing="0" cellpadding="4"><tr class="faq_Q_line"><td align="center" class="faq_Q">Q:</td><td><i>If a model in base-to-base contact with an enemy model <span class="tooltip00002" data-tooltip-content="#tooltip_content00002"><span class="tt kwbu">retreats</span></span> 3" directly away from the enemy model, is it still <a href="/aos4/the-rules/the-core-rules/#Combat-Range">in combat</a> with that enemy model?</i></td></tr><tr><td align="center" class="faq_A">A:</td><td><div style="margin-top:1px">No.</div></td></tr></tbody></table></div>
+<div class="faqErrataSecH">Errata</div><div class="BreakInsideAvoid"><div class="errata_H">Addenda: 7.0 Combat Range</div><div class="errata">Add the following:<br><br>‘A model is considered to be in combat with an enemy unit if that unit is within the model’s combat range and visible to it.’</div></div>
+</div></div></div>
+</span></div><div class="tooltip_templates"><span id="tooltip_content00046"><p>The non-<span class="kwb">MONSTER</span> <span class="kwb">SKAVEN</span> keyword is used in the following Skaven warscrolls:</p><div class="Columns2"><div class="kwVisChk" style="clear:both; margin-bottom:8px;"><div class="BatRole">Cavalry Hero</div><div class="BreakInsideAvoid"><div  style="padding: 1px 10px 1px 15px"><span class="bl0">•&nbsp;</span><a href="/aos4/factions/skaven/Clawlord-on-Gnaw-beast" class="cnClr">Clawlord on Gnaw-beast</a></div></div><div style="clear:both"></div></div><div class="kwVisChk" style="clear:both; margin-bottom:8px;"><div class="BatRole">Infantry Hero</div><div class="BreakInsideAvoid"><div  style="padding: 1px 10px 1px 15px"><span class="bl0">•&nbsp;</span><a href="/aos4/factions/skaven/Arch-Warlock" class="cnClr">Arch-Warlock</a></div></div><div style="clear:both"></div><div  style="padding: 1px 10px 1px 15px"><span class="bl0">•&nbsp;</span><a href="/aos4/factions/skaven/Clawlord" class="cnClr">Clawlord</a></div><div style="clear:both"></div><div  style="padding: 1px 10px 1px 15px"><span class="bl0">•&nbsp;</span><a href="/aos4/factions/skaven/Deathmaster" class="cnClr">Deathmaster</a></div><div style="clear:both"></div><div  style="padding: 1px 10px 1px 15px"><span class="bl0">•&nbsp;</span><a href="/aos4/factions/skaven/Grey-Seer" class="cnClr">Grey Seer</a></div><div style="clear:both"></div><div  style="padding: 1px 10px 1px 15px"><span class="bl0">•&nbsp;</span><a href="/aos4/factions/skaven/Krittok-Foulblade" class="cnClr">Krittok Foulblade</a></div><div style="clear:both"></div><div  style="padding: 1px 10px 1px 15px"><span class="bl0">•&nbsp;</span><a href="/aos4/factions/skaven/Master-Moulder" class="cnClr">Master Moulder</a></div><div style="clear:both"></div><div  style="padding: 1px 10px 1px 15px"><span class="bl0">•&nbsp;</span><a href="/aos4/factions/skaven/Warlock-Bombardier" class="cnClr">Warlock Bombardier</a></div><div style="clear:both"></div><div  style="padding: 1px 10px 1px 15px"><span class="bl0">•&nbsp;</span><a href="/aos4/factions/skaven/Warlock-Engineer" class="cnClr">Warlock Engineer</a></div><div style="clear:both"></div><div  style="padding: 1px 10px 1px 15px"><span class="bl0">•&nbsp;</span><a href="/aos4/factions/skaven/Warlock-Galvaneer" class="cnClr">Warlock Galvaneer</a></div><div style="clear:both"></div><div  style="padding: 1px 10px 1px 15px"><span class="bl0">•&nbsp;</span><img class="tooltip logo2" title="Supplement. Battletome Supplement: Skaven Eshin (4th edition)" src="/aos4/img/expansions/SKN_logo2.png"><a href="/aos4/factions/skaven/Deathmaster-Crixxit" class="cnClr">Deathmaster Crixxit</a></div><div style="clear:both"></div><div  class="clFl sLegendary" style="padding: 1px 10px 1px 15px"><span class="bl0">•&nbsp;</span><img class="tooltip logo2" title="Warscroll. Legends Warscrolls (4th edition)" src="/aos4/img/expansions/Legends_logo2.png"><a href="/aos4/factions/skaven/Plague-Priest" class="cnClr">Plague Priest</a></div><div style="clear:both"></div></div><div class="kwVisChk" style="clear:both; margin-bottom:8px;"><div class="BatRole">War Machine Hero</div><div class="BreakInsideAvoid"><div  style="padding: 1px 10px 1px 15px"><span class="bl0">•&nbsp;</span><a href="/aos4/factions/skaven/Grey-Seer-on-Screaming-Bell" class="cnClr">Grey Seer on Screaming Bell</a></div></div><div style="clear:both"></div><div  style="padding: 1px 10px 1px 15px"><span class="bl0">•&nbsp;</span><a href="/aos4/factions/skaven/Plague-Priest-on-Plague-Furnace" class="cnClr">Plague Priest on Plague Furnace</a></div><div style="clear:both"></div><div  style="padding: 1px 10px 1px 15px"><span class="bl0">•&nbsp;</span><img class="tooltip logo2" title="Expansion. Scourge of Aqshy - Skaven (4th edition)" src="/aos4/img/expansions/SoA_logo2.png"><a href="/aos4/factions/skaven/Scourge-of-Aqshy-Grey-Seer-on-Screaming-Bell" class="cnClr">Scourge of Aqshy Grey Seer on Screaming Bell</a></div><div style="clear:both"></div><div  class="clFl sRarelyUsed" style="padding: 1px 10px 1px 15px"><span class="bl0">•&nbsp;</span><img class="tooltip logo2" title="Expansion. Scourge of Ghyran - Skaven (4th edition)" src="/aos4/img/expansions/GHYRAN_logo2.png"><a href="/aos4/factions/skaven/Scourge-of-Ghyran-Grey-Seer-on-Screaming-Bell" class="cnClr">Scourge of Ghyran Grey Seer on Screaming Bell</a></div><div style="clear:both"></div></div><div class="kwVisChk" style="clear:both; margin-bottom:8px;"><div class="BatRole">Infantry</div><div class="BreakInsideAvoid"><div  style="padding: 1px 10px 1px 15px"><span class="bl0">•&nbsp;</span><a href="/aos4/factions/skaven/Acolyte-Globadiers" class="cnClr">Acolyte Globadiers</a></div></div><div style="clear:both"></div><div  style="padding: 1px 10px 1px 15px"><span class="bl0">•&nbsp;</span><a href="/aos4/factions/skaven/Clanrats" class="cnClr">Clanrats</a></div><div style="clear:both"></div><div  style="padding: 1px 10px 1px 15px"><span class="bl0">•&nbsp;</span><a href="/aos4/factions/skaven/Plague-Monks" class="cnClr">Plague Monks</a></div><div style="clear:both"></div><div  style="padding: 1px 10px 1px 15px"><span class="bl0">•&nbsp;</span><a href="/aos4/factions/skaven/Plaguepack" class="cnClr">Plaguepack</a></div><div style="clear:both"></div><div  style="padding: 1px 10px 1px 15px"><span class="bl0">•&nbsp;</span><a href="/aos4/factions/skaven/Rat-Ogors" class="cnClr">Rat Ogors</a></div><div style="clear:both"></div><div  style="padding: 1px 10px 1px 15px"><span class="bl0">•&nbsp;</span><a href="/aos4/factions/skaven/Ratling-Guns" class="cnClr">Ratling Guns</a></div><div style="clear:both"></div><div  style="padding: 1px 10px 1px 15px"><span class="bl0">•&nbsp;</span><a href="/aos4/factions/skaven/Stormfiends" class="cnClr">Stormfiends</a></div><div style="clear:both"></div><div  style="padding: 1px 10px 1px 15px"><span class="bl0">•&nbsp;</span><a href="/aos4/factions/skaven/Stormvermin" class="cnClr">Stormvermin</a></div><div style="clear:both"></div><div  style="padding: 1px 10px 1px 15px"><span class="bl0">•&nbsp;</span><a href="/aos4/factions/skaven/Warpfire-Throwers" class="cnClr">Warpfire Throwers</a></div><div style="clear:both"></div><div  style="padding: 1px 10px 1px 15px"><span class="bl0">•&nbsp;</span><a href="/aos4/factions/skaven/Warplock-Jezzails" class="cnClr">Warplock Jezzails</a></div><div style="clear:both"></div><div  style="padding: 1px 10px 1px 15px"><span class="bl0">•&nbsp;</span><a href="/aos4/factions/skaven/Warpvolt-Scourgers" class="cnClr">Warpvolt Scourgers</a></div><div style="clear:both"></div><div  style="padding: 1px 10px 1px 15px"><span class="bl0">•&nbsp;</span><img class="tooltip logo2" title="Supplement. Battletome Supplement: Skaven Eshin (4th edition)" src="/aos4/img/expansions/SKN_logo2.png"><a href="/aos4/factions/skaven/Gutter-Runners-1" class="cnClr">Gutter Runners</a></div><div style="clear:both"></div><div  style="padding: 1px 10px 1px 15px"><span class="bl0">•&nbsp;</span><img class="tooltip logo2" title="Supplement. Battletome Supplement: Skaven Eshin (4th edition)" src="/aos4/img/expansions/SKN_logo2.png"><a href="/aos4/factions/skaven/Night-Runners" class="cnClr">Night Runners</a></div><div style="clear:both"></div><div  class="clFl sLegendary" style="padding: 1px 10px 1px 15px"><span class="bl0">•&nbsp;</span><img class="tooltip logo2" title="Warscroll. Legends Warscrolls (4th edition)" src="/aos4/img/expansions/Legends_logo2.png"><a href="/aos4/factions/skaven/Plague-Censer-Bearer" class="cnClr">Plague Censer Bearer</a></div><div style="clear:both"></div><div  class="clFl sLegendary" style="padding: 1px 10px 1px 15px"><span class="bl0">•&nbsp;</span><img class="tooltip logo2" title="Warscroll. Legends Warscrolls (4th edition)" src="/aos4/img/expansions/Legends_logo2.png"><a href="/aos4/factions/skaven/Skabbik-s-Plaguepack" class="cnClr">Skabbik’s Plaguepack</a></div><div style="clear:both"></div><div  class="clFl sLegendary" style="padding: 1px 10px 1px 15px"><span class="bl0">•&nbsp;</span><img class="tooltip logo2" title="Warscroll. Legends Warscrolls (4th edition)" src="/aos4/img/expansions/Legends_logo2.png"><a href="/aos4/factions/skaven/Skittershank-s-Clawpack" class="cnClr">Skittershank’s Clawpack</a></div><div style="clear:both"></div><div  class="clFl sLegendary" style="padding: 1px 10px 1px 15px"><span class="bl0">•&nbsp;</span><img class="tooltip logo2" title="Warscroll. Legends Warscrolls (4th edition)" src="/aos4/img/expansions/Legends_logo2.png"><a href="/aos4/factions/skaven/Spiteclaw-s-Swarm" class="cnClr">Spiteclaw’s Swarm</a></div><div style="clear:both"></div><div  class="clFl sLegendary" style="padding: 1px 10px 1px 15px"><span class="bl0">•&nbsp;</span><img class="tooltip logo2" title="Warscroll. Legends Warscrolls (4th edition)" src="/aos4/img/expansions/Legends_logo2.png"><a href="/aos4/factions/skaven/Zikkit-s-Tunnelpack" class="cnClr">Zikkit’s Tunnelpack</a></div><div style="clear:both"></div></div><div class="kwVisChk" style="clear:both; margin-bottom:8px;"><div class="BatRole">War Machine</div><div class="BreakInsideAvoid"><div  style="padding: 1px 10px 1px 15px"><span class="bl0">•&nbsp;</span><a href="/aos4/factions/skaven/Doom-Flayers" class="cnClr">Doom-Flayers</a></div></div><div style="clear:both"></div><div  style="padding: 1px 10px 1px 15px"><span class="bl0">•&nbsp;</span><a href="/aos4/factions/skaven/Doomwheel" class="cnClr">Doomwheel</a></div><div style="clear:both"></div><div  style="padding: 1px 10px 1px 15px"><span class="bl0">•&nbsp;</span><a href="/aos4/factions/skaven/Plagueclaw" class="cnClr">Plagueclaw</a></div><div style="clear:both"></div><div  style="padding: 1px 10px 1px 15px"><span class="bl0">•&nbsp;</span><a href="/aos4/factions/skaven/Ratling-Warpblaster" class="cnClr">Ratling Warpblaster</a></div><div style="clear:both"></div><div  style="padding: 1px 10px 1px 15px"><span class="bl0">•&nbsp;</span><a href="/aos4/factions/skaven/Warp-Lightning-Cannon" class="cnClr">Warp Lightning Cannon</a></div><div style="clear:both"></div><div  style="padding: 1px 10px 1px 15px"><span class="bl0">•&nbsp;</span><a href="/aos4/factions/skaven/Warp-Grinder" class="cnClr">Warp-Grinder</a></div><div style="clear:both"></div></div><div class="kwVisChk" style="clear:both; margin-bottom:8px;"><div class="BatRole">Endless Spell</div><div class="BreakInsideAvoid"><div  style="padding: 1px 10px 1px 15px"><span class="bl0">•&nbsp;</span><a href="/aos4/factions/skaven/Bell-of-Doom" class="cnClr">Bell of Doom</a></div></div><div style="clear:both"></div><div  style="padding: 1px 10px 1px 15px"><span class="bl0">•&nbsp;</span><a href="/aos4/factions/skaven/Vermintide" class="cnClr">Vermintide</a></div><div style="clear:both"></div><div  style="padding: 1px 10px 1px 15px"><span class="bl0">•&nbsp;</span><a href="/aos4/factions/skaven/Warp-Lightning-Vortex" class="cnClr">Warp Lightning Vortex</a></div><div style="clear:both"></div></div><div class="kwVisChk" style="clear:both; margin-bottom:8px;"><div class="BatRole">Faction Terrain</div><div class="BreakInsideAvoid"><div  style="padding: 1px 10px 1px 15px"><span class="bl0">•&nbsp;</span><a href="/aos4/factions/skaven/Gnawhole" class="cnClr">Gnawhole</a></div></div><div style="clear:both"></div></div></div></span></div><div class="tooltip_templates"><span id="tooltip_content00063"><p>The <span class="kwb">SKRYRE</span> and <span class="kwb">WAR</span> <span class="kwb">MACHINE</span> keywords are used in the following Skaven warscrolls:</p><div class="kwVisChk" style="clear:both; margin-bottom:8px;"><div class="BatRole">War Machine</div><div class="BreakInsideAvoid"><div  style="padding: 1px 10px 1px 15px"><span class="bl0">•&nbsp;</span><a href="/aos4/factions/skaven/Doom-Flayers" class="cnClr">Doom-Flayers</a></div></div><div style="clear:both"></div><div  style="padding: 1px 10px 1px 15px"><span class="bl0">•&nbsp;</span><a href="/aos4/factions/skaven/Doomwheel" class="cnClr">Doomwheel</a></div><div style="clear:both"></div><div  style="padding: 1px 10px 1px 15px"><span class="bl0">•&nbsp;</span><a href="/aos4/factions/skaven/Ratling-Warpblaster" class="cnClr">Ratling Warpblaster</a></div><div style="clear:both"></div><div  style="padding: 1px 10px 1px 15px"><span class="bl0">•&nbsp;</span><a href="/aos4/factions/skaven/Warp-Lightning-Cannon" class="cnClr">Warp Lightning Cannon</a></div><div style="clear:both"></div><div  style="padding: 1px 10px 1px 15px"><span class="bl0">•&nbsp;</span><a href="/aos4/factions/skaven/Warp-Grinder" class="cnClr">Warp-Grinder</a></div><div style="clear:both"></div></div></span></div><div class="tooltip_templates"><span id="tooltip_contentCHAOS"><p>The <span class="kwb">CHAOS</span> keyword is used in the following Skaven warscrolls:</p><div class="Columns2"><div class="kwVisChk" style="clear:both; margin-bottom:8px;"><div class="BatRole">Cavalry Hero</div><div class="BreakInsideAvoid"><div  style="padding: 1px 10px 1px 15px"><span class="bl0">•&nbsp;</span><a href="/aos4/factions/skaven/Clawlord-on-Gnaw-beast" class="cnClr">Clawlord on Gnaw-beast</a></div></div><div style="clear:both"></div></div><div class="kwVisChk" style="clear:both; margin-bottom:8px;"><div class="BatRole">Infantry Hero</div><div class="BreakInsideAvoid"><div  style="padding: 1px 10px 1px 15px"><span class="bl0">•&nbsp;</span><a href="/aos4/factions/skaven/Arch-Warlock" class="cnClr">Arch-Warlock</a></div></div><div style="clear:both"></div><div  style="padding: 1px 10px 1px 15px"><span class="bl0">•&nbsp;</span><a href="/aos4/factions/skaven/Clawlord" class="cnClr">Clawlord</a></div><div style="clear:both"></div><div  style="padding: 1px 10px 1px 15px"><span class="bl0">•&nbsp;</span><a href="/aos4/factions/skaven/Deathmaster" class="cnClr">Deathmaster</a></div><div style="clear:both"></div><div  style="padding: 1px 10px 1px 15px"><span class="bl0">•&nbsp;</span><a href="/aos4/factions/skaven/Grey-Seer" class="cnClr">Grey Seer</a></div><div style="clear:both"></div><div  style="padding: 1px 10px 1px 15px"><span class="bl0">•&nbsp;</span><a href="/aos4/factions/skaven/Krittok-Foulblade" class="cnClr">Krittok Foulblade</a></div><div style="clear:both"></div><div  style="padding: 1px 10px 1px 15px"><span class="bl0">•&nbsp;</span><a href="/aos4/factions/skaven/Master-Moulder" class="cnClr">Master Moulder</a></div><div style="clear:both"></div><div  style="padding: 1px 10px 1px 15px"><span class="bl0">•&nbsp;</span><a href="/aos4/factions/skaven/Warlock-Bombardier" class="cnClr">Warlock Bombardier</a></div><div style="clear:both"></div><div  style="padding: 1px 10px 1px 15px"><span class="bl0">•&nbsp;</span><a href="/aos4/factions/skaven/Warlock-Engineer" class="cnClr">Warlock Engineer</a></div><div style="clear:both"></div><div  style="padding: 1px 10px 1px 15px"><span class="bl0">•&nbsp;</span><a href="/aos4/factions/skaven/Warlock-Galvaneer" class="cnClr">Warlock Galvaneer</a></div><div style="clear:both"></div><div  style="padding: 1px 10px 1px 15px"><span class="bl0">•&nbsp;</span><img class="tooltip logo2" title="Supplement. Battletome Supplement: Skaven Eshin (4th edition)" src="/aos4/img/expansions/SKN_logo2.png"><a href="/aos4/factions/skaven/Deathmaster-Crixxit" class="cnClr">Deathmaster Crixxit</a></div><div style="clear:both"></div><div  class="clFl sLegendary" style="padding: 1px 10px 1px 15px"><span class="bl0">•&nbsp;</span><img class="tooltip logo2" title="Warscroll. Legends Warscrolls (4th edition)" src="/aos4/img/expansions/Legends_logo2.png"><a href="/aos4/factions/skaven/Plague-Priest" class="cnClr">Plague Priest</a></div><div style="clear:both"></div></div><div class="kwVisChk" style="clear:both; margin-bottom:8px;"><div class="BatRole">Monster Hero</div><div class="BreakInsideAvoid"><div  style="padding: 1px 10px 1px 15px"><span class="bl0">•&nbsp;</span><a href="/aos4/factions/skaven/Lord-Skreech-Verminking" class="cnClr">Lord Skreech Verminking</a></div></div><div style="clear:both"></div><div  style="padding: 1px 10px 1px 15px"><span class="bl0">•&nbsp;</span><a href="/aos4/factions/skaven/Thanquol-on-Boneripper" class="cnClr">Thanquol on Boneripper</a></div><div style="clear:both"></div><div  style="padding: 1px 10px 1px 15px"><span class="bl0">•&nbsp;</span><a href="/aos4/factions/skaven/Verminlord-Corruptor" class="cnClr">Verminlord Corruptor</a></div><div style="clear:both"></div><div  style="padding: 1px 10px 1px 15px"><span class="bl0">•&nbsp;</span><a href="/aos4/factions/skaven/Verminlord-Deceiver" class="cnClr">Verminlord Deceiver</a></div><div style="clear:both"></div><div  style="padding: 1px 10px 1px 15px"><span class="bl0">•&nbsp;</span><a href="/aos4/factions/skaven/Verminlord-Warbringer" class="cnClr">Verminlord Warbringer</a></div><div style="clear:both"></div><div  style="padding: 1px 10px 1px 15px"><span class="bl0">•&nbsp;</span><a href="/aos4/factions/skaven/Verminlord-Warpseer" class="cnClr">Verminlord Warpseer</a></div><div style="clear:both"></div><div  style="padding: 1px 10px 1px 15px"><span class="bl0">•&nbsp;</span><a href="/aos4/factions/skaven/Vizzik-Skour-Prophet-of-the-Horned-Rat" class="cnClr">Vizzik Skour, Prophet of the Horned Rat</a></div><div style="clear:both"></div><div  style="padding: 1px 10px 1px 15px"><span class="bl0">•&nbsp;</span><img class="tooltip logo2" title="Expansion. Scourge of Aqshy - Skaven (4th edition)" src="/aos4/img/expansions/SoA_logo2.png"><a href="/aos4/factions/skaven/Scourge-of-Aqshy-Verminlord-Corruptor" class="cnClr">Scourge of Aqshy Verminlord Corruptor</a></div><div style="clear:both"></div></div><div class="kwVisChk" style="clear:both; margin-bottom:8px;"><div class="BatRole">War Machine Hero</div><div class="BreakInsideAvoid"><div  style="padding: 1px 10px 1px 15px"><span class="bl0">•&nbsp;</span><a href="/aos4/factions/skaven/Grey-Seer-on-Screaming-Bell" class="cnClr">Grey Seer on Screaming Bell</a></div></div><div style="clear:both"></div><div  style="padding: 1px 10px 1px 15px"><span class="bl0">•&nbsp;</span><a href="/aos4/factions/skaven/Plague-Priest-on-Plague-Furnace" class="cnClr">Plague Priest on Plague Furnace</a></div><div style="clear:both"></div><div  style="padding: 1px 10px 1px 15px"><span class="bl0">•&nbsp;</span><img class="tooltip logo2" title="Expansion. Scourge of Aqshy - Skaven (4th edition)" src="/aos4/img/expansions/SoA_logo2.png"><a href="/aos4/factions/skaven/Scourge-of-Aqshy-Grey-Seer-on-Screaming-Bell" class="cnClr">Scourge of Aqshy Grey Seer on Screaming Bell</a></div><div style="clear:both"></div><div  class="clFl sRarelyUsed" style="padding: 1px 10px 1px 15px"><span class="bl0">•&nbsp;</span><img class="tooltip logo2" title="Expansion. Scourge of Ghyran - Skaven (4th edition)" src="/aos4/img/expansions/GHYRAN_logo2.png"><a href="/aos4/factions/skaven/Scourge-of-Ghyran-Grey-Seer-on-Screaming-Bell" class="cnClr">Scourge of Ghyran Grey Seer on Screaming Bell</a></div><div style="clear:both"></div></div><div class="kwVisChk" style="clear:both; margin-bottom:8px;"><div class="BatRole">Infantry</div><div class="BreakInsideAvoid"><div  style="padding: 1px 10px 1px 15px"><span class="bl0">•&nbsp;</span><a href="/aos4/factions/skaven/Acolyte-Globadiers" class="cnClr">Acolyte Globadiers</a></div></div><div style="clear:both"></div><div  style="padding: 1px 10px 1px 15px"><span class="bl0">•&nbsp;</span><a href="/aos4/factions/skaven/Clanrats" class="cnClr">Clanrats</a></div><div style="clear:both"></div><div  style="padding: 1px 10px 1px 15px"><span class="bl0">•&nbsp;</span><a href="/aos4/factions/skaven/Plague-Monks" class="cnClr">Plague Monks</a></div><div style="clear:both"></div><div  style="padding: 1px 10px 1px 15px"><span class="bl0">•&nbsp;</span><a href="/aos4/factions/skaven/Plaguepack" class="cnClr">Plaguepack</a></div><div style="clear:both"></div><div  style="padding: 1px 10px 1px 15px"><span class="bl0">•&nbsp;</span><a href="/aos4/factions/skaven/Rat-Ogors" class="cnClr">Rat Ogors</a></div><div style="clear:both"></div><div  style="padding: 1px 10px 1px 15px"><span class="bl0">•&nbsp;</span><a href="/aos4/factions/skaven/Ratling-Guns" class="cnClr">Ratling Guns</a></div><div style="clear:both"></div><div  style="padding: 1px 10px 1px 15px"><span class="bl0">•&nbsp;</span><a href="/aos4/factions/skaven/Stormfiends" class="cnClr">Stormfiends</a></div><div style="clear:both"></div><div  style="padding: 1px 10px 1px 15px"><span class="bl0">•&nbsp;</span><a href="/aos4/factions/skaven/Stormvermin" class="cnClr">Stormvermin</a></div><div style="clear:both"></div><div  style="padding: 1px 10px 1px 15px"><span class="bl0">•&nbsp;</span><a href="/aos4/factions/skaven/Warpfire-Throwers" class="cnClr">Warpfire Throwers</a></div><div style="clear:both"></div><div  style="padding: 1px 10px 1px 15px"><span class="bl0">•&nbsp;</span><a href="/aos4/factions/skaven/Warplock-Jezzails" class="cnClr">Warplock Jezzails</a></div><div style="clear:both"></div><div  style="padding: 1px 10px 1px 15px"><span class="bl0">•&nbsp;</span><a href="/aos4/factions/skaven/Warpvolt-Scourgers" class="cnClr">Warpvolt Scourgers</a></div><div style="clear:both"></div><div  style="padding: 1px 10px 1px 15px"><span class="bl0">•&nbsp;</span><img class="tooltip logo2" title="Supplement. Battletome Supplement: Skaven Eshin (4th edition)" src="/aos4/img/expansions/SKN_logo2.png"><a href="/aos4/factions/skaven/Gutter-Runners-1" class="cnClr">Gutter Runners</a></div><div style="clear:both"></div><div  style="padding: 1px 10px 1px 15px"><span class="bl0">•&nbsp;</span><img class="tooltip logo2" title="Supplement. Battletome Supplement: Skaven Eshin (4th edition)" src="/aos4/img/expansions/SKN_logo2.png"><a href="/aos4/factions/skaven/Night-Runners" class="cnClr">Night Runners</a></div><div style="clear:both"></div><div  class="clFl sLegendary" style="padding: 1px 10px 1px 15px"><span class="bl0">•&nbsp;</span><img class="tooltip logo2" title="Warscroll. Legends Warscrolls (4th edition)" src="/aos4/img/expansions/Legends_logo2.png"><a href="/aos4/factions/skaven/Plague-Censer-Bearer" class="cnClr">Plague Censer Bearer</a></div><div style="clear:both"></div><div  class="clFl sLegendary" style="padding: 1px 10px 1px 15px"><span class="bl0">•&nbsp;</span><img class="tooltip logo2" title="Warscroll. Legends Warscrolls (4th edition)" src="/aos4/img/expansions/Legends_logo2.png"><a href="/aos4/factions/skaven/Skabbik-s-Plaguepack" class="cnClr">Skabbik’s Plaguepack</a></div><div style="clear:both"></div><div  class="clFl sLegendary" style="padding: 1px 10px 1px 15px"><span class="bl0">•&nbsp;</span><img class="tooltip logo2" title="Warscroll. Legends Warscrolls (4th edition)" src="/aos4/img/expansions/Legends_logo2.png"><a href="/aos4/factions/skaven/Skittershank-s-Clawpack" class="cnClr">Skittershank’s Clawpack</a></div><div style="clear:both"></div><div  class="clFl sLegendary" style="padding: 1px 10px 1px 15px"><span class="bl0">•&nbsp;</span><img class="tooltip logo2" title="Warscroll. Legends Warscrolls (4th edition)" src="/aos4/img/expansions/Legends_logo2.png"><a href="/aos4/factions/skaven/Spiteclaw-s-Swarm" class="cnClr">Spiteclaw’s Swarm</a></div><div style="clear:both"></div><div  class="clFl sLegendary" style="padding: 1px 10px 1px 15px"><span class="bl0">•&nbsp;</span><img class="tooltip logo2" title="Warscroll. Legends Warscrolls (4th edition)" src="/aos4/img/expansions/Legends_logo2.png"><a href="/aos4/factions/skaven/Zikkit-s-Tunnelpack" class="cnClr">Zikkit’s Tunnelpack</a></div><div style="clear:both"></div></div><div class="kwVisChk" style="clear:both; margin-bottom:8px;"><div class="BatRole">Monster</div><div class="BreakInsideAvoid"><div  style="padding: 1px 10px 1px 15px"><span class="bl0">•&nbsp;</span><a href="/aos4/factions/skaven/Brood-Terror" class="cnClr">Brood Terror</a></div></div><div style="clear:both"></div><div  style="padding: 1px 10px 1px 15px"><span class="bl0">•&nbsp;</span><a href="/aos4/factions/skaven/Hell-Pit-Abomination" class="cnClr">Hell Pit Abomination</a></div><div style="clear:both"></div><div  class="clFl sRarelyUsed" style="padding: 1px 10px 1px 15px"><span class="bl0">•&nbsp;</span><img class="tooltip logo2" title="Expansion. Scourge of Ghyran - Skaven (4th edition)" src="/aos4/img/expansions/GHYRAN_logo2.png"><a href="/aos4/factions/skaven/Scourge-of-Ghyran-Brood-Terror" class="cnClr">Scourge of Ghyran Brood Terror</a></div><div style="clear:both"></div></div><div class="kwVisChk" style="clear:both; margin-bottom:8px;"><div class="BatRole">War Machine</div><div class="BreakInsideAvoid"><div  style="padding: 1px 10px 1px 15px"><span class="bl0">•&nbsp;</span><a href="/aos4/factions/skaven/Doom-Flayers" class="cnClr">Doom-Flayers</a></div></div><div style="clear:both"></div><div  style="padding: 1px 10px 1px 15px"><span class="bl0">•&nbsp;</span><a href="/aos4/factions/skaven/Doomwheel" class="cnClr">Doomwheel</a></div><div style="clear:both"></div><div  style="padding: 1px 10px 1px 15px"><span class="bl0">•&nbsp;</span><a href="/aos4/factions/skaven/Plagueclaw" class="cnClr">Plagueclaw</a></div><div style="clear:both"></div><div  style="padding: 1px 10px 1px 15px"><span class="bl0">•&nbsp;</span><a href="/aos4/factions/skaven/Ratling-Warpblaster" class="cnClr">Ratling Warpblaster</a></div><div style="clear:both"></div><div  style="padding: 1px 10px 1px 15px"><span class="bl0">•&nbsp;</span><a href="/aos4/factions/skaven/Warp-Lightning-Cannon" class="cnClr">Warp Lightning Cannon</a></div><div style="clear:both"></div><div  style="padding: 1px 10px 1px 15px"><span class="bl0">•&nbsp;</span><a href="/aos4/factions/skaven/Warp-Grinder" class="cnClr">Warp-Grinder</a></div><div style="clear:both"></div></div><div class="kwVisChk" style="clear:both; margin-bottom:8px;"><div class="BatRole">Endless Spell</div><div class="BreakInsideAvoid"><div  style="padding: 1px 10px 1px 15px"><span class="bl0">•&nbsp;</span><a href="/aos4/factions/skaven/Bell-of-Doom" class="cnClr">Bell of Doom</a></div></div><div style="clear:both"></div><div  style="padding: 1px 10px 1px 15px"><span class="bl0">•&nbsp;</span><a href="/aos4/factions/skaven/Vermintide" class="cnClr">Vermintide</a></div><div style="clear:both"></div><div  style="padding: 1px 10px 1px 15px"><span class="bl0">•&nbsp;</span><a href="/aos4/factions/skaven/Warp-Lightning-Vortex" class="cnClr">Warp Lightning Vortex</a></div><div style="clear:both"></div></div><div class="kwVisChk" style="clear:both; margin-bottom:8px;"><div class="BatRole">Faction Terrain</div><div class="BreakInsideAvoid"><div  style="padding: 1px 10px 1px 15px"><span class="bl0">•&nbsp;</span><a href="/aos4/factions/skaven/Gnawhole" class="cnClr">Gnawhole</a></div></div><div style="clear:both"></div></div></div></span></div><div class="tooltip_templates"><span id="tooltip_contentSKAVEN"><p>The <span class="kwb">SKAVEN</span> keyword is used in the following Skaven warscrolls:</p><div class="Columns2"><div class="kwVisChk" style="clear:both; margin-bottom:8px;"><div class="BatRole">Cavalry Hero</div><div class="BreakInsideAvoid"><div  style="padding: 1px 10px 1px 15px"><span class="bl0">•&nbsp;</span><a href="/aos4/factions/skaven/Clawlord-on-Gnaw-beast" class="cnClr">Clawlord on Gnaw-beast</a></div></div><div style="clear:both"></div></div><div class="kwVisChk" style="clear:both; margin-bottom:8px;"><div class="BatRole">Infantry Hero</div><div class="BreakInsideAvoid"><div  style="padding: 1px 10px 1px 15px"><span class="bl0">•&nbsp;</span><a href="/aos4/factions/skaven/Arch-Warlock" class="cnClr">Arch-Warlock</a></div></div><div style="clear:both"></div><div  style="padding: 1px 10px 1px 15px"><span class="bl0">•&nbsp;</span><a href="/aos4/factions/skaven/Clawlord" class="cnClr">Clawlord</a></div><div style="clear:both"></div><div  style="padding: 1px 10px 1px 15px"><span class="bl0">•&nbsp;</span><a href="/aos4/factions/skaven/Deathmaster" class="cnClr">Deathmaster</a></div><div style="clear:both"></div><div  style="padding: 1px 10px 1px 15px"><span class="bl0">•&nbsp;</span><a href="/aos4/factions/skaven/Grey-Seer" class="cnClr">Grey Seer</a></div><div style="clear:both"></div><div  style="padding: 1px 10px 1px 15px"><span class="bl0">•&nbsp;</span><a href="/aos4/factions/skaven/Krittok-Foulblade" class="cnClr">Krittok Foulblade</a></div><div style="clear:both"></div><div  style="padding: 1px 10px 1px 15px"><span class="bl0">•&nbsp;</span><a href="/aos4/factions/skaven/Master-Moulder" class="cnClr">Master Moulder</a></div><div style="clear:both"></div><div  style="padding: 1px 10px 1px 15px"><span class="bl0">•&nbsp;</span><a href="/aos4/factions/skaven/Warlock-Bombardier" class="cnClr">Warlock Bombardier</a></div><div style="clear:both"></div><div  style="padding: 1px 10px 1px 15px"><span class="bl0">•&nbsp;</span><a href="/aos4/factions/skaven/Warlock-Engineer" class="cnClr">Warlock Engineer</a></div><div style="clear:both"></div><div  style="padding: 1px 10px 1px 15px"><span class="bl0">•&nbsp;</span><a href="/aos4/factions/skaven/Warlock-Galvaneer" class="cnClr">Warlock Galvaneer</a></div><div style="clear:both"></div><div  style="padding: 1px 10px 1px 15px"><span class="bl0">•&nbsp;</span><img class="tooltip logo2" title="Supplement. Battletome Supplement: Skaven Eshin (4th edition)" src="/aos4/img/expansions/SKN_logo2.png"><a href="/aos4/factions/skaven/Deathmaster-Crixxit" class="cnClr">Deathmaster Crixxit</a></div><div style="clear:both"></div><div  class="clFl sLegendary" style="padding: 1px 10px 1px 15px"><span class="bl0">•&nbsp;</span><img class="tooltip logo2" title="Warscroll. Legends Warscrolls (4th edition)" src="/aos4/img/expansions/Legends_logo2.png"><a href="/aos4/factions/skaven/Plague-Priest" class="cnClr">Plague Priest</a></div><div style="clear:both"></div></div><div class="kwVisChk" style="clear:both; margin-bottom:8px;"><div class="BatRole">Monster Hero</div><div class="BreakInsideAvoid"><div  style="padding: 1px 10px 1px 15px"><span class="bl0">•&nbsp;</span><a href="/aos4/factions/skaven/Lord-Skreech-Verminking" class="cnClr">Lord Skreech Verminking</a></div></div><div style="clear:both"></div><div  style="padding: 1px 10px 1px 15px"><span class="bl0">•&nbsp;</span><a href="/aos4/factions/skaven/Thanquol-on-Boneripper" class="cnClr">Thanquol on Boneripper</a></div><div style="clear:both"></div><div  style="padding: 1px 10px 1px 15px"><span class="bl0">•&nbsp;</span><a href="/aos4/factions/skaven/Verminlord-Corruptor" class="cnClr">Verminlord Corruptor</a></div><div style="clear:both"></div><div  style="padding: 1px 10px 1px 15px"><span class="bl0">•&nbsp;</span><a href="/aos4/factions/skaven/Verminlord-Deceiver" class="cnClr">Verminlord Deceiver</a></div><div style="clear:both"></div><div  style="padding: 1px 10px 1px 15px"><span class="bl0">•&nbsp;</span><a href="/aos4/factions/skaven/Verminlord-Warbringer" class="cnClr">Verminlord Warbringer</a></div><div style="clear:both"></div><div  style="padding: 1px 10px 1px 15px"><span class="bl0">•&nbsp;</span><a href="/aos4/factions/skaven/Verminlord-Warpseer" class="cnClr">Verminlord Warpseer</a></div><div style="clear:both"></div><div  style="padding: 1px 10px 1px 15px"><span class="bl0">•&nbsp;</span><a href="/aos4/factions/skaven/Vizzik-Skour-Prophet-of-the-Horned-Rat" class="cnClr">Vizzik Skour, Prophet of the Horned Rat</a></div><div style="clear:both"></div><div  style="padding: 1px 10px 1px 15px"><span class="bl0">•&nbsp;</span><img class="tooltip logo2" title="Expansion. Scourge of Aqshy - Skaven (4th edition)" src="/aos4/img/expansions/SoA_logo2.png"><a href="/aos4/factions/skaven/Scourge-of-Aqshy-Verminlord-Corruptor" class="cnClr">Scourge of Aqshy Verminlord Corruptor</a></div><div style="clear:both"></div></div><div class="kwVisChk" style="clear:both; margin-bottom:8px;"><div class="BatRole">War Machine Hero</div><div class="BreakInsideAvoid"><div  style="padding: 1px 10px 1px 15px"><span class="bl0">•&nbsp;</span><a href="/aos4/factions/skaven/Grey-Seer-on-Screaming-Bell" class="cnClr">Grey Seer on Screaming Bell</a></div></div><div style="clear:both"></div><div  style="padding: 1px 10px 1px 15px"><span class="bl0">•&nbsp;</span><a href="/aos4/factions/skaven/Plague-Priest-on-Plague-Furnace" class="cnClr">Plague Priest on Plague Furnace</a></div><div style="clear:both"></div><div  style="padding: 1px 10px 1px 15px"><span class="bl0">•&nbsp;</span><img class="tooltip logo2" title="Expansion. Scourge of Aqshy - Skaven (4th edition)" src="/aos4/img/expansions/SoA_logo2.png"><a href="/aos4/factions/skaven/Scourge-of-Aqshy-Grey-Seer-on-Screaming-Bell" class="cnClr">Scourge of Aqshy Grey Seer on Screaming Bell</a></div><div style="clear:both"></div><div  class="clFl sRarelyUsed" style="padding: 1px 10px 1px 15px"><span class="bl0">•&nbsp;</span><img class="tooltip logo2" title="Expansion. Scourge of Ghyran - Skaven (4th edition)" src="/aos4/img/expansions/GHYRAN_logo2.png"><a href="/aos4/factions/skaven/Scourge-of-Ghyran-Grey-Seer-on-Screaming-Bell" class="cnClr">Scourge of Ghyran Grey Seer on Screaming Bell</a></div><div style="clear:both"></div></div><div class="kwVisChk" style="clear:both; margin-bottom:8px;"><div class="BatRole">Infantry</div><div class="BreakInsideAvoid"><div  style="padding: 1px 10px 1px 15px"><span class="bl0">•&nbsp;</span><a href="/aos4/factions/skaven/Acolyte-Globadiers" class="cnClr">Acolyte Globadiers</a></div></div><div style="clear:both"></div><div  style="padding: 1px 10px 1px 15px"><span class="bl0">•&nbsp;</span><a href="/aos4/factions/skaven/Clanrats" class="cnClr">Clanrats</a></div><div style="clear:both"></div><div  style="padding: 1px 10px 1px 15px"><span class="bl0">•&nbsp;</span><a href="/aos4/factions/skaven/Plague-Monks" class="cnClr">Plague Monks</a></div><div style="clear:both"></div><div  style="padding: 1px 10px 1px 15px"><span class="bl0">•&nbsp;</span><a href="/aos4/factions/skaven/Plaguepack" class="cnClr">Plaguepack</a></div><div style="clear:both"></div><div  style="padding: 1px 10px 1px 15px"><span class="bl0">•&nbsp;</span><a href="/aos4/factions/skaven/Rat-Ogors" class="cnClr">Rat Ogors</a></div><div style="clear:both"></div><div  style="padding: 1px 10px 1px 15px"><span class="bl0">•&nbsp;</span><a href="/aos4/factions/skaven/Ratling-Guns" class="cnClr">Ratling Guns</a></div><div style="clear:both"></div><div  style="padding: 1px 10px 1px 15px"><span class="bl0">•&nbsp;</span><a href="/aos4/factions/skaven/Stormfiends" class="cnClr">Stormfiends</a></div><div style="clear:both"></div><div  style="padding: 1px 10px 1px 15px"><span class="bl0">•&nbsp;</span><a href="/aos4/factions/skaven/Stormvermin" class="cnClr">Stormvermin</a></div><div style="clear:both"></div><div  style="padding: 1px 10px 1px 15px"><span class="bl0">•&nbsp;</span><a href="/aos4/factions/skaven/Warpfire-Throwers" class="cnClr">Warpfire Throwers</a></div><div style="clear:both"></div><div  style="padding: 1px 10px 1px 15px"><span class="bl0">•&nbsp;</span><a href="/aos4/factions/skaven/Warplock-Jezzails" class="cnClr">Warplock Jezzails</a></div><div style="clear:both"></div><div  style="padding: 1px 10px 1px 15px"><span class="bl0">•&nbsp;</span><a href="/aos4/factions/skaven/Warpvolt-Scourgers" class="cnClr">Warpvolt Scourgers</a></div><div style="clear:both"></div><div  style="padding: 1px 10px 1px 15px"><span class="bl0">•&nbsp;</span><img class="tooltip logo2" title="Supplement. Battletome Supplement: Skaven Eshin (4th edition)" src="/aos4/img/expansions/SKN_logo2.png"><a href="/aos4/factions/skaven/Gutter-Runners-1" class="cnClr">Gutter Runners</a></div><div style="clear:both"></div><div  style="padding: 1px 10px 1px 15px"><span class="bl0">•&nbsp;</span><img class="tooltip logo2" title="Supplement. Battletome Supplement: Skaven Eshin (4th edition)" src="/aos4/img/expansions/SKN_logo2.png"><a href="/aos4/factions/skaven/Night-Runners" class="cnClr">Night Runners</a></div><div style="clear:both"></div><div  class="clFl sLegendary" style="padding: 1px 10px 1px 15px"><span class="bl0">•&nbsp;</span><img class="tooltip logo2" title="Warscroll. Legends Warscrolls (4th edition)" src="/aos4/img/expansions/Legends_logo2.png"><a href="/aos4/factions/skaven/Plague-Censer-Bearer" class="cnClr">Plague Censer Bearer</a></div><div style="clear:both"></div><div  class="clFl sLegendary" style="padding: 1px 10px 1px 15px"><span class="bl0">•&nbsp;</span><img class="tooltip logo2" title="Warscroll. Legends Warscrolls (4th edition)" src="/aos4/img/expansions/Legends_logo2.png"><a href="/aos4/factions/skaven/Skabbik-s-Plaguepack" class="cnClr">Skabbik’s Plaguepack</a></div><div style="clear:both"></div><div  class="clFl sLegendary" style="padding: 1px 10px 1px 15px"><span class="bl0">•&nbsp;</span><img class="tooltip logo2" title="Warscroll. Legends Warscrolls (4th edition)" src="/aos4/img/expansions/Legends_logo2.png"><a href="/aos4/factions/skaven/Skittershank-s-Clawpack" class="cnClr">Skittershank’s Clawpack</a></div><div style="clear:both"></div><div  class="clFl sLegendary" style="padding: 1px 10px 1px 15px"><span class="bl0">•&nbsp;</span><img class="tooltip logo2" title="Warscroll. Legends Warscrolls (4th edition)" src="/aos4/img/expansions/Legends_logo2.png"><a href="/aos4/factions/skaven/Spiteclaw-s-Swarm" class="cnClr">Spiteclaw’s Swarm</a></div><div style="clear:both"></div><div  class="clFl sLegendary" style="padding: 1px 10px 1px 15px"><span class="bl0">•&nbsp;</span><img class="tooltip logo2" title="Warscroll. Legends Warscrolls (4th edition)" src="/aos4/img/expansions/Legends_logo2.png"><a href="/aos4/factions/skaven/Zikkit-s-Tunnelpack" class="cnClr">Zikkit’s Tunnelpack</a></div><div style="clear:both"></div></div><div class="kwVisChk" style="clear:both; margin-bottom:8px;"><div class="BatRole">Monster</div><div class="BreakInsideAvoid"><div  style="padding: 1px 10px 1px 15px"><span class="bl0">•&nbsp;</span><a href="/aos4/factions/skaven/Brood-Terror" class="cnClr">Brood Terror</a></div></div><div style="clear:both"></div><div  style="padding: 1px 10px 1px 15px"><span class="bl0">•&nbsp;</span><a href="/aos4/factions/skaven/Hell-Pit-Abomination" class="cnClr">Hell Pit Abomination</a></div><div style="clear:both"></div><div  class="clFl sRarelyUsed" style="padding: 1px 10px 1px 15px"><span class="bl0">•&nbsp;</span><img class="tooltip logo2" title="Expansion. Scourge of Ghyran - Skaven (4th edition)" src="/aos4/img/expansions/GHYRAN_logo2.png"><a href="/aos4/factions/skaven/Scourge-of-Ghyran-Brood-Terror" class="cnClr">Scourge of Ghyran Brood Terror</a></div><div style="clear:both"></div></div><div class="kwVisChk" style="clear:both; margin-bottom:8px;"><div class="BatRole">War Machine</div><div class="BreakInsideAvoid"><div  style="padding: 1px 10px 1px 15px"><span class="bl0">•&nbsp;</span><a href="/aos4/factions/skaven/Doom-Flayers" class="cnClr">Doom-Flayers</a></div></div><div style="clear:both"></div><div  style="padding: 1px 10px 1px 15px"><span class="bl0">•&nbsp;</span><a href="/aos4/factions/skaven/Doomwheel" class="cnClr">Doomwheel</a></div><div style="clear:both"></div><div  style="padding: 1px 10px 1px 15px"><span class="bl0">•&nbsp;</span><a href="/aos4/factions/skaven/Plagueclaw" class="cnClr">Plagueclaw</a></div><div style="clear:both"></div><div  style="padding: 1px 10px 1px 15px"><span class="bl0">•&nbsp;</span><a href="/aos4/factions/skaven/Ratling-Warpblaster" class="cnClr">Ratling Warpblaster</a></div><div style="clear:both"></div><div  style="padding: 1px 10px 1px 15px"><span class="bl0">•&nbsp;</span><a href="/aos4/factions/skaven/Warp-Lightning-Cannon" class="cnClr">Warp Lightning Cannon</a></div><div style="clear:both"></div><div  style="padding: 1px 10px 1px 15px"><span class="bl0">•&nbsp;</span><a href="/aos4/factions/skaven/Warp-Grinder" class="cnClr">Warp-Grinder</a></div><div style="clear:both"></div></div><div class="kwVisChk" style="clear:both; margin-bottom:8px;"><div class="BatRole">Endless Spell</div><div class="BreakInsideAvoid"><div  style="padding: 1px 10px 1px 15px"><span class="bl0">•&nbsp;</span><a href="/aos4/factions/skaven/Bell-of-Doom" class="cnClr">Bell of Doom</a></div></div><div style="clear:both"></div><div  style="padding: 1px 10px 1px 15px"><span class="bl0">•&nbsp;</span><a href="/aos4/factions/skaven/Vermintide" class="cnClr">Vermintide</a></div><div style="clear:both"></div><div  style="padding: 1px 10px 1px 15px"><span class="bl0">•&nbsp;</span><a href="/aos4/factions/skaven/Warp-Lightning-Vortex" class="cnClr">Warp Lightning Vortex</a></div><div style="clear:both"></div></div><div class="kwVisChk" style="clear:both; margin-bottom:8px;"><div class="BatRole">Faction Terrain</div><div class="BreakInsideAvoid"><div  style="padding: 1px 10px 1px 15px"><span class="bl0">•&nbsp;</span><a href="/aos4/factions/skaven/Gnawhole" class="cnClr">Gnawhole</a></div></div><div style="clear:both"></div></div></div></span></div><div class="tooltip_templates"><span id="tooltip_contentLoginForm"><form action="/login.php" method="POST" id="disable-ads">
+<div class="lfWrapper">
+<button type="button" class="lfClose" id="btnCloseLogin" aria-label="Close"></button>
+<h4 style="padding-bottom:6px">Disable Ads</h4>
+<label class="lfLabel" for="email" id="email">E-mail:</label> <input id="user-text-field" type="email" class="lfInput_w lfInput" autocomplete="username" name="email" id="email" value="" />
+<br><div><label class="lfLabel" for="passcode" type="password">Pin code:</label> <input id="password-text-field" type="password" autocomplete="current-password" style="width:68px" class="lfInput" name="passcode" value="" /> <button class="lfButton" id="btnDisableAds">Disable Ads</button></div>
+<input type="text" style="display:none"  name="g-recaptcha-response" id="captcha-box"></input>
+<button class="lfDisableAds" id="btnGetPin">Get new pin code</button>
+<br><a href="https://boosty.to/wahapedia">Boosty</a> subscribers may disable ads:
+<br>1. Enter e-mail you have used to login on Boosty.
+<br>2. Press <b>Get new pin code</b> button (if you don’t have it already)
+<br>3. Enter pin code.
+<br>
+<br><i>Note that login database updated once a day. So, if you are a new booster - try tomorrow. And thank you!</i>
+</div>
+</form></span></div><div class="tooltip_templates"><span id="tooltip_contentWARMACHINE"><p>The <span class="kwb">WAR</span> <span class="kwb">MACHINE</span> keyword is used in the following Skaven warscrolls:</p><div class="kwVisChk" style="clear:both; margin-bottom:8px;"><div class="BatRole">War Machine Hero</div><div class="BreakInsideAvoid"><div  style="padding: 1px 10px 1px 15px"><span class="bl0">•&nbsp;</span><a href="/aos4/factions/skaven/Grey-Seer-on-Screaming-Bell" class="cnClr">Grey Seer on Screaming Bell</a></div></div><div style="clear:both"></div><div  style="padding: 1px 10px 1px 15px"><span class="bl0">•&nbsp;</span><a href="/aos4/factions/skaven/Plague-Priest-on-Plague-Furnace" class="cnClr">Plague Priest on Plague Furnace</a></div><div style="clear:both"></div><div  style="padding: 1px 10px 1px 15px"><span class="bl0">•&nbsp;</span><img class="tooltip logo2" title="Expansion. Scourge of Aqshy - Skaven (4th edition)" src="/aos4/img/expansions/SoA_logo2.png"><a href="/aos4/factions/skaven/Scourge-of-Aqshy-Grey-Seer-on-Screaming-Bell" class="cnClr">Scourge of Aqshy Grey Seer on Screaming Bell</a></div><div style="clear:both"></div><div  class="clFl sRarelyUsed" style="padding: 1px 10px 1px 15px"><span class="bl0">•&nbsp;</span><img class="tooltip logo2" title="Expansion. Scourge of Ghyran - Skaven (4th edition)" src="/aos4/img/expansions/GHYRAN_logo2.png"><a href="/aos4/factions/skaven/Scourge-of-Ghyran-Grey-Seer-on-Screaming-Bell" class="cnClr">Scourge of Ghyran Grey Seer on Screaming Bell</a></div><div style="clear:both"></div></div><div class="kwVisChk" style="clear:both; margin-bottom:8px;"><div class="BatRole">War Machine</div><div class="BreakInsideAvoid"><div  style="padding: 1px 10px 1px 15px"><span class="bl0">•&nbsp;</span><a href="/aos4/factions/skaven/Doom-Flayers" class="cnClr">Doom-Flayers</a></div></div><div style="clear:both"></div><div  style="padding: 1px 10px 1px 15px"><span class="bl0">•&nbsp;</span><a href="/aos4/factions/skaven/Doomwheel" class="cnClr">Doomwheel</a></div><div style="clear:both"></div><div  style="padding: 1px 10px 1px 15px"><span class="bl0">•&nbsp;</span><a href="/aos4/factions/skaven/Plagueclaw" class="cnClr">Plagueclaw</a></div><div style="clear:both"></div><div  style="padding: 1px 10px 1px 15px"><span class="bl0">•&nbsp;</span><a href="/aos4/factions/skaven/Ratling-Warpblaster" class="cnClr">Ratling Warpblaster</a></div><div style="clear:both"></div><div  style="padding: 1px 10px 1px 15px"><span class="bl0">•&nbsp;</span><a href="/aos4/factions/skaven/Warp-Lightning-Cannon" class="cnClr">Warp Lightning Cannon</a></div><div style="clear:both"></div><div  style="padding: 1px 10px 1px 15px"><span class="bl0">•&nbsp;</span><a href="/aos4/factions/skaven/Warp-Grinder" class="cnClr">Warp-Grinder</a></div><div style="clear:both"></div></div></span></div><div class="tooltip_templates"><span id="tooltip_contentFactionRules"><span class="contents"><div class="tooltip_header">Faction Rules</div><a href="/aos4/factions/skaven"><div class="tooltip_link"></div></a><div style="clear:both"></div><div class="w1 i15"><span class="bl0">•&nbsp;</span><a href="/aos4/factions/skaven/#Battle-Traits" class="cnClr">Battle Traits</a></div><div class="w1 i15"><span class="bl0">•&nbsp;</span><a href="/aos4/factions/skaven/#Battle-Formations" class="cnClr">Battle Formations</a></div><div class="w1 i15"><span class="bl0">•&nbsp;</span><a href="/aos4/factions/skaven/#Heroic-Traits" class="cnClr">Heroic Traits</a></div><div class="w1 i15"><span class="bl0">•&nbsp;</span><a href="/aos4/factions/skaven/#Artefacts-of-Power" class="cnClr">Artefacts of Power</a></div><div class="w1 i15"><span class="bl0">•&nbsp;</span><a href="/aos4/factions/skaven/#Spell-Lore" class="cnClr">Spell Lore</a></div><div class="w1 i15"><span class="bl0">•&nbsp;</span><a href="/aos4/factions/skaven/#Prayer-Lore" class="cnClr">Prayer Lore</a></div><div class="w1 i15"><span class="bl0">•&nbsp;</span><a href="/aos4/factions/skaven/#Manifestation-Lore" class="cnClr">Manifestation Lore</a></div><div class="w1 i15"><span class="bl0">•&nbsp;</span><a href="/aos4/factions/skaven/#The-Great-Grand-Gnawhorde" class="cnClr">The Great-Grand Gnawhorde</a></div><div class="w1 i15"><span class="bl0">•&nbsp;</span><a href="/aos4/factions/skaven/#Thanquol-s-Mutated-Menagerie" class="cnClr">Thanquol’s Mutated Menagerie</a></div><div class="clFl sShowPathToGlory w1 i15"><span class="bl0">•&nbsp;</span><a href="/aos4/factions/skaven/#PATH-TO-GLORY" class="cnClr">PATH TO GLORY</a></div><div class="clFl sSpearhead w1 i15"><span class="bl0">•&nbsp;</span><a href="/aos4/factions/skaven/#SPEARHEAD" class="cnClr">SPEARHEAD</a></div><div class="clFl sSpearhead w1 i15"><span class="bl0">•&nbsp;</span><img class="tooltip logo2" title="Expansion. Spearhead: City of Ash (4th edition)" src="/aos4/img/expansions/WARHAMMER_logo2.png"><a href="/aos4/factions/skaven/#Crixxit-s-Kill-Pack" class="cnClr">Crixxit's Kill-Pack</a></div><div class="clFl sSpearhead w1 i15"><span class="bl0">•&nbsp;</span><img class="tooltip logo2" title="Expansion. Spearhead: Skaven – Gnawfeast Clawpack and Warpspark Clawpack (4th edition)" src="/aos4/img/expansions/WARHAMMER_logo2.png"><a href="/aos4/factions/skaven/#Gnawfeast-Clawpack" class="cnClr">Gnawfeast Clawpack</a></div><div class="clFl sSpearhead w1 i15"><span class="bl0">•&nbsp;</span><img class="tooltip logo2" title="Expansion. Spearhead: Skaven – Gnawfeast Clawpack and Warpspark Clawpack (4th edition)" src="/aos4/img/expansions/WARHAMMER_logo2.png"><a href="/aos4/factions/skaven/#Warpspark-Clawpack" class="cnClr">Warpspark Clawpack</a></div><div class="w1 i15"><span class="bl0">•&nbsp;</span><img class="tooltip logo2" title="Expansion. Scourge of Aqshy - Skaven (4th edition)" src="/aos4/img/expansions/SoA_logo2.png"><a href="/aos4/factions/skaven/#Moulder-Mutations" class="cnClr">Moulder Mutations</a></div></span></span></div><div class="tooltip_templates"><span id="tooltip_content00119"><div class="tooltip_header">3.1 Regiments</div><a href="/aos4/the-rules/the-core-rules/#Regiments"><div class="tooltip_link"></div></a><div style="clear:both"></div>
+Armies are made up of one or more <b>regiments</b>, each of which is led by a Hero. You must have <b>at least 1</b> regiment in your army, and you can include a <b>maximum of 5</b> regiments. To add a regiment, pick <span class="kwb">1</span> <span class="kwb">HERO</span> from your faction, then pick up to <b>3</b> non‑<span class="kwb">HERO</span> units to accompany them.<br><br>Each <span class="kwb">HERO</span>’s battle profile lists which units can be added to their regiment, and each non-<span class="kwb">HERO</span> unit’s battle profile lists any relevant <a href="/aos4/the-rules/the-core-rules/#Keywords">keywords</a> it has. The <a href="/aos4/the-rules/the-core-rules/#Battle-Profiles">battle profiles</a> of some <span class="kwb">HEROES</span> may say that they can be added to the regiment of another <span class="kwb">HERO</span> in place of a non-<span class="kwb">HERO</span> unit in that regiment.<br><br>
+<div class="faqErrataStrat"><div class="faqErrataSpoiler"><div class="faqErrataHead"><h3>FAQ</h3></div><div class="faqErrataSpoilerBody"><div class="faq BreakInsideAvoid"><table width="100%" border="0" bordercolor="#888" cellspacing="0" cellpadding="4"><tr class="faq_Q_line"><td align="center" class="faq_Q">Q:</td><td><i>If a <b>HERO</b> is able to join another <b>HERO</b>'s regiment (e.g. The Shadow Queen joining Morathi-Khaine, do they take the place of a non-<b>HERO</b> unit in that regiment?</i></td></tr><tr><td align="center" class="faq_A">A:</td><td><div style="margin-top:1px">Yes.</div></td></tr></tbody></table></div>
+</div></div></div>
+</span></div><div class="tooltip_templates"><span id="tooltip_content00120"><p>The non-<span class="kwb">SKRYRE</span> <span class="kwb">HERO</span> keyword is used in the following Skaven warscrolls:</p><div class="Columns2"><div class="kwVisChk" style="clear:both; margin-bottom:8px;"><div class="BatRole">Cavalry Hero</div><div class="BreakInsideAvoid"><div  style="padding: 1px 10px 1px 15px"><span class="bl0">•&nbsp;</span><a href="/aos4/factions/skaven/Clawlord-on-Gnaw-beast" class="cnClr">Clawlord on Gnaw-beast</a></div></div><div style="clear:both"></div></div><div class="kwVisChk" style="clear:both; margin-bottom:8px;"><div class="BatRole">Infantry Hero</div><div class="BreakInsideAvoid"><div  style="padding: 1px 10px 1px 15px"><span class="bl0">•&nbsp;</span><a href="/aos4/factions/skaven/Clawlord" class="cnClr">Clawlord</a></div></div><div style="clear:both"></div><div  style="padding: 1px 10px 1px 15px"><span class="bl0">•&nbsp;</span><a href="/aos4/factions/skaven/Deathmaster" class="cnClr">Deathmaster</a></div><div style="clear:both"></div><div  style="padding: 1px 10px 1px 15px"><span class="bl0">•&nbsp;</span><a href="/aos4/factions/skaven/Grey-Seer" class="cnClr">Grey Seer</a></div><div style="clear:both"></div><div  style="padding: 1px 10px 1px 15px"><span class="bl0">•&nbsp;</span><a href="/aos4/factions/skaven/Krittok-Foulblade" class="cnClr">Krittok Foulblade</a></div><div style="clear:both"></div><div  style="padding: 1px 10px 1px 15px"><span class="bl0">•&nbsp;</span><a href="/aos4/factions/skaven/Master-Moulder" class="cnClr">Master Moulder</a></div><div style="clear:both"></div><div  style="padding: 1px 10px 1px 15px"><span class="bl0">•&nbsp;</span><img class="tooltip logo2" title="Supplement. Battletome Supplement: Skaven Eshin (4th edition)" src="/aos4/img/expansions/SKN_logo2.png"><a href="/aos4/factions/skaven/Deathmaster-Crixxit" class="cnClr">Deathmaster Crixxit</a></div><div style="clear:both"></div><div  class="clFl sLegendary" style="padding: 1px 10px 1px 15px"><span class="bl0">•&nbsp;</span><img class="tooltip logo2" title="Warscroll. Legends Warscrolls (4th edition)" src="/aos4/img/expansions/Legends_logo2.png"><a href="/aos4/factions/skaven/Plague-Priest" class="cnClr">Plague Priest</a></div><div style="clear:both"></div></div><div class="kwVisChk" style="clear:both; margin-bottom:8px;"><div class="BatRole">Monster Hero</div><div class="BreakInsideAvoid"><div  style="padding: 1px 10px 1px 15px"><span class="bl0">•&nbsp;</span><a href="/aos4/factions/skaven/Thanquol-on-Boneripper" class="cnClr">Thanquol on Boneripper</a></div></div><div style="clear:both"></div><div  style="padding: 1px 10px 1px 15px"><span class="bl0">•&nbsp;</span><a href="/aos4/factions/skaven/Verminlord-Corruptor" class="cnClr">Verminlord Corruptor</a></div><div style="clear:both"></div><div  style="padding: 1px 10px 1px 15px"><span class="bl0">•&nbsp;</span><a href="/aos4/factions/skaven/Verminlord-Deceiver" class="cnClr">Verminlord Deceiver</a></div><div style="clear:both"></div><div  style="padding: 1px 10px 1px 15px"><span class="bl0">•&nbsp;</span><a href="/aos4/factions/skaven/Verminlord-Warbringer" class="cnClr">Verminlord Warbringer</a></div><div style="clear:both"></div><div  style="padding: 1px 10px 1px 15px"><span class="bl0">•&nbsp;</span><a href="/aos4/factions/skaven/Verminlord-Warpseer" class="cnClr">Verminlord Warpseer</a></div><div style="clear:both"></div><div  style="padding: 1px 10px 1px 15px"><span class="bl0">•&nbsp;</span><a href="/aos4/factions/skaven/Vizzik-Skour-Prophet-of-the-Horned-Rat" class="cnClr">Vizzik Skour, Prophet of the Horned Rat</a></div><div style="clear:both"></div><div  style="padding: 1px 10px 1px 15px"><span class="bl0">•&nbsp;</span><img class="tooltip logo2" title="Expansion. Scourge of Aqshy - Skaven (4th edition)" src="/aos4/img/expansions/SoA_logo2.png"><a href="/aos4/factions/skaven/Scourge-of-Aqshy-Verminlord-Corruptor" class="cnClr">Scourge of Aqshy Verminlord Corruptor</a></div><div style="clear:both"></div></div><div class="kwVisChk" style="clear:both; margin-bottom:8px;"><div class="BatRole">War Machine Hero</div><div class="BreakInsideAvoid"><div  style="padding: 1px 10px 1px 15px"><span class="bl0">•&nbsp;</span><a href="/aos4/factions/skaven/Grey-Seer-on-Screaming-Bell" class="cnClr">Grey Seer on Screaming Bell</a></div></div><div style="clear:both"></div><div  style="padding: 1px 10px 1px 15px"><span class="bl0">•&nbsp;</span><a href="/aos4/factions/skaven/Plague-Priest-on-Plague-Furnace" class="cnClr">Plague Priest on Plague Furnace</a></div><div style="clear:both"></div><div  style="padding: 1px 10px 1px 15px"><span class="bl0">•&nbsp;</span><img class="tooltip logo2" title="Expansion. Scourge of Aqshy - Skaven (4th edition)" src="/aos4/img/expansions/SoA_logo2.png"><a href="/aos4/factions/skaven/Scourge-of-Aqshy-Grey-Seer-on-Screaming-Bell" class="cnClr">Scourge of Aqshy Grey Seer on Screaming Bell</a></div><div style="clear:both"></div><div  class="clFl sRarelyUsed" style="padding: 1px 10px 1px 15px"><span class="bl0">•&nbsp;</span><img class="tooltip logo2" title="Expansion. Scourge of Ghyran - Skaven (4th edition)" src="/aos4/img/expansions/GHYRAN_logo2.png"><a href="/aos4/factions/skaven/Scourge-of-Ghyran-Grey-Seer-on-Screaming-Bell" class="cnClr">Scourge of Ghyran Grey Seer on Screaming Bell</a></div><div style="clear:both"></div></div></div></span></div><div class="tooltip_templates"><span id="tooltip_contentSKRYRE"><p>The <span class="kwb">SKRYRE</span> keyword is used in the following Skaven warscrolls:</p><div class="Columns2"><div class="kwVisChk" style="clear:both; margin-bottom:8px;"><div class="BatRole">Infantry Hero</div><div class="BreakInsideAvoid"><div  style="padding: 1px 10px 1px 15px"><span class="bl0">•&nbsp;</span><a href="/aos4/factions/skaven/Arch-Warlock" class="cnClr">Arch-Warlock</a></div></div><div style="clear:both"></div><div  style="padding: 1px 10px 1px 15px"><span class="bl0">•&nbsp;</span><a href="/aos4/factions/skaven/Warlock-Bombardier" class="cnClr">Warlock Bombardier</a></div><div style="clear:both"></div><div  style="padding: 1px 10px 1px 15px"><span class="bl0">•&nbsp;</span><a href="/aos4/factions/skaven/Warlock-Engineer" class="cnClr">Warlock Engineer</a></div><div style="clear:both"></div><div  style="padding: 1px 10px 1px 15px"><span class="bl0">•&nbsp;</span><a href="/aos4/factions/skaven/Warlock-Galvaneer" class="cnClr">Warlock Galvaneer</a></div><div style="clear:both"></div></div><div class="kwVisChk" style="clear:both; margin-bottom:8px;"><div class="BatRole">Monster Hero</div><div class="BreakInsideAvoid"><div  style="padding: 1px 10px 1px 15px"><span class="bl0">•&nbsp;</span><a href="/aos4/factions/skaven/Lord-Skreech-Verminking" class="cnClr">Lord Skreech Verminking</a></div></div><div style="clear:both"></div></div><div class="kwVisChk" style="clear:both; margin-bottom:8px;"><div class="BatRole">Infantry</div><div class="BreakInsideAvoid"><div  style="padding: 1px 10px 1px 15px"><span class="bl0">•&nbsp;</span><a href="/aos4/factions/skaven/Acolyte-Globadiers" class="cnClr">Acolyte Globadiers</a></div></div><div style="clear:both"></div><div  style="padding: 1px 10px 1px 15px"><span class="bl0">•&nbsp;</span><a href="/aos4/factions/skaven/Ratling-Guns" class="cnClr">Ratling Guns</a></div><div style="clear:both"></div><div  style="padding: 1px 10px 1px 15px"><span class="bl0">•&nbsp;</span><a href="/aos4/factions/skaven/Stormfiends" class="cnClr">Stormfiends</a></div><div style="clear:both"></div><div  style="padding: 1px 10px 1px 15px"><span class="bl0">•&nbsp;</span><a href="/aos4/factions/skaven/Warpfire-Throwers" class="cnClr">Warpfire Throwers</a></div><div style="clear:both"></div><div  style="padding: 1px 10px 1px 15px"><span class="bl0">•&nbsp;</span><a href="/aos4/factions/skaven/Warplock-Jezzails" class="cnClr">Warplock Jezzails</a></div><div style="clear:both"></div><div  style="padding: 1px 10px 1px 15px"><span class="bl0">•&nbsp;</span><a href="/aos4/factions/skaven/Warpvolt-Scourgers" class="cnClr">Warpvolt Scourgers</a></div><div style="clear:both"></div><div  class="clFl sLegendary" style="padding: 1px 10px 1px 15px"><span class="bl0">•&nbsp;</span><img class="tooltip logo2" title="Warscroll. Legends Warscrolls (4th edition)" src="/aos4/img/expansions/Legends_logo2.png"><a href="/aos4/factions/skaven/Zikkit-s-Tunnelpack" class="cnClr">Zikkit’s Tunnelpack</a></div><div style="clear:both"></div></div><div class="kwVisChk" style="clear:both; margin-bottom:8px;"><div class="BatRole">War Machine</div><div class="BreakInsideAvoid"><div  style="padding: 1px 10px 1px 15px"><span class="bl0">•&nbsp;</span><a href="/aos4/factions/skaven/Doom-Flayers" class="cnClr">Doom-Flayers</a></div></div><div style="clear:both"></div><div  style="padding: 1px 10px 1px 15px"><span class="bl0">•&nbsp;</span><a href="/aos4/factions/skaven/Doomwheel" class="cnClr">Doomwheel</a></div><div style="clear:both"></div><div  style="padding: 1px 10px 1px 15px"><span class="bl0">•&nbsp;</span><a href="/aos4/factions/skaven/Ratling-Warpblaster" class="cnClr">Ratling Warpblaster</a></div><div style="clear:both"></div><div  style="padding: 1px 10px 1px 15px"><span class="bl0">•&nbsp;</span><a href="/aos4/factions/skaven/Warp-Lightning-Cannon" class="cnClr">Warp Lightning Cannon</a></div><div style="clear:both"></div><div  style="padding: 1px 10px 1px 15px"><span class="bl0">•&nbsp;</span><a href="/aos4/factions/skaven/Warp-Grinder" class="cnClr">Warp-Grinder</a></div><div style="clear:both"></div></div></div></span></div><!--/noindex-->
+<div id="wahTooltipsHost"></div>
+<div style="clear:both"></div>
+<!--noindex-->
+
+</div>
+</div>
+<div class="noprint"><div id="btnBackToTop"></div></div>
+
+<div class="tooltipArmyList" data-tooltip-content="#tooltip_contentArmyList" id="btnArmyList"></div>
+<div class="tooltip_templates"><span id="tooltip_contentArmyList"></span></div>
+<script type='text/javascript'>
+$(window).scroll(function() {
+if ($(this).scrollTop() >= 200) {
+$('#btnBackToTop').fadeIn(300); 
+} else {
+$('#btnBackToTop').fadeOut(300); 
+}
+});
+
+$('#btnBackToTop').on('touchstart', function () {
+	'use strict';
+	$(this).attr('style', 'background-image: url(/aos4/img/Button_ToTop_Hover.png); background-image: var(--button-to-top-hover)');
+	$(this).fadeIn(300);
+	return true;
+});
+
+$('#btnBackToTop').on('touchend', function () {
+	'use strict';
+	$(this).attr('style', 'background-image: url(/aos4/img/Button_ToTop.png); background-image: var(--button-to-top)');
+		$(this).fadeOut(300);
+   document.body.scrollTop = 0;
+	document.documentElement.scrollTop = 0;
+	return true;
+});
+
+$('#btnBackToTop').on('click', function () { 
+	'use strict';
+   document.body.scrollTop = 0;
+   document.documentElement.scrollTop = 0;
+	return true;
+});
+
+$('#btnArmyList').on('touchstart', function () {
+	'use strict';
+	$(this).attr('style', 'background-image: url(/aos4/img/Button_ArmyList_Hover.png); background-image: var(--button-army-list-hover)');
+	return true;
+});
+$('#btnArmyList').on('touchend', function () {
+	'use strict';
+	$(this).attr('style', 'background-image: url(/aos4/img/Button_ArmyList.png); background-image: var(--button-army-list)');
+	return true;
+});
+
+$('#btnContents').on('touchstart', function () {
+	'use strict';
+	$(this).attr('style', 'background-image: url(/aos4/img/Button_Contents_Hover.png); background-image: var(--button-contents-hover)');
+	return true;
+});
+$('#btnContents').on('touchend', function () {
+	'use strict';
+	$(this).attr('style', 'background-image: url(/aos4/img/Button_Contents.png); background-image: var(--button-contents)');
+	return true;
+});
+</script>
+<div class="noprint">
+	<div align="center"><div class="author">© Vyacheslav Maltsev 2013-2026</div></div>
+	<div style="display:flex;justify-content:center;align-items:center;">
+		<div class="social_buttons">
+			<a target="_blank" href="https://boosty.to/wahapedia"><div class="boosty_logo no_tooltip" title="Support on Boosty"></div></a>
+			<a target="_blank" href="https://vk.com/wahapedia"><div class="social_vk no_tooltip" title="Follow on VKontakte"></div></a>
+			<a target="_blank" href="https://discord.gg/VAXG2jRjXY"><div class="social_dd no_tooltip" title="Join Discord server"></div></a>
+			<a target="_blank" href="mailto:info@wahapedia.ru"><div class="social_email no_tooltip" title="Send e-mail"></div></a>
+		</div>		
+	</div>
+	<div id="ezoic-pub-ad-placeholder-103"></div><script>ezstandalone.cmd.push(function() {ezstandalone.showAds(103)});</script><div id="yandex_rtb_R-A-3376916-3"></div>
+</div>
+</div>
+<script>
+(function(i,s,o,g,r,a,m){i['GoogleAnalyticsObject']=r;i[r]=i[r]||function(){
+(i[r].q=i[r].q||[]).push(arguments)},i[r].l=1*new Date();a=s.createElement(o),
+m=s.getElementsByTagName(o)[0];a.async=1;a.src=g;m.parentNode.insertBefore(a,m)
+})(window,document,'script','https://www.google-analytics.com/analytics.js','ga');
+ga('create', 'UA-57173050-3', 'auto');
+ga('send', 'pageview');
+</script>
+
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-YCMHCMW8RQ"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'G-YCMHCMW8RQ');
+</script>
+<!--/noindex-->
+</body>
+</html>
