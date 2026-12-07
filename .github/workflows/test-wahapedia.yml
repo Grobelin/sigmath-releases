@@ -11,10 +11,10 @@ jobs:
     steps:
       - run: |
           mkdir out
-          curl -s -A 'Mozilla/5.0' https://wahapedia.ru/aos4/factions/skaven/ -o out/skaven.html
+          for u in Hell-Pit-Abomination Stormfiends Warp-Grinder; do curl -s -A "Mozilla/5.0" https://wahapedia.ru/aos4/factions/skaven/$u -o out/u-$u.html; done
           curl -s -A 'Mozilla/5.0' https://wahapedia.ru/aos4/factions/daughters-of-khaine/ -o out/dok.html
           curl -s -A 'Mozilla/5.0' https://www.warhammer-community.com/en-gb/downloads/warhammer-age-of-sigmar/ -o out/gw.html
       - uses: actions/checkout@v4
         with: {path: repo}
       - run: |
-          cd repo && mkdir -p probe && cp ../out/* probe/ && git config user.name bot && git config user.email b@x && git add probe && git commit -qm 'probe pages' && git push
+          cd repo && mkdir -p probe && cp ../out/* probe/ && rm -f probe/dok.html && git config user.name bot && git config user.email b@x && git add probe && git commit -qm 'probe pages' && git push
