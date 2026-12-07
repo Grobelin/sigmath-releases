@@ -28,6 +28,8 @@ SigMath est fait en famille, par passion, et ne sera jamais commercialisé : pas
 
 ## Données et vie privée
 
+[Politique de confidentialité complète (FR / EN)](PRIVACY.md).
+
 SigMath ne collecte aucune donnée personnelle, n'a pas de compte et ne contient ni publicité ni outil de mesure. Armées et unités sont stockées uniquement sur votre appareil. L'application contacte GitHub seulement pour télécharger les profils de factions que vous demandez (et, dans la version APK, pour chercher une mise à jour).
 
 ## Mentions
