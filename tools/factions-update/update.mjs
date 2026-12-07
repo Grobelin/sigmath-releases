@@ -32,6 +32,7 @@ async function get(url) {
 const readJson = (p, d) => (fs.existsSync(p) ? JSON.parse(fs.readFileSync(p, 'utf8')) : d);
 fs.mkdirSync(STATE, { recursive: true });
 
+const missing = {};
 const out = { changed: [], review: [], newUnits: [], errors: [], gw: [] };
 const files = fs.readdirSync(DIR).filter((f) => f.endsWith('.json')).map((f) => f.slice(0, -5)).filter((f) => !SKIP.has(f) && (!ONLY || ONLY.includes(f))).sort();
 
@@ -54,7 +55,7 @@ for (const slug of files) {
     const lines = [];
     for (const unit of data.units) {
       const p = pages.get(normName(unit.name));
-      if (!p) { out.review.push(`**${data.factions[0].name} / ${unit.name}** : fiche introuvable sur le site (retirée, renommée, Legends ?)`); continue; }
+      if (!p) { (missing[data.factions[0].name] ??= []).push(unit.name); continue; }
       const { applied, review } = compareUnit(unit, p);
       if (applied.length) lines.push(`- **${unit.name}** : ${applied.join(' ; ')}`);
       for (const r of review) out.review.push(`**${data.factions[0].name} / ${unit.name}** : ${r}`);
@@ -68,6 +69,8 @@ for (const slug of files) {
     console.log(`${slug} : ${pages.size} fiches lues, ${lines.length} unités modifiées`);
   } catch (e) { out.errors.push(`${slug} : ${e.message}`); console.error(slug, e.message); }
 }
+
+for (const [f, a] of Object.entries(missing)) out.review.push(`**${f}** : fiche introuvable sur le site pour ${a.length} unité(s) (retirée, renommée, Legends ?) : ${a.join(', ')}`);
 
 // Veille Warhammer Community (page Téléchargements AoS) : signale les nouveaux articles.
 if (!arg('no-gw', false)) {

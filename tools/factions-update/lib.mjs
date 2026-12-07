@@ -9,6 +9,8 @@ const num = (s) => { s = String(s).trim().replace(/\+$/, ''); return s === '-' |
 export const normName = (s) => s.toLowerCase().replace(/[’`]/g, "'")
   .replace(/\s*\((tir|companion|manifestation|\d+ fig[^)]*)\)/g, '').replace(/[^a-z0-9]+/g, ' ').trim();
 
+const wName = (s) => normName(s.replace(/\([^)]*\)/g, ' '));
+const kindOf = (n) => (/\(tir/.test(n) ? 'R' : 'M');
 /** Liens d'unités d'une page de faction. */
 export function unitLinks(html, slug) {
   const re = new RegExp(`href="(/aos4/factions/${slug}/[A-Z][^"#?]*)"`, 'g');
@@ -58,19 +60,20 @@ export function compareUnit(unit, page) {
   };
   set(unit, 'health', page.health, 'Santé');
   set(unit.defense, 'save', page.save, 'Sauvegarde');
-  set(unit.defense, 'ward', page.ward, 'Ward');
-  const byName = new Map(page.weapons.map((w) => [normName(w.name), w]));
+  if ((unit.defense.ward || 0) !== page.ward) review.push(`Ward : ${unit.defense.ward || 'aucun'} → ${page.ward || 'aucun'} sur le profil de la page (Ward conditionnel possible, non appliqué)`);
+  const byName = new Map(page.weapons.map((w) => [w.kind + wName(w.name), w]));
   const seen = new Set();
   for (const w of unit.weapons) {
-    const key = normName(w.name);
+    const key = kindOf(w.name) + wName(w.name);
     const p = byName.get(key);
     if (!p) { review.push(`Arme « ${w.name} » introuvable sur la page (retirée ou renommée ?)`); continue; }
     seen.add(key);
     const base = w.variants[0];
     const want = { attacks: p.atk, hit: num(p.hit), wound: num(p.wnd), rend: num(p.rnd), dmg: p.dmg };
     // « (2 fig.) » : le catalogue cumule les attaques des figurines concernées.
-    const n = parseInt(/\((\d+) fig/.exec(w.name)?.[1] ?? '1', 10);
+    const n = parseInt(/(\d+) fig/.exec(w.name)?.[1] ?? '1', 10);
     if (n > 1) want.attacks = /^\d+$/.test(p.atk) ? String(parseInt(p.atk, 10) * n) : base.attacks;
+    if (Object.values(want).some((v) => v === '' || Number.isNaN(v))) { review.push(`« ${w.name} » : ligne illisible sur la page (valeur vide), non comparée`); seen.add(key); continue; }
     const diffs = Object.keys(want).filter((k) => String(base[k]) !== String(want[k]));
     const crit = critOf(p.tags);
     if (crit !== base.critType) review.push(`« ${w.name} » : critique ${base.critType} → ${crit} (à vérifier à la main)`);
@@ -87,7 +90,7 @@ export function compareUnit(unit, page) {
       review.push(`« ${w.name} » : ${desc} — l'arme a des variantes, à corriger à la main`);
     }
   }
-  for (const [k, p] of byName) if (!seen.has(k)) review.push(`Nouvelle arme sur la page : « ${p.name} » (${p.atk}/${p.hit}/${p.wnd}/${p.rnd}/${p.dmg})`);
+  for (const [k, p] of byName) if (!seen.has(k)) review.push(`Nouvelle arme sur la page : « ${p.name} » (${p.kind === 'R' ? 'tir' : 'mêlée'} ${p.atk}/${p.hit}/${p.wnd}/${p.rnd}/${p.dmg})`);
   return { applied, review };
 }
 
