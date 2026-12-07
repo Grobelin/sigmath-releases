@@ -1,0 +1,22 @@
+name: probe
+on:
+  push:
+    branches: [claude/project-thread-z2u76t]
+permissions:
+  contents: write
+jobs:
+  p:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: |
+          mkdir -p probe; U=https://wahapedia.ru/aos4/factions
+          g(){ curl -s -A "Mozilla/5.0" "$1" -o "probe/$2"; sleep 1; }
+          g $U/cities-of-sigmar/Battlemage battlemage.html
+          g $U/blades-of-khorne/Skarbrand skarbrand.html
+          g $U/blades-of-khorne/Mighty-Lord-of-Khorne mlk.html
+          g $U/blades-of-khorne/ bok.html
+          g $U/daughters-of-khaine/ dok.html
+          g $U/nighthaunt/ nh.html
+          g $U/nighthaunt/Spirit-Torment nh-u.html
+          git config user.name bot; git config user.email b@x; git add probe; git commit -qm probe; git push
