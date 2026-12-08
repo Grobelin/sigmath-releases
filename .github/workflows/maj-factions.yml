@@ -1,0 +1,42 @@
+name: Mise à jour des factions
+
+on:
+  schedule:
+    - cron: '17 5 * * 1'      # chaque lundi, vers 6h/7h heure de Paris
+  workflow_dispatch:           # bouton « Run workflow » (app GitHub mobile)
+    inputs:
+      factions:
+        description: 'Limiter à certaines factions (ex. skaven,seraphon) — vide = toutes'
+        required: false
+        default: ''
+
+permissions:
+  contents: write
+  pull-requests: write
+
+jobs:
+  maj:
+    runs-on: ubuntu-latest
+    timeout-minutes: 120
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with: { node-version: 20 }
+      - name: Lire Wahapedia et comparer au catalogue
+        id: run
+        run: node tools/factions-update/update.mjs --report "$RUNNER_TEMP/rapport.md" ${{ github.event.inputs.factions && format('--factions {0}', github.event.inputs.factions) || '' }}
+      - name: Ouvrir une PR si quelque chose a changé
+        if: steps.run.outputs.findings == 'true' && github.ref == 'refs/heads/main'
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          B="maj-factions-$(date +%Y-%m-%d-%H%M)"
+          git config user.name "sigmath-bot"; git config user.email "sigmath-bot@users.noreply.github.com"
+          git checkout -b "$B"; git add -A factions tools/factions-update/state
+          git commit -m "Mise à jour des factions ($(date +%Y-%m-%d))" || true
+          git push origin "$B"
+          gh pr create --base main --head "$B" --title "Mise à jour des factions ($(date +%Y-%m-%d))" --body-file "$RUNNER_TEMP/rapport.md" \
+            || echo "::warning::PR non créée : activer Settings > Actions > General > « Allow GitHub Actions to create and approve pull requests », puis ouvrir la PR depuis la branche $B"
+      - name: Rapport (visible dans l'onglet du run)
+        if: always()
+        run: cat "$RUNNER_TEMP/rapport.md" >> "$GITHUB_STEP_SUMMARY" || true
