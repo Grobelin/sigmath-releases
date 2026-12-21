@@ -1,6 +1,6 @@
 {
  "format": 1,
- "updated": "2026-12-02",
+ "updated": "2026-12-21",
  "factions": [
   {
    "id": "blades-of-khorne",
@@ -46,8 +46,8 @@
    "id": "gloomspite-gitz",
    "name": "Gloomspite Gitz",
    "file": "gloomspite-gitz.json",
-   "version": "06c6032d2730",
-   "date": "2026-12-02",
+   "version": "85deda2b9140",
+   "date": "2026-12-21",
    "units": 43
   },
   {
@@ -135,8 +135,8 @@
    "id": "nighthaunt",
    "name": "Nighthaunt",
    "file": "nighthaunt.json",
-   "version": "831860161d55",
-   "date": "2026-12-02",
+   "version": "f787ad24dff4",
+   "date": "2026-12-21",
    "units": 28
   },
   {
@@ -159,8 +159,8 @@
    "id": "seraphon",
    "name": "Seraphon",
    "file": "seraphon.json",
-   "version": "506b9c7fc62f",
-   "date": "2026-12-02",
+   "version": "c3d690c6cc5b",
+   "date": "2026-12-21",
    "units": 36
   },
   {
