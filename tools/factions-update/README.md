@@ -11,11 +11,13 @@ Le lancement automatique a lieu chaque lundi matin.
 
 ## Ce que fait le run (environ 30 à 40 min)
 1. Lit la page de chaque faction, puis chaque fiche d'unité (≈ 1 requête par seconde).
-2. **Applique seul** les changements sûrs : santé, sauvegarde, et Atk/Touche/Blessure/Rend/Dégâts
-   des armes qui n'ont qu'une variante. Régénère `factions/index.json` (la version d'une faction est
-   l'empreinte de son contenu : seules les factions modifiées changent).
-3. **Signale sans appliquer** : armes avec variantes, critiques / Charge / Anti changés, arme ajoutée
-   ou retirée, unité introuvable, unité nouvelle sur Wahapedia (à ajouter à la main, avec ses variantes).
+2. **Applique dans la PR** : santé, sauvegarde, Ward, profils d'armes (l'écart de chaque variante avec
+   le profil standard est conservé), critiques, variantes « A chargé » et « Contre X », variantes issues
+   des aptitudes que l'unité s'applique à elle-même (« Endommagé », bonus conditionnel au nom de
+   l'aptitude), armes renommées ou ajoutées, unités apparues depuis le run précédent (hors Legends).
+   Régénère `factions/index.json` (seules les factions modifiées changent de version).
+3. **Signale sans appliquer** : aptitudes offensives non comprises (une seule fois), textes d'aptitudes
+   modifiés, arme ou unité introuvable. Les auras, règles d'armée et Ward conditionnels ne sont pas modélisés.
 4. Surveille la page Téléchargements AoS de Warhammer Community : nouveaux articles évoquant
    Battle Profiles, errata, FAQ, points, mises à jour de règles, battletomes.
 5. S'il y a quelque chose à dire, ouvre la PR avec ce rapport ; sinon ne fait rien.
@@ -26,6 +28,7 @@ Dépôt → **Settings → Actions → General → Workflow permissions** : coch
 et affiche un avertissement avec la marche à suivre.
 
 ## Fichiers
+- `abilities.mjs` : lecture des tags et des aptitudes, variantes attendues (`node tools/factions-update/test.mjs`).
 - `update.mjs` : le programme ; `lib.mjs` : lecture des pages, comparaison, index (testé hors ligne).
 - `state/` : mémoire entre deux runs (unités vues, articles GW vus). Le premier run ne signale rien de « nouveau » : il dresse l'état de départ.
-- Non modélisé volontairement : buffs conditionnels, capacités de règle. Les variantes manuelles (« Endommagé », etc.) ne sont jamais réécrites.
+- Une variante saisie à la main n'est jamais supprimée, sauf « A chargé » / « Contre X » quand le tag correspondant a disparu.
