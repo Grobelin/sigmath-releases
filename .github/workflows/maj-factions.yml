@@ -3,6 +3,8 @@ name: Mise à jour des factions
 on:
   schedule:
     - cron: '17 5 * * 1'      # chaque lundi, vers 6h/7h heure de Paris
+  push:
+    branches: [claude/project-thread-mrw2dx]
   workflow_dispatch:           # bouton « Run workflow » (app GitHub mobile)
     inputs:
       factions:
@@ -24,7 +26,7 @@ jobs:
         with: { node-version: 20 }
       - name: Lire Wahapedia et comparer au catalogue
         id: run
-        run: node tools/factions-update/update.mjs --report "$RUNNER_TEMP/rapport.md" ${{ github.event.inputs.factions && format('--factions {0}', github.event.inputs.factions) || '' }}
+        run: node tools/factions-update/update.mjs --report "$RUNNER_TEMP/rapport.md" ${{ github.event.inputs.factions && format('--factions {0}', github.event.inputs.factions) || '' }} | tee essai.log
       - name: Ouvrir une PR si quelque chose a changé
         if: steps.run.outputs.findings == 'true' && github.ref == 'refs/heads/main'
         env:
@@ -41,3 +43,10 @@ jobs:
       - name: Rapport (visible dans l'onglet du run)
         if: always()
         run: cat "$RUNNER_TEMP/rapport.md" >> "$GITHUB_STEP_SUMMARY" || true
+      - name: ESSAI (temporaire)
+        if: github.event_name == 'push'
+        run: |
+          mkdir -p essai; cp "$RUNNER_TEMP/rapport.md" essai/; cp essai.log essai/ || true
+          git diff -- factions > essai/factions.diff; cp -r factions essai/factions; cp -r tools/factions-update/state essai/state
+          git config user.name "sigmath-bot"; git config user.email "sigmath-bot@users.noreply.github.com"
+          git add essai; git commit -qm "essai [skip ci]"; git push origin HEAD:${{ github.ref_name }}
