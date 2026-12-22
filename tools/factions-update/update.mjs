@@ -78,7 +78,7 @@ for (const slug of files) {
       note(key, unit.name, p, unknown);
     }
     for (const [k, p] of pages) {
-      if (known.has(k) || sidelined.has(p.link)) continue;
+      if (known.has(k) || sidelined.has(p.link) || /Scourge of Ghyran|Pyrofane|White Dwarf/i.test(p.title)) continue;
       if (!st || st.units.includes(k)) { console.log(`hors catalogue : ${slug} / ${p.title || p.name}`); continue; }
       if (!p.weapons.length) { out.review.push(`**${fname} / ${p.title || p.name}** : nouvelle fiche sans arme, non ajoutée`); continue; }
       const name = p.title || p.name;
