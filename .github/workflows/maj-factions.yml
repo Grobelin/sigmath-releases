@@ -33,9 +33,10 @@ jobs:
           B="maj-factions-$(date +%Y-%m-%d-%H%M)"
           git config user.name "sigmath-bot"; git config user.email "sigmath-bot@users.noreply.github.com"
           git checkout -b "$B"; git add -A factions tools/factions-update/state
+          head -c 60000 "$RUNNER_TEMP/rapport.md" > "$RUNNER_TEMP/pr.md"   # limite GitHub : 65 536
           git commit -m "Mise à jour des factions ($(date +%Y-%m-%d))" || true
           git push origin "$B"
-          gh pr create --base main --head "$B" --title "Mise à jour des factions ($(date +%Y-%m-%d))" --body-file "$RUNNER_TEMP/rapport.md" \
+          gh pr create --base main --head "$B" --title "Mise à jour des factions ($(date +%Y-%m-%d))" --body-file "$RUNNER_TEMP/pr.md" \
             || echo "::warning::PR non créée : activer Settings > Actions > General > « Allow GitHub Actions to create and approve pull requests », puis ouvrir la PR depuis la branche $B"
       - name: Rapport (visible dans l'onglet du run)
         if: always()

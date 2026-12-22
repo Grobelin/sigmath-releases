@@ -2,10 +2,10 @@
 import crypto from 'node:crypto';
 import fs from 'node:fs';
 import path from 'node:path';
+import { FIELDS, addValue, expectedProfiles, same, simple, toNum } from './abilities.mjs';
 
 const ENT = { '&amp;': '&', '&lt;': '<', '&gt;': '>', '&quot;': '"', '&#39;': "'", '&nbsp;': ' ', '&rsquo;': '’' };
 export const text = (h) => h.replace(/<[^>]+>/g, '').replace(/&[a-z#0-9]+;/gi, (e) => ENT[e] ?? e).replace(/\s+/g, ' ').trim();
-const num = (s) => { s = String(s).trim().replace(/\+$/, ''); return s === '-' || s === '' ? 0 : parseInt(s, 10); };
 export const normName = (s) => s.toLowerCase().replace(/[’`]/g, "'")
   .replace(/\s*\((tir|companion|manifestation|\d+ fig[^)]*)\)/g, '').replace(/[^a-z0-9]+/g, ' ').trim();
 
@@ -19,7 +19,7 @@ export function unitLinks(html, slug) {
 
 /** Extrait la fiche de bataille (hors Spearhead) d'une page d'unité. Renvoie null si ce n'est pas une unité. */
 export function parseUnit(html) {
-  const start = html.search(/class="AoS_profile(?:_Ward)?"/);
+  const start = html.search(/class="AoS_profile\w*"/);
   if (start < 0) return null;
   const head = html.slice(start, start + 600);
   const wounds = /class="wsWounds">([^<]*)</.exec(head)?.[1];
@@ -28,10 +28,14 @@ export function parseUnit(html) {
   const name = /wsHeaderIn">([^<]+)</.exec(html.slice(start))?.[1];
   if (!wounds || !name) return null;
   const tStart = html.indexOf('<table class="wTable"', start);
-  const tEnd = html.indexOf('</table>', tStart);
+  // Certaines cellules contiennent un tableau imbriqué : on va jusqu'aux aptitudes, pas au premier </table>.
+  const after = html.slice(Math.max(tStart, 0)).search(/class="abHeader|class="wsKeyword|KEYWORDS|class="datasheet/);
+  const tEnd = after < 0 ? html.length : Math.max(tStart, 0) + after;
   const weapons = [];
   let kind = 'M';
-  const tbl = tStart < 0 ? '' : html.slice(tStart, tEnd);
+  // Les tableaux imbriqués dans les cellules sont retirés avant de découper les lignes.
+  let tbl = tStart < 0 ? '' : html.slice(tStart + 1, tEnd);
+  for (let prev; prev !== tbl;) { prev = tbl; tbl = tbl.replace(/<table(?:(?!<table)[\s\S])*?<\/table>/g, ''); }
   const re = /<tr class="dsColorBg\w* wsHeaderRow">([\s\S]*?)<\/tr>|<tr class="wsDataRow dsColorFr\w*">([\s\S]*?)<\/tr>/g;
   for (const m of tbl.matchAll(re)) {
     if (m[1] !== undefined) { kind = /RANGED/.test(m[1]) ? 'R' : 'M'; continue; }
@@ -43,55 +47,193 @@ export function parseUnit(html) {
     const [atk, hit, wnd, rnd, dmg] = stats;
     weapons.push({ kind, name: text(first), tags: text(rest.join(' ')), atk, hit, wnd, rnd, dmg });
   }
-  return { name: text(name), health: parseInt(wounds, 10), save: num(save), ward: ward ? num(ward) : 0, weapons };
+  const title = text(/<title>([\s\S]*?)<\/title>/.exec(html)?.[1] ?? '').split(' — ')[0];
+  const size = parseInt(/Unit Size:\s*(\d+)/.exec(text(html.slice(start)))?.[1] ?? '1', 10);
+  return { name: text(name), title, size, health: parseInt(wounds, 10), save: toNum(save), ward: ward ? toNum(ward) : 0, weapons, abilities: parseAbilities(html.slice(start)) };
 }
 
-const CRIT = { auto: 'Crit (Auto-Blessure)', mortal: 'Crit (Mortelle)', '2hits': 'Crit (2 Touches)' };
-const critOf = (tags) => (/Crit \(Auto/.test(tags) ? CRIT.auto : /Crit \(Mortal/.test(tags) ? CRIT.mortal : /Crit \(2 Hit/.test(tags) ? CRIT['2hits'] : 'Aucun');
+const figsOf = (name) => parseInt(/(\d+) fig/.exec(name)?.[1] ?? '1', 10);
+const show = (v) => `${v.attacks}/${v.hit}+/${v.wound}+/${v.rend}/${v.dmg}${v.critType === 'Aucun' ? '' : ' ' + v.critType}${v.critRoll !== 6 ? ` sur ${v.critRoll}+` : ''}`;
+const FR = { attacks: 'Atk', hit: 'Touche', wound: 'Blessure', rend: 'Rend', dmg: 'Dégâts', critType: 'Critique', critRoll: 'Crit sur' };
+const TARGETS = { INFANTRY: 'INFANTERIE', MONSTER: 'MONSTRE', HERO: 'HÉROS', CAVALRY: 'CAVALERIE', WIZARD: 'SORCIER', PRIEST: 'PRÊTRE' };
+
+/** Nom d'arme dans le catalogue pour une ligne de la page. */
+const catalogName = (w) => w.name + (w.kind === 'R' ? ' (tir)' : '') + (/Companion/.test(w.tags) ? ' (Companion)' : '');
+const pageKey = (w) => w.kind + wName(w.name);
+
+/** Reporte sur une variante le changement du profil standard (l'écart de la variante est conservé). */
+function rebase(v, old, now) {
+  for (const k of FIELDS) {
+    if (String(old[k]) === String(now[k])) continue;
+    if (String(v[k]) === String(old[k])) v[k] = now[k];
+    else if (['hit', 'wound', 'rend'].includes(k)) v[k] = v[k] - old[k] + now[k];
+    else if ((k === 'attacks' || k === 'dmg') && /^\d+$/.test(v[k]) && /^\d+$/.test(old[k])) v[k] = addValue(now[k], v[k] - old[k]);
+    else if (k === 'dmg' && v[k] === addValue(old[k], 1)) v[k] = addValue(now[k], 1);
+  }
+}
+
+function newWeapon(id, exp) {
+  return { name: catalogName(exp.page), perModel: true, variants: [{ label: 'Standard', ...exp.standard }, ...exp.variants.map((v) => ({ label: v.label, ...v.stats }))], id };
+}
 
 /**
- * Compare une unité du catalogue (modifiée sur place si possible) avec la page.
- * Renvoie { applied: [...], review: [...] } (listes de phrases).
+ * Aligne une unité du catalogue (modifiée sur place) sur la page Wahapedia.
+ * auto : { nomArme: [libellés créés par l'outil] } mémorisé d'un run à l'autre.
+ * Renvoie { applied, review, unknown, auto }.
  */
-export function compareUnit(unit, page) {
-  const applied = [], review = [];
+export function compareUnit(unit, page, auto = {}) {
+  const applied = [], review = [], nextAuto = {};
   const set = (obj, key, val, label) => {
     if (obj[key] !== val) { applied.push(`${label} : ${obj[key]} → ${val}`); obj[key] = val; }
   };
   set(unit, 'health', page.health, 'Santé');
   set(unit.defense, 'save', page.save, 'Sauvegarde');
-  if ((unit.defense.ward || 0) !== page.ward) review.push(`Ward : ${unit.defense.ward || 'aucun'} → ${page.ward || 'aucun'} sur le profil de la page (Ward conditionnel possible, non appliqué)`);
-  const byName = new Map(page.weapons.map((w) => [w.kind + wName(w.name), w]));
-  const seen = new Set();
-  for (const w of unit.weapons) {
-    const key = kindOf(w.name) + wName(w.name);
-    const p = byName.get(key);
-    if (!p) { review.push(`Arme « ${w.name} » introuvable sur la page (retirée ou renommée ?)`); continue; }
-    seen.add(key);
-    const base = w.variants[0];
-    const want = { attacks: p.atk, hit: num(p.hit), wound: num(p.wnd), rend: num(p.rnd), dmg: p.dmg };
-    // « (2 fig.) » : le catalogue cumule les attaques des figurines concernées.
-    const n = parseInt(/(\d+) fig/.exec(w.name)?.[1] ?? '1', 10);
-    if (n > 1) want.attacks = /^\d+$/.test(p.atk) ? String(parseInt(p.atk, 10) * n) : base.attacks;
-    if (Object.values(want).some((v) => v === '' || Number.isNaN(v))) { review.push(`« ${w.name} » : ligne illisible sur la page (valeur vide), non comparée`); seen.add(key); continue; }
-    const diffs = Object.keys(want).filter((k) => String(base[k]) !== String(want[k]));
-    const crit = critOf(p.tags);
-    if (crit !== base.critType) review.push(`« ${w.name} » : critique ${base.critType} → ${crit} (à vérifier à la main)`);
-    const hasCharge = w.variants.some((v) => v.label === 'A chargé');
-    if (/Charge \(\+1 Damage\)/.test(p.tags) !== hasCharge) review.push(`« ${w.name} » : bonus de charge changé (à vérifier à la main)`);
-    const anti = /Anti-/.test(p.tags);
-    if (anti !== w.variants.some((v) => /^Contre /.test(v.label))) review.push(`« ${w.name} » : bonus Anti changé (à vérifier à la main)`);
-    if (!diffs.length) continue;
-    const desc = diffs.map((k) => `${k} ${base[k]} → ${want[k]}`).join(', ');
-    if (w.variants.length === 1) {
+  const ward = unit.defense.ward || 0;
+  if (ward !== page.ward) {
+    // Un Ward absent du profil peut venir d'une aptitude : dans ce cas on ne le retire pas.
+    if (!page.ward && page.abilities?.some((a) => /WARD \(\d\+\)/.test(a.effect))) review.push(`Ward ${ward} conservé : absent du profil, mais une aptitude parle de Ward`);
+    else { applied.push(`Ward : ${ward || 'aucun'} → ${page.ward || 'aucun'}`); unit.defense.ward = page.ward; }
+  }
+
+  const byName = new Map(page.weapons.map((w, i) => [pageKey(w), i]));
+  const keyOf = (w) => kindOf(w.name) + wName(w.name);
+  const match = new Map();
+  const renamed = new Set();
+  for (const w of unit.weapons) if (byName.has(keyOf(w))) match.set(w, byName.get(keyOf(w)));
+  const used = new Set(match.values());
+  const lost = unit.weapons.filter((w) => !match.has(w));
+  const fresh = page.weapons.map((_, i) => i).filter((i) => !used.has(i) && byName.get(pageKey(page.weapons[i])) === i);
+  for (const [w, i] of renames(lost, fresh, page.weapons)) {
+    const name = catalogName(page.weapons[i]) + (/ \(\d+ fig[^)]*\)/.exec(w.name)?.[0] ?? '');
+    applied.push(`Arme renommée : « ${w.name} » → « ${name} »`);
+    w.name = name; renamed.add(kindOf(name)); match.set(w, i); used.add(i);
+    lost.splice(lost.indexOf(w), 1); fresh.splice(fresh.indexOf(i), 1);
+  }
+  // Disparue alors que la page propose d'autres armes du même type : remplacée. Sinon on garde et on signale.
+  for (const w of lost) {
+    if (renamed.has(kindOf(w.name)) && kindOf(w.name) === 'M' || fresh.some((i) => page.weapons[i].kind === kindOf(w.name))) {
+      unit.weapons.splice(unit.weapons.indexOf(w), 1);
+      applied.push(`Arme retirée (remplacée) : « ${w.name} »`);
+    } else review.push(`Arme « ${w.name} » introuvable sur la page (retirée ou renommée ?)`);
+  }
+
+  // Plusieurs entrées du catalogue peuvent partager une ligne de la page (nombre de figurines différent).
+  const counts = new Map();
+  for (const [w, i] of match) counts.set(i, figsOf(w.name));
+  const figs = (pw) => counts.get(page.weapons.findIndex((x) => x.name === pw.name && x.kind === pw.kind)) ?? 1;
+  let unknown = [];
+  for (const [w, i] of match) {
+    const n = figsOf(w.name);
+    const exp = expectedProfiles(page, (pw) => (pw.name === page.weapons[i].name ? n : figs(pw)));
+    unknown = exp.unknown;
+    const e = exp.weapons[i];
+    const base = w.variants[0], old = { ...base };
+    const want = { ...e.standard };
+    if (n > 1 && !/^\d+$/.test(page.weapons[i].atk)) want.attacks = base.attacks;
+    if (Object.values(want).some((v) => v === '' || Number.isNaN(v))) { review.push(`« ${w.name} » : ligne illisible sur la page (valeur vide), non comparée`); continue; }
+    want.critRoll = base.critRoll; // un seuil de critique saisi à la main est conservé
+    const diffs = FIELDS.filter((k) => String(base[k]) !== String(want[k]));
+    if (diffs.length) {
+      applied.push(`« ${w.name} » : ${diffs.map((k) => `${FR[k]} ${base[k]} → ${want[k]}`).join(', ')}`);
       for (const k of diffs) base[k] = want[k];
-      applied.push(`« ${w.name} » : ${desc}`);
-    } else {
-      review.push(`« ${w.name} » : ${desc} — l'arme a des variantes, à corriger à la main`);
+      for (const v of w.variants.slice(1)) rebase(v, old, base);
+    }
+    const mine = auto[w.name] ?? [];
+    const kept = [];
+    for (const x of e.variants) {
+      const names = [x.target, TARGETS[x.target?.toUpperCase()]].filter(Boolean).map((s) => s.toLowerCase());
+      const byLabel = w.variants.slice(1).find((v) => v.label === x.label)
+        ?? (x.kind === 'damaged' && e.variants.filter((v) => v.kind === 'damaged').length === 1
+          ? w.variants.slice(1).find((v) => /^(Endommagé|Battle Damaged)/.test(v.label)) : undefined);
+      if (byLabel) {
+        const d = x.fields.filter((k) => String(byLabel[k]) !== String(x.stats[k]));
+        // Une variante qui cumule d'autres bonus (saisie à la main) n'est jamais diminuée.
+        const stronger = d.some((k) => (['hit', 'wound', 'critRoll'].includes(k) ? byLabel[k] < x.stats[k] : k === 'rend' ? byLabel[k] > x.stats[k] : false));
+        if (d.length && (!stronger || mine.includes(byLabel.label))) {
+          applied.push(`« ${w.name} » [${byLabel.label}] : ${d.map((k) => `${FR[k]} ${byLabel[k]} → ${x.stats[k]}`).join(', ')}`);
+          for (const k of d) byLabel[k] = x.stats[k];
+        }
+        if (mine.includes(byLabel.label)) kept.push(byLabel.label);
+        continue;
+      }
+      if (w.variants.some((v) => same(v, x.stats))) continue;
+      if (x.kind !== 'ability' && x.kind !== 'damaged' && names.some((s) => w.variants.some((v) => v.label.toLowerCase().includes(s) && (x.kind !== 'antiCharge' || /chargé/i.test(v.label))))) continue;
+      w.variants.push({ label: x.label, ...x.stats });
+      applied.push(`« ${w.name} » : variante ajoutée « ${x.label} » (${show(x.stats)})`);
+      kept.push(x.label);
+    }
+    // Retrait : variantes créées par l'outil, ou purement issues d'un tag Charge / Anti disparu.
+    const expected = new Set(e.variants.map((v) => v.label));
+    w.variants = w.variants.filter((v, idx) => {
+      if (!idx || expected.has(v.label)) return true;
+      const pureCharge = v.label === 'A chargé' && same(v, { ...base, dmg: addValue(base.dmg, 1) });
+      const pureAnti = /^Contre [A-Z][A-Z \-]+$/.test(v.label) && same(v, { ...base, rend: base.rend + 1 });
+      if (!mine.includes(v.label) && !pureCharge && !pureAnti) return true;
+      applied.push(`« ${w.name} » : variante retirée « ${v.label} »`);
+      return false;
+    });
+    if (kept.length) nextAuto[w.name] = kept;
+  }
+
+  if (fresh.length) {
+    const exp = expectedProfiles(page);
+    unknown = exp.unknown;
+    for (const i of fresh) {
+      let j = unit.weapons.length;
+      while (unit.weapons.some((w) => w.id === `${unit.id}-w${j}`)) j++;
+      const w = newWeapon(`${unit.id}-w${j}`, exp.weapons[i]);
+      unit.weapons.push(w);
+      nextAuto[w.name] = w.variants.slice(1).map((v) => v.label);
+      applied.push(`Arme ajoutée : « ${w.name} » (${show(exp.weapons[i].standard)}) — vérifier si elle est réservée à certaines figurines`);
     }
   }
-  for (const [k, p] of byName) if (!seen.has(k)) review.push(`Nouvelle arme sur la page : « ${p.name} » (${p.kind === 'R' ? 'tir' : 'mêlée'} ${p.atk}/${p.hit}/${p.wnd}/${p.rnd}/${p.dmg})`);
-  return { applied, review };
+  return { applied, review, unknown, auto: nextAuto };
+}
+
+/** Fiche de catalogue d'une unité apparue sur le site. */
+export function newUnit(id, factionId, name, page) {
+  const exp = expectedProfiles(page);
+  const weapons = exp.weapons.map((e, i) => newWeapon(`${id}-w${i}`, e));
+  const auto = Object.fromEntries(weapons.map((w) => [w.name, w.variants.slice(1).map((v) => v.label)]));
+  return { unit: { id, factionId, name, modelCount: page.size || 1, health: page.health, defense: { save: page.save, modSave: 0, ward: page.ward }, weapons }, auto, unknown: exp.unknown };
+}
+
+/** Liens marqués Legends ou White Dwarf sur la page de faction (jamais ajoutés au catalogue). */
+export function sidelinedLinks(html) {
+  return new Set([...html.matchAll(/(?:Legends|WhiteDwarf)_logo2\.png"[^>]*>\s*<a href="([^"#?]+)/g)].map((m) => m[1]));
+}
+
+/** Associe les armes disparues aux nouvelles : d'abord par mots communs, puis par profil identique. */
+function renames(lost, fresh, pageWeapons) {
+  const words = (n) => new Set(simple(n).split(' ').map((x) => x.replace(/s$/, '')).filter((x) => x.length > 2 && !['and', 'companion', 'tir', 'the'].includes(x)));
+  const pairs = [];
+  for (const w of lost) for (const i of fresh) {
+    const p = pageWeapons[i];
+    if (kindOf(w.name) !== p.kind || /Companion/i.test(w.name) !== /Companion/.test(p.tags)) continue;
+    const a = words(w.name), b = words(p.name), common = [...a].filter((x) => b.has(x)).length;
+    const v = w.variants[0];
+    const identical = v.attacks === p.atk && v.hit === toNum(p.hit) && v.wound === toNum(p.wnd) && v.rend === toNum(p.rnd) && v.dmg === p.dmg;
+    const alone = lost.filter((x) => kindOf(x.name) === p.kind).length === 1 && fresh.filter((j) => pageWeapons[j].kind === p.kind).length === 1;
+    const score = common / (a.size + b.size - common || 1) + (identical ? 0.5 : 0) + (alone ? 0.1 : 0);
+    if (score >= 0.1) pairs.push({ w, i, score });
+  }
+  const done = new Map(), taken = new Set();
+  for (const { w, i } of pairs.sort((x, y) => y.score - x.score)) if (!done.has(w) && !taken.has(i)) { done.set(w, i); taken.add(i); }
+  return done;
+}
+
+/** Aptitudes de la fiche : { name, effect } (texte de ce qui suit « Effect: »). */
+export function parseAbilities(html) {
+  const out = [];
+  for (const chunk of html.split(/<div\s[^>]*?class="abBody/).slice(1)) {
+    const body = chunk.split(/class="abHeader|class="wsKeyword|KEYWORDS/)[0].slice(0, 4000);
+    const t = text(body.slice(body.indexOf('>') + 1).replace(/<(br|\/div|\/li|li|\/p|\/td)\b[^>]*>/gi, ' $&'));
+    const i = t.indexOf('Effect:');
+    if (i < 0) continue;
+    const name = text(/<b>([\s\S]*?)<\/b>/.exec(body)?.[1] ?? '').replace(/\s*:\s*$/, '');
+    out.push({ name: name || 'Aptitude', effect: t.slice(i + 7).replace(/<[^<]*$/, '').trim() });
+  }
+  return out;
 }
 
 /** Reconstruit index.json comme build_index.py (version = empreinte du contenu). */
