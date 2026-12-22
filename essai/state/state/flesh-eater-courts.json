@@ -1,0 +1,85 @@
+{
+ "units": [
+  "abhorrant archregent",
+  "abhorrant cardinal",
+  "abhorrant ghoul king",
+  "abhorrant ghoul king on royal terrorgheist",
+  "abhorrant ghoul king on royal zombie dragon",
+  "abhorrant gorewarden",
+  "cadaverous barricade",
+  "chalice of ushoran",
+  "charnel throne",
+  "corpsemare stampede",
+  "crypt flayers",
+  "crypt flayers 2 models",
+  "crypt ghast courtier",
+  "crypt ghouls",
+  "crypt haunter courtier",
+  "crypt horrors",
+  "crypt horrors 2 models",
+  "crypt infernal courtier",
+  "cryptguard",
+  "grand justice gormayne",
+  "high falconer felgryn",
+  "marrowscroll herald",
+  "morbheg knights",
+  "nagash supreme lord of the undead",
+  "royal beastflayers",
+  "royal decapitator",
+  "royal terrorgheist",
+  "royal zombie dragon",
+  "scourge of aqshy royal decapitator",
+  "scourge of aqshy varghulf courtier",
+  "scourge of ghyran abhorrant ghoul king",
+  "scourge of ghyran abhorrant gorewarden",
+  "the grymwatch",
+  "the skinnerkin",
+  "ushoran mortarch of delusion",
+  "varghulf courtier"
+ ],
+ "abilities": {
+  "ushoran mortarch of delusion": "0b74d11efa",
+  "abhorrant cardinal": "77aba63468",
+  "morbheg knights": "05869885a1",
+  "nagash supreme lord of the undead": "6089e621f8",
+  "corpsemare stampede": "ece26e8ac4",
+  "varghulf courtier": "08acfaa1cb",
+  "high falconer felgryn": "ae5b139a58",
+  "abhorrant archregent": "33b7e6256a",
+  "abhorrant ghoul king": "9ebd718849",
+  "abhorrant gorewarden": "5575aca14b",
+  "crypt haunter courtier": "1053119764",
+  "crypt infernal courtier": "6b5cb9b4d0",
+  "grand justice gormayne": "479c0cc95f",
+  "marrowscroll herald": "cb7badd683",
+  "royal decapitator": "26d05ecd58",
+  "scourge of aqshy royal decapitator": "b880541253",
+  "abhorrant ghoul king on royal terrorgheist": "1311be4986",
+  "abhorrant ghoul king on royal zombie dragon": "23761dec35",
+  "crypt flayers": "9077fc895a",
+  "crypt ghouls": "923c52e807",
+  "crypt horrors": "aff3babeb8",
+  "cryptguard": "26e3f9c42e",
+  "royal beastflayers": "bb4e4f52d0",
+  "royal terrorgheist": "94036de727",
+  "royal zombie dragon": "a838fe65ff",
+  "scourge of aqshy varghulf courtier": "dea8731e83"
+ },
+ "auto": {
+  "Abhorrant Ghoul King on Royal Terrorgheist": {
+   "Terrorgheist’s Fanged Maw (Companion)": [
+    "Ferocious Hunger"
+   ],
+   "Terrorgheist’s Skeletal Talons (Companion)": [
+    "Ferocious Hunger",
+    "Wicked Predator"
+   ]
+  },
+  "Royal Terrorgheist": {
+   "Skeletal Talons (Companion)": [
+    "Wicked Predator"
+   ]
+  }
+ },
+ "unknown": {}
+}

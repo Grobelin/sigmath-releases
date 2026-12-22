@@ -1,0 +1,99 @@
+{
+ "units": [
+  "alarith spirit of the mountain",
+  "alarith stoneguard",
+  "alarith stonemage",
+  "archmage teclis and celennar spirit of hysh",
+  "avalenor the stoneheart king",
+  "ellania and ellathor eclipsian warsages",
+  "hurakan spirit of the wind",
+  "hurakan windchargers",
+  "hurakan windmage",
+  "hyshian twinstones",
+  "lyrior uthralle warden of ymetrica",
+  "myari s purifiers",
+  "rune of petrification",
+  "sanctum of amyntok",
+  "scinari calligrave",
+  "scinari cathallar",
+  "scinari enlightener",
+  "scinari loreseeker",
+  "scourge of aqshy alarith stonemage",
+  "scourge of aqshy scinari loreseeker",
+  "scourge of ghyran the light of eltharion",
+  "scourge of ghyran vanari bannerblade",
+  "sevireth lord of the seventh wind",
+  "shrine luminor",
+  "the light of eltharion",
+  "thyrielle s zephyrites",
+  "vanari auralan sentinels",
+  "vanari auralan wardens",
+  "vanari bannerblade",
+  "vanari bladelords",
+  "vanari dawnriders",
+  "vanari lord regent",
+  "vanari lord regent on lightcourser",
+  "vanari starshard ballista",
+  "ydrilan riverblades"
+ ],
+ "abilities": {
+  "hyshian twinstones": "4c7139a352",
+  "ydrilan riverblades": "831d93c9b2",
+  "the light of eltharion": "bdb9e676f2",
+  "scinari cathallar": "158f4619c6",
+  "archmage teclis and celennar spirit of hysh": "0b74d62d6b",
+  "avalenor the stoneheart king": "ebed129d64",
+  "sevireth lord of the seventh wind": "01b592e60d",
+  "alarith spirit of the mountain": "13f6f5d0b7",
+  "hurakan spirit of the wind": "0d3d2e24cd",
+  "lyrior uthralle warden of ymetrica": "2de9002301",
+  "alarith stonemage": "6299025697",
+  "ellania and ellathor eclipsian warsages": "84792aff2d",
+  "hurakan windmage": "559d8a2ac6",
+  "scinari calligrave": "56231f8132",
+  "scinari enlightener": "eea0f2b8b9",
+  "scinari loreseeker": "7c1be5616b",
+  "scourge of aqshy alarith stonemage": "e46caf0d45",
+  "scourge of aqshy scinari loreseeker": "74b1e7befe",
+  "vanari bannerblade": "f4296f36f8",
+  "vanari lord regent": "29dcadc2fd",
+  "vanari lord regent on lightcourser": "b019690438",
+  "alarith stoneguard": "e1a0ac900e",
+  "vanari auralan sentinels": "6078e0fd69",
+  "vanari auralan wardens": "d53de1dbd3",
+  "vanari bladelords": "d95ae6e371",
+  "vanari dawnriders": "78322d1ba7",
+  "hurakan windchargers": "a3609d44fb",
+  "vanari starshard ballista": "ad510d84fd"
+ },
+ "auto": {
+  "Avalenor, The Stoneheart King": {
+   "Firestealer Hammers": [
+    "With The Force Of A Landslide"
+   ]
+  },
+  "Alarith Spirit of the Mountain": {
+   "Stoneheart Worldhammer": [
+    "With The Force Of A Landslide"
+   ]
+  },
+  "Hurakan Spirit of the Wind": {
+   "Bow of the Wind’s Vengeance (tir)": [
+    "Hunters Of Majestic Beasts"
+   ]
+  },
+  "Vanari Bladelords": {
+   "Sunmetal Blade": [
+    "Masters Of Combat"
+   ]
+  }
+ },
+ "unknown": {
+  "vanari lord regent on lightcourser": [
+   "67cc14541f"
+  ],
+  "vanari dawnriders": [
+   "6fc6a58275"
+  ]
+ }
+}

@@ -1,0 +1,91 @@
+{
+ "units": [
+  "ancient ghyrochs",
+  "beast smasher mega gargant",
+  "boss stompers",
+  "gatebreaker mega gargant",
+  "king brodd",
+  "kragnos the end of empires",
+  "kraken eater mega gargant",
+  "ma maegran chooser of the mighty",
+  "mancrusher gargant",
+  "rock hurlers",
+  "scourge of aqshy gatebreaker mega gargant",
+  "scourge of aqshy mancrusher gargant",
+  "scourge of ghyran kraken eater mega gargant",
+  "warstomper mega gargant"
+ ],
+ "abilities": {
+  "mancrusher gargant": "567f197f89",
+  "ma maegran chooser of the mighty": "2568439006",
+  "king brodd": "3d7e9c70fc",
+  "ancient ghyrochs": "9330db5e4d",
+  "warstomper mega gargant": "b7a3c88946",
+  "beast smasher mega gargant": "4faba32558",
+  "gatebreaker mega gargant": "ca9b230ed6",
+  "kraken eater mega gargant": "9ae8e08ecd",
+  "scourge of aqshy gatebreaker mega gargant": "dbc62cc763",
+  "boss stompers": "055a09c89b",
+  "rock hurlers": "00f186bae2",
+  "scourge of aqshy mancrusher gargant": "d10f55f6d5",
+  "kragnos the end of empires": "4d47049fd7"
+ },
+ "auto": {
+  "King Brodd": {
+   "Obelisk of Tor Crania: Calamitous Sweep": [
+    "Court Of Creepers"
+   ],
+   "Obelisk of Tor Crania: Crushing Blow": [
+    "Court Of Creepers"
+   ],
+   "Almighty Stomp": [
+    "Court Of Creepers"
+   ]
+  },
+  "Gatebreaker Mega-Gargant": {
+   "Hurled Boulder (tir)": [
+    "Rip It Up And Chuck It"
+   ]
+  },
+  "Kraken-eater Mega-Gargant": {
+   "Almighty Stomp": [
+    "Get Orf Me Land!"
+   ]
+  },
+  "Scourge of Aqshy Gatebreaker Mega-Gargant": {
+   "Hurled Boulder (tir)": [
+    "It’s Goin’ Down"
+   ]
+  },
+  "Rock-hurlers": {
+   "Hurlin’ Rocks (tir)": [
+    "Drop, Toss Or Roll"
+   ]
+  },
+  "Scourge of Aqshy Mancrusher Gargant": {
+   "Throwin’ Rocks (tir)": [
+    "Statue Tossing"
+   ]
+  }
+ },
+ "unknown": {
+  "warstomper mega gargant": [
+   "2e6bf2248a",
+   "bc03e3aace"
+  ],
+  "beast smasher mega gargant": [
+   "03a339a722"
+  ],
+  "gatebreaker mega gargant": [
+   "ef18635705",
+   "708500fc3a"
+  ],
+  "kraken eater mega gargant": [
+   "4dbac6c637"
+  ],
+  "scourge of aqshy gatebreaker mega gargant": [
+   "ef18635705",
+   "ae59469649"
+  ]
+ }
+}

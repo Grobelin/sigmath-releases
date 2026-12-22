@@ -1,0 +1,92 @@
+{
+ "units": [
+  "awlrach the drowner",
+  "black coach",
+  "bladegheist revenants",
+  "cairn wraith",
+  "chainghasts",
+  "chainrasps",
+  "craventhrone guard",
+  "dreadblade harrows",
+  "dreadscythe harridans",
+  "glaivewraith stalkers",
+  "grimghast reapers",
+  "guardian of souls",
+  "hexwraiths",
+  "knight of shrouds",
+  "knight of shrouds on ethereal steed",
+  "krulghast cruciator",
+  "kurdoss valentian the craven king",
+  "lady olynder mortarch of grief",
+  "lord executioner",
+  "lord vitriolic",
+  "mortalis terminexus",
+  "myrmourn banshees",
+  "nagash supreme lord of the undead",
+  "nexus of grief",
+  "pyregheists",
+  "reikenor the grimhailer",
+  "scourge of aqshy black coach",
+  "scourge of aqshy spirit hosts",
+  "scourge of ghyran black coach",
+  "scourge of ghyran kurdoss valentian the craven king",
+  "scriptor mortis",
+  "shyish reaper",
+  "spirit hosts",
+  "spirit torment",
+  "the headsmen s curse",
+  "thorns of the briar queen",
+  "tomb banshee",
+  "vault of souls"
+ ],
+ "abilities": {
+  "nagash supreme lord of the undead": "ad7d6f1080",
+  "shyish reaper": "6cfc9b27b2",
+  "black coach": "5a62a5fece",
+  "reikenor the grimhailer": "26c67262af",
+  "knight of shrouds on ethereal steed": "9f2654ee09",
+  "dreadblade harrows": "d15e7bda33",
+  "hexwraiths": "4237fd5c5d",
+  "guardian of souls": "7985f70d39",
+  "knight of shrouds": "56209e215c",
+  "krulghast cruciator": "4077507af7",
+  "kurdoss valentian the craven king": "830467c64b",
+  "lady olynder mortarch of grief": "29cd449ae2",
+  "lord executioner": "330471e381",
+  "lord vitriolic": "47a3c617e0",
+  "scriptor mortis": "1e96eeb723",
+  "spirit torment": "c25839db29",
+  "awlrach the drowner": "020c78e04e",
+  "bladegheist revenants": "e145866d2b",
+  "chainghasts": "5c020d3221",
+  "chainrasps": "05238282e4",
+  "craventhrone guard": "e2346862cd",
+  "dreadscythe harridans": "a189c311cc",
+  "grimghast reapers": "57c3e51537",
+  "myrmourn banshees": "b6fa5c24f4",
+  "pyregheists": "dd1187038c",
+  "spirit hosts": "0e010f3398",
+  "scourge of aqshy spirit hosts": "491e5a6b83",
+  "scourge of aqshy black coach": "3ffd4050a9"
+ },
+ "auto": {
+  "Reikenor the Grimhailer": {
+   "Fellreaper": [
+    "Grim Justice"
+   ]
+  },
+  "Scourge of Aqshy Spirit Hosts": {
+   "Spectral Claws and Daggers": [
+    "Terrifying Spectres"
+   ]
+  }
+ },
+ "unknown": {
+  "scriptor mortis": [
+   "aafb04bf0a"
+  ],
+  "scourge of aqshy black coach": [
+   "e93db259cf"
+  ]
+ }
+}

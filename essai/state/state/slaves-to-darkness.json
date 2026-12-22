@@ -1,0 +1,147 @@
+{
+ "units": [
+  "abraxia spear of the everchosen",
+  "archaon the everchosen",
+  "athol khul",
+  "be lakor the dark master",
+  "centaurion marshal",
+  "chaos chariot",
+  "chaos chosen",
+  "chaos furies",
+  "chaos knights",
+  "chaos legionnaires",
+  "chaos lord",
+  "chaos lord on daemonic mount",
+  "chaos lord on karkadrak",
+  "chaos lord on manticore",
+  "chaos sorcerer lord",
+  "chaos sorcerer lord on manticore",
+  "chaos spawn",
+  "chaos warriors",
+  "chaos warshrine",
+  "corvus cabal",
+  "cypher lords",
+  "daemon prince",
+  "darkfire daemonrift",
+  "darkoath chieftain",
+  "darkoath chieftain on warsteed",
+  "darkoath fellriders",
+  "darkoath marauders",
+  "darkoath savagers",
+  "darkoath warqueen",
+  "darkoath wilderfiend",
+  "eightfold doom sigil",
+  "eternus blade of the first prince",
+  "exalted hero of chaos",
+  "fomoroid crusher",
+  "gaunt summoner",
+  "gaunt summoner on disc of tzeentch",
+  "godsworn hunt",
+  "gorebeast chariot",
+  "gunnar brand",
+  "horns of hashut",
+  "iron golem",
+  "khagra s ravagers",
+  "mindstealer sphiranx",
+  "mutalith vortex beast",
+  "nexus chaotica",
+  "ogroid myrmidon",
+  "ogroid theridons",
+  "raptoryx",
+  "realmscourge rupture",
+  "scions of the flame",
+  "scourge of aqshy chaos lord on karkadrak",
+  "scourge of aqshy chaos warriors",
+  "scourge of ghyran abraxia spear of the everchosen",
+  "singri brand",
+  "slaughterbrute",
+  "soul grinder",
+  "spire tyrants",
+  "splintered fang",
+  "tarantulos brood",
+  "the gnarlspirit pack",
+  "the oathsworn kin",
+  "the unmade",
+  "untamed beasts",
+  "varanguard"
+ ],
+ "abilities": {
+  "chaos warriors": "94933df3b7",
+  "chaos knights": "044c6ea9f3",
+  "chaos chosen": "d55b89b88b",
+  "varanguard": "36cdb38788",
+  "chaos lord": "da3999a047",
+  "chaos lord on daemonic mount": "c6d964e110",
+  "chaos sorcerer lord": "54e667775f",
+  "exalted hero of chaos": "9e028d023c",
+  "daemon prince": "aaf4259240",
+  "abraxia spear of the everchosen": "aeae230194",
+  "gaunt summoner": "aee83932dc",
+  "gaunt summoner on disc of tzeentch": "4c3633ff2a",
+  "eternus blade of the first prince": "e578382f61",
+  "archaon the everchosen": "083ec355f8",
+  "be lakor the dark master": "8118bbb6ad",
+  "centaurion marshal": "acc2b3df4f",
+  "chaos lord on karkadrak": "a5bdbf715d",
+  "scourge of aqshy chaos lord on karkadrak": "af28cf7527",
+  "darkoath chieftain": "ddc4b0e9ab",
+  "darkoath chieftain on warsteed": "90a09a9533",
+  "darkoath warqueen": "4d476520d9",
+  "gunnar brand": "48315a944f",
+  "singri brand": "85db5337c3",
+  "ogroid myrmidon": "72255ea78f",
+  "chaos furies": "7451a75824",
+  "chaos legionnaires": "ce9eb1cff4",
+  "chaos spawn": "40018d61f1",
+  "darkoath fellriders": "380e6389a0",
+  "darkoath marauders": "a7077ddfdc",
+  "darkoath savagers": "e2272df8d8",
+  "darkoath wilderfiend": "4d0d3b72af",
+  "fomoroid crusher": "3c199fc29b",
+  "mindstealer sphiranx": "2de16d5ee7",
+  "mutalith vortex beast": "62298c9ce7",
+  "ogroid theridons": "e58942d85f",
+  "raptoryx": "df95d65778",
+  "slaughterbrute": "ef638d35b8",
+  "the oathsworn kin": "8d348e4ec2",
+  "scourge of aqshy chaos warriors": "a48f531deb",
+  "darkfire daemonrift": "3598c63454",
+  "realmscourge rupture": "58162b2c6d"
+ },
+ "auto": {
+  "Exalted Hero of Chaos": {
+   "Blades of the Dark Champion": [
+    "Glory-Seeker"
+   ]
+  },
+  "Abraxia, Spear of the Everchosen": {
+   "Gorbolga": [
+    "A chargé contre HERO"
+   ]
+  },
+  "Darkoath Fellriders": {
+   "Marauder Javelin": [
+    "Oath Of The Raider"
+   ]
+  },
+  "Scourge of Aqshy Chaos Warriors": {
+   "Rune-etched Weapons": [
+    "For The Glory Of The Dark Gods"
+   ]
+  },
+  "Darkfire Daemonrift": {
+   "Darkfire Torrent (tir)": [
+    "Fuelled By Sorcery"
+   ],
+   "Daemonrift Maw": []
+  },
+  "Realmscourge Rupture": {
+   "Surging Spikes": []
+  }
+ },
+ "unknown": {
+  "daemon prince": [
+   "e40cf91b39"
+  ]
+ }
+}

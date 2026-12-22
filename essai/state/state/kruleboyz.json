@@ -1,0 +1,79 @@
+{
+ "units": [
+  "beast skewer killbow",
+  "breaka boss on mirebrute troggoth",
+  "da kunnin krew",
+  "daggok s stab ladz",
+  "foot of gork",
+  "gobsprakk the mouth of mork",
+  "gork roara",
+  "gutrippaz",
+  "hobgrot slittaboss",
+  "hobgrot slittaz",
+  "killaboss on corpse rippa vulcha",
+  "killaboss on great gnashtoof",
+  "killaboss with stab grot",
+  "kragnos the end of empires",
+  "man skewer boltboyz",
+  "marshcrawla sloggoth",
+  "monsta killaz",
+  "morkspit marsh",
+  "murknob with belcha banna",
+  "scourge of aqshy killaboss on great gnashtoof",
+  "scourge of aqshy killaboss with stab grot",
+  "scourge of ghyran killaboss on great gnashtoof",
+  "scourge of ghyran swampboss skumdrekk",
+  "skaregob totem",
+  "snatchaboss on sludgeraker beast",
+  "swampboss skumdrekk",
+  "swampcalla shaman with pot grot"
+ ],
+ "abilities": {
+  "gork roara": "f7f76d8e4c",
+  "man skewer boltboyz": "dadd0d23ca",
+  "beast skewer killbow": "c42948d42d",
+  "swampboss skumdrekk": "240853a227",
+  "snatchaboss on sludgeraker beast": "eebb7babf8",
+  "killaboss on corpse rippa vulcha": "3a8f78ee31",
+  "breaka boss on mirebrute troggoth": "7e685b20d9",
+  "marshcrawla sloggoth": "8552aed1ce",
+  "swampcalla shaman with pot grot": "2867fe94c5",
+  "hobgrot slittaboss": "b6cef4611e",
+  "killaboss with stab grot": "97ecb7b535",
+  "murknob with belcha banna": "c793bdb5b9",
+  "scourge of aqshy killaboss with stab grot": "e80708c31f",
+  "gutrippaz": "138c48dd0b",
+  "hobgrot slittaz": "fc3bc539df",
+  "monsta killaz": "34dc79f286",
+  "killaboss on great gnashtoof": "384db5198e",
+  "scourge of aqshy killaboss on great gnashtoof": "e3942c6c90",
+  "gobsprakk the mouth of mork": "7bf68406b2",
+  "kragnos the end of empires": "0663d6865b"
+ },
+ "auto": {
+  "Man-skewer Boltboyz": {
+   "Man-skewer Crossbow: Aimed Shot (portée 18\") (tir)": [
+    "Pick ’em Off"
+   ],
+   "Man-skewer Crossbow: Hasty Shot (portée 12\") (tir)": [
+    "Pick ’em Off"
+   ]
+  },
+  "Beast-skewer Killbow": {
+   "Beast-skewer Bolts (tir)": [
+    "Skewering Bolts",
+    "Pick ’em Off"
+   ]
+  },
+  "Swampboss Skumdrekk": {
+   "Snatcha-stikk": [
+    "Bet-Master"
+   ]
+  }
+ },
+ "unknown": {
+  "breaka boss on mirebrute troggoth": [
+   "b70d4b41a7"
+  ]
+ }
+}

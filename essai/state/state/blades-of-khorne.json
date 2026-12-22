@@ -1,0 +1,184 @@
+{
+ "units": [
+  "bleeding icon",
+  "blood warriors",
+  "bloodcrushers",
+  "bloodletters",
+  "bloodmaster herald of khorne",
+  "bloodreavers",
+  "bloodsecrator",
+  "bloodstoker",
+  "bloodthirster of insensate rage",
+  "bloodthirster of unfettered fury",
+  "claws of karanak",
+  "deathbringer",
+  "flesh hounds",
+  "garrek s reavers",
+  "gorechosen of dromm",
+  "hexgorger skulls",
+  "kamandora s blades",
+  "karanak",
+  "khorgorath",
+  "khul ascended",
+  "korghos khul",
+  "lord of khorne on juggernaut",
+  "magore s fiends",
+  "mighty lord of khorne",
+  "mighty skullcrushers",
+  "realmgore ritualist",
+  "scourge of aqshy blood warriors",
+  "scourge of aqshy bloodletters",
+  "scourge of ghyran bloodcrushers",
+  "scourge of ghyran mighty lord of khorne",
+  "scyla anfingrimm",
+  "skarbrand",
+  "skarr bloodwrath",
+  "skull altar",
+  "skull cannon",
+  "skullgrinder",
+  "skullmaster herald of khorne",
+  "skullreapers",
+  "skulltaker",
+  "slaughterpriest",
+  "valkia the bloody",
+  "wrath axe",
+  "wrathmongers"
+ ],
+ "abilities": {
+  "skarbrand": "02d989b579",
+  "hexgorger skulls": "d290922bfd",
+  "wrath axe": "f95d9b2101",
+  "mighty lord of khorne": "571536f42d",
+  "slaughterpriest": "cd259a0310",
+  "bloodsecrator": "b70005c39f",
+  "bloodstoker": "bc05ebe4d7",
+  "realmgore ritualist": "1790dca7dc",
+  "skullgrinder": "8c2e15f741",
+  "deathbringer": "4840038abe",
+  "korghos khul": "ed0a6424d2",
+  "bloodmaster herald of khorne": "d3d4f401bb",
+  "mighty skullcrushers": "0ff177c892",
+  "blood warriors": "5b4ce4ebe7",
+  "bloodreavers": "b33d2c3e6e",
+  "claws of karanak": "36c2abb0d8",
+  "skullreapers": "19825df515",
+  "wrathmongers": "02fe9c9cf1",
+  "scourge of aqshy blood warriors": "e81813071c",
+  "khorgorath": "6196cd2e0c",
+  "karanak": "8fcd2c0ab3",
+  "skulltaker": "01725526e8",
+  "khul ascended": "9f6eefe4a2",
+  "flesh hounds": "4a19560594",
+  "bloodcrushers": "9f5afaf3b2",
+  "bloodletters": "6674da3729",
+  "scourge of aqshy bloodletters": "2f1a39f923",
+  "skull cannon": "31eda8474a",
+  "bloodthirster of insensate rage": "c232a71eb7",
+  "bloodthirster of unfettered fury": "0be762ba4d"
+ },
+ "auto": {
+  "Bloodmaster, Herald of Khorne": {
+   "Blade of Blood": [
+    "The Blood Must Flow"
+   ]
+  },
+  "Claws of Karanak": {
+   "Weapons of the Hunt": [
+    "Pack Hunters"
+   ]
+  },
+  "Scourge of Aqshy Blood Warriors": {
+   "Goreweapons": [
+    "Only The Worthy"
+   ]
+  },
+  "Khul Ascended": {
+   "Axe of Khorne": [
+    "Ascended Warlord"
+   ]
+  }
+ },
+ "unknown": {
+  "skarbrand": [
+   "d668a7b1cb"
+  ],
+  "mighty lord of khorne": [
+   "2bf799ca48"
+  ],
+  "slaughterpriest": [
+   "2bf799ca48"
+  ],
+  "bloodsecrator": [
+   "2bf799ca48"
+  ],
+  "bloodstoker": [
+   "2bf799ca48"
+  ],
+  "realmgore ritualist": [
+   "2bf799ca48"
+  ],
+  "skullgrinder": [
+   "2bf799ca48"
+  ],
+  "deathbringer": [
+   "3f2d679b7f"
+  ],
+  "korghos khul": [
+   "2bf799ca48"
+  ],
+  "bloodmaster herald of khorne": [
+   "3f2d679b7f"
+  ],
+  "mighty skullcrushers": [
+   "2bea9d8d5d"
+  ],
+  "blood warriors": [
+   "2bf799ca48"
+  ],
+  "bloodreavers": [
+   "2bf799ca48"
+  ],
+  "claws of karanak": [
+   "455e785b47"
+  ],
+  "skullreapers": [
+   "3f2d679b7f"
+  ],
+  "wrathmongers": [
+   "3f2d679b7f"
+  ],
+  "scourge of aqshy blood warriors": [
+   "2bf799ca48"
+  ],
+  "karanak": [
+   "d668a7b1cb"
+  ],
+  "skulltaker": [
+   "2bf799ca48"
+  ],
+  "khul ascended": [
+   "2bf799ca48"
+  ],
+  "flesh hounds": [
+   "2bea9d8d5d"
+  ],
+  "bloodcrushers": [
+   "2bea9d8d5d"
+  ],
+  "bloodletters": [
+   "2bf799ca48"
+  ],
+  "scourge of aqshy bloodletters": [
+   "2bf799ca48"
+  ],
+  "skull cannon": [
+   "d668a7b1cb"
+  ],
+  "bloodthirster of insensate rage": [
+   "d668a7b1cb"
+  ],
+  "bloodthirster of unfettered fury": [
+   "d668a7b1cb"
+  ]
+ }
+}

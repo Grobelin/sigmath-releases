@@ -1,0 +1,74 @@
+{
+ "units": [
+  "avatar of khaine",
+  "bladewind",
+  "blood hags",
+  "blood sisters",
+  "blood stalkers",
+  "bloodwrack medusa",
+  "bloodwrack shrine",
+  "bloodwrack viper",
+  "doomfire warlocks",
+  "gryselle s arenai",
+  "hag queen",
+  "hag queen on cauldron of blood",
+  "heart of fury",
+  "high gladiatrix",
+  "khainite shadowstalkers",
+  "khinerai heartrenders",
+  "khinerai lifetakers",
+  "knives of the crone",
+  "krethusa the croneseer",
+  "maleneth witchblade",
+  "melusai ironscale",
+  "morathi khaine",
+  "morgwaeth s blade coven",
+  "scourge of aqshy khainite shadowstalkers",
+  "scourge of aqshy melusai ironscale",
+  "scourge of ghyran bloodwrack shrine",
+  "scourge of ghyran krethusa the croneseer",
+  "shrine of dark tribute",
+  "sisters of slaughter",
+  "slaughter queen",
+  "slaughter queen on cauldron of blood",
+  "the shadeborn",
+  "the shadow queen",
+  "witch aelves"
+ ],
+ "abilities": {
+  "morathi khaine": "c9153ed6d8",
+  "the shadow queen": "7a04c2c73b",
+  "blood hags": "6d7cd52909",
+  "blood sisters": "34560c86d2",
+  "blood stalkers": "c7edd868da",
+  "khainite shadowstalkers": "1a8e06950e",
+  "khinerai heartrenders": "6b71381054",
+  "khinerai lifetakers": "3a85fdaa46",
+  "sisters of slaughter": "294f42a7a2",
+  "witch aelves": "caf2cde233",
+  "doomfire warlocks": "e475a1a5fc",
+  "bloodwrack medusa": "99a0a459a0",
+  "bloodwrack shrine": "952d7b2512",
+  "hag queen": "d577ee500b",
+  "hag queen on cauldron of blood": "a3139ba427",
+  "high gladiatrix": "ef0fffcbc9",
+  "krethusa the croneseer": "0051a75869",
+  "melusai ironscale": "06d6db6193",
+  "slaughter queen": "ad584b4c6a",
+  "slaughter queen on cauldron of blood": "37493205c4",
+  "bladewind": "8e25b358f6",
+  "bloodwrack viper": "5df394b596",
+  "heart of fury": "302b782300",
+  "avatar of khaine": "3919c5bc6a"
+ },
+ "auto": {
+  "Avatar of Khaine": {
+   "Blade of the Bloody‑Handed God": []
+  }
+ },
+ "unknown": {
+  "the shadow queen": [
+   "05c1c2f41f"
+  ]
+ }
+}

@@ -1,0 +1,119 @@
+{
+ "units": [
+  "askurgan trueblades",
+  "barrow guard",
+  "barrow knights",
+  "belladamma volga first of the vyrkos",
+  "blades of the hollow king",
+  "blood knights",
+  "bloodseeker palanquin",
+  "cado ezechiar the hollow king",
+  "corpse cart",
+  "coven throne",
+  "cursed sepulchre",
+  "deadwalker zombies",
+  "deathrattle skeletons",
+  "dire wolves",
+  "fell bats",
+  "gorslav the gravekeeper",
+  "hand of nagash",
+  "ivya volga the outcast",
+  "kosargi nightguard",
+  "kritza the rat prince",
+  "lady annika the thirsting blade",
+  "lauka vai mother of nightmares",
+  "mannfred von carstein mortarch of night",
+  "mortis engine",
+  "nagash supreme lord of the undead",
+  "necromancer",
+  "neferata mortarch of blood",
+  "prince vhordrai",
+  "radukar the beast",
+  "radukar the wolf",
+  "revenant draconith",
+  "sanguine swarm",
+  "scourge of aqshy revenant draconith",
+  "scourge of aqshy vengorian lord",
+  "scourge of ghyran corpse cart",
+  "scourge of ghyran sekhar fang of nulahmia",
+  "sekhar fang of nulahmia",
+  "terrorgheist",
+  "the crimson court",
+  "the exiled dead",
+  "the sepulchral guard",
+  "the sons of velmorn",
+  "torgillius the chamberlain",
+  "unholy reliquary",
+  "vampire lord",
+  "vampire lord on nightmare steed",
+  "vampire lord on zombie dragon",
+  "vargheists",
+  "vargskyr",
+  "vengorian lord",
+  "vyrkos blood born",
+  "watch captain halgrim",
+  "wight king",
+  "wight king on skeleton steed",
+  "wight lord on skeletal steed",
+  "zondara s gravebreakers"
+ ],
+ "abilities": {
+  "belladamma volga first of the vyrkos": "0b450be5c0",
+  "blades of the hollow king": "cc39394301",
+  "coven throne": "525671677b",
+  "ivya volga the outcast": "0f1d0d52f0",
+  "kritza the rat prince": "c51d2afc90",
+  "lady annika the thirsting blade": "29a8cb9234",
+  "lauka vai mother of nightmares": "80c615c793",
+  "mannfred von carstein mortarch of night": "7ed6b699aa",
+  "mortis engine": "1808f26808",
+  "nagash supreme lord of the undead": "db513cca5b",
+  "necromancer": "4684a56840",
+  "neferata mortarch of blood": "7bb269cb32",
+  "prince vhordrai": "493746252e",
+  "radukar the beast": "eaf0b9ccfe",
+  "radukar the wolf": "434829068d",
+  "sekhar fang of nulahmia": "15b3bcf0d2",
+  "vampire lord": "49fcaea542",
+  "vampire lord on nightmare steed": "9ce8a23365",
+  "vengorian lord": "fc1712cfb3",
+  "scourge of aqshy vengorian lord": "8955b8954a",
+  "wight king": "83b3b3bd2e",
+  "wight lord on skeletal steed": "89749a84b0",
+  "askurgan trueblades": "5801d4e75f",
+  "barrow guard": "763080bc02",
+  "barrow knights": "3d90081e83",
+  "blood knights": "e2940eccd1",
+  "corpse cart": "012d360726",
+  "deadwalker zombies": "4b0566d6b5",
+  "deathrattle skeletons": "a6d6b45a1e",
+  "dire wolves": "e1f7f82eb2",
+  "fell bats": "70c970625d",
+  "revenant draconith": "fb31b2222b",
+  "scourge of aqshy revenant draconith": "9d17e38724",
+  "vargheists": "a0222abf54",
+  "hand of nagash": "4c5dcb6c30",
+  "sanguine swarm": "e134b54125",
+  "unholy reliquary": "0ba3fdcd63"
+ },
+ "auto": {
+  "Askurgan Trueblades": {
+   "Askurgan Weapons": [
+    "Creed Of The Askurga Renkai"
+   ]
+  },
+  "Scourge of Aqshy Revenant Draconith": {
+   "Draconic Maw (Companion)": [
+    "Volatile Animus"
+   ],
+   "Draconic Claws (Companion)": [
+    "Volatile Animus"
+   ]
+  }
+ },
+ "unknown": {
+  "scourge of aqshy revenant draconith": [
+   "d66ef1a30a"
+  ]
+ }
+}

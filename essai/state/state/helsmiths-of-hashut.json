@@ -1,0 +1,91 @@
+{
+ "units": [
+  "anointed sentinels",
+  "ashen elder",
+  "bull centaurs",
+  "daemonsmith",
+  "daemonsmith on infernal taurus",
+  "deathshrieker rocket battery",
+  "dominator engine with bane maces",
+  "dominator engine with immolation cannons",
+  "hobgrot vandalz",
+  "infernal cohort with hashutite blades",
+  "infernal cohort with hashutite spears",
+  "infernal razers with blunderbusses",
+  "infernal razers with flamehurlers",
+  "scourge of aqshy anointed sentinels",
+  "scourge of aqshy daemonsmith on infernal taurus",
+  "scourge of ghyran infernal cohort with hashutite blades",
+  "scourge of ghyran war despot",
+  "the blood of the bull",
+  "tormentor bombard",
+  "urak taar the first daemonsmith",
+  "war despot"
+ ],
+ "abilities": {
+  "infernal cohort with hashutite spears": "26bb97b61d",
+  "ashen elder": "fddfd5907b",
+  "urak taar the first daemonsmith": "4a64f9539a",
+  "daemonsmith on infernal taurus": "b332d80f94",
+  "deathshrieker rocket battery": "0e38cfabfe",
+  "tormentor bombard": "1eaf00bb76",
+  "dominator engine with bane maces": "07dda4a508",
+  "dominator engine with immolation cannons": "202ac7c768",
+  "infernal razers with flamehurlers": "c6783c42f4",
+  "infernal razers with blunderbusses": "31621e5a86",
+  "infernal cohort with hashutite blades": "d3a65b7251",
+  "daemonsmith": "99d575b0f4",
+  "war despot": "90ee7b942e",
+  "scourge of aqshy daemonsmith on infernal taurus": "877dda208a",
+  "anointed sentinels": "07ad124bcd",
+  "bull centaurs": "a55cea9836",
+  "scourge of aqshy anointed sentinels": "5f3dd7063c"
+ },
+ "auto": {
+  "Deathshrieker Rocket Battery": {
+   "Hashu-Zharr Rockets (tir)": [
+    "Hungering Flames"
+   ]
+  },
+  "Tormentor Bombard": {
+   "Torrent of Ruinous Energy (tir)": [
+    "Calculated Trajectory"
+   ]
+  },
+  "Dominator Engine with Bane Maces": {
+   "Bane Maces": [
+    "Daemonic Strength"
+   ]
+  },
+  "Dominator Engine with Immolation Cannons": {
+   "Immolation Cannons (tir)": [
+    "All Must Burn!",
+    "Daemonic Strength"
+   ],
+   "Horns and Pummelling Strikes": [
+    "Daemonic Strength"
+   ]
+  },
+  "Infernal Razers with Flamehurlers": {
+   "Karagthrun Flamehurlers (tir)": [
+    "Manglers Of Metal"
+   ]
+  },
+  "Infernal Razers with Blunderbusses": {
+   "Grizmalok Blunderbusses (tir)": [
+    "Manglers Of Metal"
+   ]
+  },
+  "War Despot": {
+   "Daemonflame Glaive": [
+    "’fight, You Scum!\""
+   ]
+  },
+  "Scourge of Aqshy Anointed Sentinels": {
+   "Thrice-cursed Glaive": [
+    "Zealous Acolytes"
+   ]
+  }
+ },
+ "unknown": {}
+}
