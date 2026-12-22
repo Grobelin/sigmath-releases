@@ -1,0 +1,35 @@
+{
+ "units": [
+  "ancient ghyrochs",
+  "beast smasher mega gargant",
+  "boss stompers",
+  "gatebreaker mega gargant",
+  "king brodd",
+  "kragnos the end of empires",
+  "kraken eater mega gargant",
+  "ma maegran chooser of the mighty",
+  "mancrusher gargant",
+  "rock hurlers",
+  "scourge of aqshy gatebreaker mega gargant",
+  "scourge of aqshy mancrusher gargant",
+  "scourge of ghyran kraken eater mega gargant",
+  "warstomper mega gargant"
+ ],
+ "abilities": {
+  "mancrusher gargant": "4f53cda18c",
+  "ma maegran chooser of the mighty": "4f53cda18c",
+  "king brodd": "4f53cda18c",
+  "ancient ghyrochs": "4f53cda18c",
+  "warstomper mega gargant": "4f53cda18c",
+  "beast smasher mega gargant": "4f53cda18c",
+  "gatebreaker mega gargant": "4f53cda18c",
+  "kraken eater mega gargant": "4f53cda18c",
+  "scourge of aqshy gatebreaker mega gargant": "4f53cda18c",
+  "boss stompers": "4f53cda18c",
+  "rock hurlers": "4f53cda18c",
+  "scourge of aqshy mancrusher gargant": "4f53cda18c",
+  "kragnos the end of empires": "4f53cda18c"
+ },
+ "auto": {},
+ "unknown": {}
+}

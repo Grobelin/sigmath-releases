@@ -1,0 +1,40 @@
+{
+ "units": [
+  "bone tithe nexus",
+  "gothizzar harvester",
+  "immortis guard",
+  "kainan s reapers",
+  "kavalos deathriders",
+  "kavalos war chariot",
+  "morghast archai",
+  "morghast harbingers",
+  "mortek crawler",
+  "mortek guard",
+  "mortek triaxes",
+  "mortis reapers",
+  "necropolis stalkers",
+  "scourge of aqshy mortis reapers",
+  "scourge of ghyran mortek guard",
+  "scourge of ghyran mortisan boneshaper",
+  "teratic cohort",
+  "the grand necromystic"
+ ],
+ "abilities": {
+  "mortek triaxes": "4f53cda18c",
+  "mortis reapers": "4f53cda18c",
+  "kavalos war chariot": "4f53cda18c",
+  "the grand necromystic": "4f53cda18c",
+  "teratic cohort": "4f53cda18c",
+  "kavalos deathriders": "4f53cda18c",
+  "immortis guard": "4f53cda18c",
+  "morghast archai": "4f53cda18c",
+  "morghast harbingers": "4f53cda18c",
+  "mortek guard": "4f53cda18c",
+  "necropolis stalkers": "4f53cda18c",
+  "scourge of aqshy mortis reapers": "4f53cda18c",
+  "gothizzar harvester": "4f53cda18c",
+  "mortek crawler": "4f53cda18c"
+ },
+ "auto": {},
+ "unknown": {}
+}

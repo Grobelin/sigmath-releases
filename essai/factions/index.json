@@ -1,0 +1,215 @@
+{
+ "format": 1,
+ "updated": "2026-12-22",
+ "factions": [
+  {
+   "id": "blades-of-khorne",
+   "name": "Blades of Khorne",
+   "file": "blades-of-khorne.json",
+   "version": "d276ec2db69e",
+   "date": "2026-12-22",
+   "units": 32
+  },
+  {
+   "id": "cities-of-sigmar",
+   "name": "Cities of Sigmar",
+   "file": "cities-of-sigmar.json",
+   "version": "b20bd3bbb8a5",
+   "date": "2026-12-22",
+   "units": 67
+  },
+  {
+   "id": "daughters-of-khaine",
+   "name": "Daughters of Khaine",
+   "file": "daughters-of-khaine.json",
+   "version": "d22e469d8214",
+   "date": "2026-12-02",
+   "units": 24
+  },
+  {
+   "id": "disciples-of-tzeentch",
+   "name": "Disciples of Tzeentch",
+   "file": "disciples-of-tzeentch.json",
+   "version": "2de286721c5a",
+   "date": "2026-12-22",
+   "units": 29
+  },
+  {
+   "id": "flesh-eater-courts",
+   "name": "Flesh-eater Courts",
+   "file": "flesh-eater-courts.json",
+   "version": "76f2d4323adc",
+   "date": "2026-12-22",
+   "units": 28
+  },
+  {
+   "id": "gloomspite-gitz",
+   "name": "Gloomspite Gitz",
+   "file": "gloomspite-gitz.json",
+   "version": "2f4e3535c360",
+   "date": "2026-12-22",
+   "units": 43
+  },
+  {
+   "id": "hedonites-of-slaanesh",
+   "name": "Hedonites of Slaanesh",
+   "file": "hedonites-of-slaanesh.json",
+   "version": "f41bf7566ffe",
+   "date": "2026-12-22",
+   "units": 32
+  },
+  {
+   "id": "helsmiths-of-hashut",
+   "name": "Helsmiths of Hashut",
+   "file": "helsmiths-of-hashut.json",
+   "version": "153ba0e451af",
+   "date": "2026-12-02",
+   "units": 18
+  },
+  {
+   "id": "idoneth-deepkin",
+   "name": "Idoneth Deepkin",
+   "file": "idoneth-deepkin.json",
+   "version": "67e8d5b06642",
+   "date": "2026-12-22",
+   "units": 22
+  },
+  {
+   "id": "ironjawz",
+   "name": "Ironjawz",
+   "file": "ironjawz.json",
+   "version": "e689dfe35382",
+   "date": "2026-12-02",
+   "units": 19
+  },
+  {
+   "id": "kharadron-overlords",
+   "name": "Kharadron Overlords",
+   "file": "kharadron-overlords.json",
+   "version": "758d7a009d56",
+   "date": "2026-12-22",
+   "units": 20
+  },
+  {
+   "id": "khazalite-holds",
+   "name": "Khazalite Holds",
+   "file": "khazalite-holds.json",
+   "version": "4c0552784bb9",
+   "date": "2026-12-22",
+   "units": 37
+  },
+  {
+   "id": "kruleboyz",
+   "name": "Kruleboyz",
+   "file": "kruleboyz.json",
+   "version": "514a8cfda5f2",
+   "date": "2026-12-22",
+   "units": 20
+  },
+  {
+   "id": "lumineth-realm-lords",
+   "name": "Lumineth Realm-lords",
+   "file": "lumineth-realm-lords.json",
+   "version": "876e42a64c01",
+   "date": "2026-12-22",
+   "units": 28
+  },
+  {
+   "id": "maggotkin-of-nurgle",
+   "name": "Maggotkin of Nurgle",
+   "file": "maggotkin-of-nurgle.json",
+   "version": "ada42d9af90d",
+   "date": "2026-12-22",
+   "units": 36
+  },
+  {
+   "id": "manifestations-generiques",
+   "name": "Manifestations génériques",
+   "file": "manifestations-generiques.json",
+   "version": "23867feb687a",
+   "date": "2026-12-02",
+   "units": 14,
+   "supplement": true
+  },
+  {
+   "id": "nighthaunt",
+   "name": "Nighthaunt",
+   "file": "nighthaunt.json",
+   "version": "6fde279a0d99",
+   "date": "2026-12-22",
+   "units": 28
+  },
+  {
+   "id": "ogor-mawtribes",
+   "name": "Ogor Mawtribes",
+   "file": "ogor-mawtribes.json",
+   "version": "785595eb491c",
+   "date": "2026-12-22",
+   "units": 36
+  },
+  {
+   "id": "ossiarch-bonereapers",
+   "name": "Ossiarch Bonereapers",
+   "file": "ossiarch-bonereapers.json",
+   "version": "c67709deb3a4",
+   "date": "2026-12-22",
+   "units": 30
+  },
+  {
+   "id": "seraphon",
+   "name": "Seraphon",
+   "file": "seraphon.json",
+   "version": "abb4827ada03",
+   "date": "2026-12-22",
+   "units": 36
+  },
+  {
+   "id": "skaven",
+   "name": "Skaven",
+   "file": "skaven.json",
+   "version": "2066be52bf80",
+   "date": "2026-12-22",
+   "units": 45
+  },
+  {
+   "id": "slaves-to-darkness",
+   "name": "Slaves to Darkness",
+   "file": "slaves-to-darkness.json",
+   "version": "a7ef1d7e416e",
+   "date": "2026-12-22",
+   "units": 51
+  },
+  {
+   "id": "sons-of-behemat",
+   "name": "Sons of Behemat",
+   "file": "sons-of-behemat.json",
+   "version": "59ae4071c63b",
+   "date": "2026-12-22",
+   "units": 13
+  },
+  {
+   "id": "soulblight-gravelords",
+   "name": "Soulblight Gravelords",
+   "file": "soulblight-gravelords.json",
+   "version": "6065fd25adf6",
+   "date": "2026-12-22",
+   "units": 38
+  },
+  {
+   "id": "stormcast-eternals",
+   "name": "Stormcast Eternals",
+   "file": "stormcast-eternals.json",
+   "version": "820da15fec6f",
+   "date": "2026-12-22",
+   "units": 64
+  },
+  {
+   "id": "sylvaneth",
+   "name": "Sylvaneth",
+   "file": "sylvaneth.json",
+   "version": "6ca824ad7e35",
+   "date": "2026-12-22",
+   "units": 26
+  }
+ ]
+}

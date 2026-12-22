@@ -1,0 +1,155 @@
+{
+ "units": [
+  "aggradon lancers",
+  "bastiladon with ark of sotek",
+  "bastiladon with solar engine",
+  "blessed tetaxi prophet of tepok",
+  "engine of the gods",
+  "hunters of huanchi",
+  "kroxigor",
+  "kroxigor warspawned",
+  "lord kroak",
+  "raptadon chargers",
+  "raptadon hunters",
+  "realmshaper engine",
+  "ripperdactyl chief",
+  "ripperdactyl riders",
+  "ripperdactyl riders 2 models",
+  "saurus astrolith bearer",
+  "saurus guard",
+  "saurus oldblood on carnosaur",
+  "saurus scar veteran",
+  "saurus scar veteran on aggradon",
+  "saurus scar veteran on carnosaur",
+  "saurus warriors",
+  "scourge of aqshy saurus scar veteran on aggradon",
+  "scourge of aqshy slann starmaster",
+  "scourge of ghyran saurus oldblood on carnosaur",
+  "skink oracle on troglodon",
+  "skink starpriest",
+  "skink starseer",
+  "skinks",
+  "slann starmaster",
+  "spawn of chotec",
+  "stegadon",
+  "stegadon chief",
+  "sunblood pack",
+  "terradon chief",
+  "terradon riders",
+  "terradon riders 2 models",
+  "terrawings",
+  "the jaws of itzl",
+  "the starblood stalkers"
+ ],
+ "abilities": {
+  "slann starmaster": "4f53cda18c",
+  "ripperdactyl chief": "4f53cda18c",
+  "saurus scar veteran on aggradon": "4f53cda18c",
+  "terradon chief": "4f53cda18c",
+  "scourge of aqshy saurus scar veteran on aggradon": "4f53cda18c",
+  "saurus astrolith bearer": "4f53cda18c",
+  "skink starpriest": "4f53cda18c",
+  "skink starseer": "4f53cda18c",
+  "sunblood pack": "4f53cda18c",
+  "scourge of aqshy slann starmaster": "4f53cda18c",
+  "saurus oldblood on carnosaur": "4f53cda18c",
+  "saurus scar veteran on carnosaur": "4f53cda18c",
+  "skink oracle on troglodon": "4f53cda18c",
+  "stegadon chief": "4f53cda18c",
+  "lord kroak": "4f53cda18c",
+  "spawn of chotec": "4f53cda18c",
+  "terrawings": "4f53cda18c",
+  "aggradon lancers": "4f53cda18c",
+  "raptadon chargers": "4f53cda18c",
+  "raptadon hunters": "4f53cda18c",
+  "ripperdactyl riders": "4f53cda18c",
+  "terradon riders": "4f53cda18c",
+  "kroxigor": "4f53cda18c",
+  "kroxigor warspawned": "4f53cda18c",
+  "saurus guard": "4f53cda18c",
+  "saurus warriors": "4f53cda18c",
+  "skinks": "4f53cda18c",
+  "bastiladon with ark of sotek": "4f53cda18c",
+  "bastiladon with solar engine": "4f53cda18c",
+  "engine of the gods": "4f53cda18c",
+  "stegadon": "4f53cda18c"
+ },
+ "auto": {
+  "Ripperdactyl Chief": {
+   "Ripperdactyl’s Jaws and Talons (Companion)": [
+    "Contre CAVALRY"
+   ]
+  },
+  "Saurus Scar-Veteran on Aggradon": {
+   "Relic Celestite Weapon": [
+    "Contre MONSTER"
+   ],
+   "Aggradon’s Jaws and Talons (Companion)": []
+  },
+  "Sunblood Pack": {
+   "Celestite Weapons": [
+    "Contre MONSTER"
+   ]
+  },
+  "Saurus Oldblood on Carnosaur": {
+   "Carnosaur’s Jaws and Claws (Companion)": []
+  },
+  "Saurus Scar-Veteran on Carnosaur": {
+   "Relic Celestite Weapon": [
+    "Contre MONSTER"
+   ],
+   "Carnosaur’s Jaws and Claws (Companion)": []
+  },
+  "Skink Oracle on Troglodon": {
+   "Troglodon’s Jaws and Claws (Companion)": []
+  },
+  "Stegadon Chief": {
+   "Howdah Heavy Weaponry (tir)": [],
+   "Skink Handlers’ Javelins (tir)": [],
+   "Chief’s Warspear": [],
+   "Stegadon’s Horns and Feet (Companion)": [
+    "A chargé"
+   ]
+  },
+  "Spawn of Chotec": {
+   "Glob of Flaming Acid (tir) (Companion)": []
+  },
+  "Aggradon Lancers": {
+   "Celestite Cavalry Weapon": [
+    "A chargé",
+    "Contre INFANTRY",
+    "A chargé contre INFANTRY"
+   ],
+   "Aggradon’s Jaws and Talons (Companion)": []
+  },
+  "Ripperdactyl Riders": {
+   "Moonstone Warspear": [
+    "A chargé"
+   ],
+   "Ripperdactyl’s Jaws and Talons (Companion)": [
+    "Contre CAVALRY"
+   ]
+  },
+  "Ripperdactyl Riders (2 figurines)": {
+   "Moonstone Warspear": [
+    "A chargé"
+   ],
+   "Ripperdactyl’s Jaws and Talons (Companion)": [
+    "Contre CAVALRY"
+   ]
+  },
+  "Kroxigor Warspawned": {
+   "Drakefang War-pick": [
+    "Contre MONSTER"
+   ],
+   "Starfang War-pick": [
+    "Contre MONSTER"
+   ]
+  },
+  "Stegadon": {
+   "Howdah Heavy Weaponry (tir)": [],
+   "Skink Handlers’ Javelins (tir)": []
+  }
+ },
+ "unknown": {}
+}
