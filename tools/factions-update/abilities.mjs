@@ -22,7 +22,7 @@ function double(s) {
 
 export const same = (a, b) => FIELDS.every((k) => String(a[k]) === String(b[k]));
 export const simple = (s) => s.toLowerCase().replace(/[’']/g, '').replace(/\([^)]*\)/g, ' ').replace(/[^a-z0-9]+/g, ' ').trim().replace(/^the /, '');
-const titleCase = (s) => s.toLowerCase().replace(/(^|[\s\-(])([a-zà-ÿ])/g, (_, a, b) => a + b.toUpperCase());
+const titleCase = (s) => s.toLowerCase().replace(/(^|[\s\-("‘“]|\s[’'])([a-zà-ÿ])/g, (_, a, b) => a + b.toUpperCase());
 
 /** Armes visées par « melee weapons », « Companion weapons », « Warpforged Blade »… (indices). */
 function select(weapons, spec, alsoCompanion) {

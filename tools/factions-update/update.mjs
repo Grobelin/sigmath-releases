@@ -34,6 +34,7 @@ const readJson = (p, d) => (fs.existsSync(p) ? JSON.parse(fs.readFileSync(p, 'ut
 fs.mkdirSync(STATE, { recursive: true });
 
 const missing = {};
+const unread = {}; // aptitude non comprise -> unités concernées
 const out = { changed: [], review: [], newUnits: [], abilities: [], errors: [], gw: [] };
 const hash = (x) => crypto.createHash('sha256').update(JSON.stringify(x)).digest('hex').slice(0, 10);
 const files = fs.readdirSync(DIR).filter((f) => f.endsWith('.json')).map((f) => f.slice(0, -5)).filter((f) => !SKIP.has(f) && (!ONLY || ONLY.includes(f))).sort();
@@ -63,7 +64,7 @@ for (const slug of files) {
       const seen = st?.unknown?.[key] ?? [];
       const fresh = unknown.filter((n) => !seen.includes(hash(p.abilities.filter((a) => a.name === n))));
       if (unknown.length) next.unknown[key] = unknown.map((n) => hash(p.abilities.filter((a) => a.name === n)));
-      if (fresh.length) out.abilities.push(`**${fname} / ${label}** : ${fresh.join(', ')} ([fiche](https://wahapedia.ru${p.link}))`);
+      for (const n of fresh) (unread[`**${fname}** : ${n}`] ??= []).push(`[${label}](https://wahapedia.ru${p.link.replace(/ /g, '%20')})`);
       next.abilities[key] = hash(p.abilities);
       if (st?.abilities?.[key] && st.abilities[key] !== next.abilities[key]) out.review.push(`**${fname} / ${label}** : le texte des aptitudes a changé ([fiche](https://wahapedia.ru${p.link}))`);
     };
@@ -99,6 +100,8 @@ for (const slug of files) {
 }
 
 for (const [f, a] of Object.entries(missing)) out.review.push(`**${f}** : fiche introuvable sur le site pour ${a.length} unité(s) (retirée, renommée, Legends ?) : ${a.join(', ')}`);
+
+for (const [a, u] of Object.entries(unread)) out.abilities.push(`${a} (${u.length} fiche${u.length > 1 ? 's' : ''}) : ${u.slice(0, 4).join(', ')}${u.length > 4 ? '…' : ''}`);
 
 // Veille Warhammer Community (page Téléchargements AoS) : signale les nouveaux articles.
 if (!arg('no-gw', false)) {

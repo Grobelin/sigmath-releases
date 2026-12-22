@@ -98,6 +98,7 @@ export function compareUnit(unit, page, auto = {}) {
   const byName = new Map(page.weapons.map((w, i) => [pageKey(w), i]));
   const keyOf = (w) => kindOf(w.name) + wName(w.name);
   const match = new Map();
+  const renamed = new Set();
   for (const w of unit.weapons) if (byName.has(keyOf(w))) match.set(w, byName.get(keyOf(w)));
   const used = new Set(match.values());
   const lost = unit.weapons.filter((w) => !match.has(w));
@@ -105,12 +106,12 @@ export function compareUnit(unit, page, auto = {}) {
   for (const [w, i] of renames(lost, fresh, page.weapons)) {
     const name = catalogName(page.weapons[i]) + (/ \(\d+ fig[^)]*\)/.exec(w.name)?.[0] ?? '');
     applied.push(`Arme renommée : « ${w.name} » → « ${name} »`);
-    w.name = name; match.set(w, i); used.add(i);
+    w.name = name; renamed.add(kindOf(name)); match.set(w, i); used.add(i);
     lost.splice(lost.indexOf(w), 1); fresh.splice(fresh.indexOf(i), 1);
   }
   // Disparue alors que la page propose d'autres armes du même type : remplacée. Sinon on garde et on signale.
   for (const w of lost) {
-    if (fresh.some((i) => page.weapons[i].kind === kindOf(w.name))) {
+    if (renamed.has(kindOf(w.name)) && kindOf(w.name) === 'M' || fresh.some((i) => page.weapons[i].kind === kindOf(w.name))) {
       unit.weapons.splice(unit.weapons.indexOf(w), 1);
       applied.push(`Arme retirée (remplacée) : « ${w.name} »`);
     } else review.push(`Arme « ${w.name} » introuvable sur la page (retirée ou renommée ?)`);
