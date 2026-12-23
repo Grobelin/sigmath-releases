@@ -1,6 +1,6 @@
 # Politique de confidentialité de SigMath / SigMath Privacy Policy
 
-*Dernière mise à jour : 7 décembre 2026 · Last updated: December 7, 2026*
+*Dernière mise à jour : 23 décembre 2026 · Last updated: December 23, 2026*
 
 ## Français
 
@@ -12,7 +12,7 @@
 - Aucune vente ni partage de données avec des tiers.
 
 ### Ce qui reste sur votre appareil
-Vos factions, unités, armées, combats, parties, la langue choisie et le fait d'avoir vu le guide sont enregistrés **uniquement sur votre téléphone**. Ils ne sont envoyés nulle part. Ils disparaissent si vous désinstallez l'application ou effacez ses données. La fonction d'export produit un texte que vous choisissez vous-même de partager.
+Vos factions, unités, armées, combats, parties, la langue choisie et le fait d'avoir vu le guide sont enregistrés **sur votre téléphone**. SigMath ne les envoie nulle part. Ils sont supprimés du téléphone si vous désinstallez l'application ou effacez ses données. Si la sauvegarde Android est activée sur votre téléphone, Android peut en conserver une copie dans votre compte Google et la restaurer à la réinstallation ; le développeur n'y a pas accès et ce réglage se gère dans les paramètres Android. La fonction d'export produit un texte que vous choisissez vous-même de partager.
 
 ### Connexions réseau
 - **Factions disponibles** : quand vous ouvrez cet écran ou installez une faction, l'application télécharge des fichiers de profils depuis un dépôt public GitHub (`github.com/Grobelin/sigmath-releases`). Aucune donnée vous concernant n'est envoyée ; comme pour tout site web, GitHub voit l'adresse IP de la connexion, selon [sa propre politique de confidentialité](https://docs.github.com/site-policy/privacy-policies/github-general-privacy-statement).
@@ -20,7 +20,7 @@ Vos factions, unités, armées, combats, parties, la langue choisie et le fait d
 - La version distribuée hors de Google Play (APK) vérifie en plus, via GitHub, si une nouvelle version existe.
 
 ### Autorisations
-SigMath demande uniquement l'accès à Internet (pour les factions disponibles). La version Google Play ne demande aucune autre autorisation.
+La version Google Play déclare l'accès à Internet (pour les factions disponibles) et la vibration (ajoutée par les outils de compilation, non utilisée). La version APK déclare en plus l'installation de paquets (pour installer une mise à jour, avec votre accord) ainsi que le stockage et l'affichage par-dessus d'autres applications (ajoutés par les outils de compilation, non utilisés).
 
 ### Enfants
 SigMath ne collecte aucune donnée et peut être utilisé par tous.
@@ -40,7 +40,7 @@ Si cette politique change, la date ci-dessus sera mise à jour. Pour toute quest
 - It never sells or shares data with third parties.
 
 ### What stays on your device
-Your factions, units, armies, combats, games, chosen language and whether you have seen the guide are stored **only on your phone** and are sent nowhere. They are removed if you uninstall the app or clear its data. The export feature produces text that you choose whether to share.
+Your factions, units, armies, combats, games, chosen language and whether you have seen the guide are stored **on your phone**. SigMath sends them nowhere. They are deleted from the phone if you uninstall the app or clear its data. If Android backup is enabled on your phone, Android may keep a copy in your Google account and restore it on reinstall; the developer has no access to it, and you control this in Android settings. The export feature produces text that you choose whether to share.
 
 ### Network connections
 - **Available factions**: when you open this screen or install a faction, the app downloads profile files from a public GitHub repository (`github.com/Grobelin/sigmath-releases`). No data about you is sent; as with any website, GitHub sees the connection's IP address, under [its own privacy statement](https://docs.github.com/site-policy/privacy-policies/github-general-privacy-statement).
@@ -48,7 +48,7 @@ Your factions, units, armies, combats, games, chosen language and whether you ha
 - The version distributed outside Google Play (APK) also checks via GitHub whether a new version exists.
 
 ### Permissions
-SigMath only asks for Internet access (for available factions). The Google Play version requests no other permission.
+The Google Play version declares Internet access (for available factions) and vibration (added by the build tools, not used). The APK version also declares package installation (to install an update, with your consent), plus storage and display over other apps (added by the build tools, not used).
 
 ### Children
 SigMath collects no data and can be used by everyone.
