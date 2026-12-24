@@ -1,37 +1,15 @@
-# SigMath
+# Données de factions pour SigMath
 
-**SigMath** est un calculateur de probabilités de dés pour **Warhammer Age of Sigmar**, gratuit, sans publicité et sans compte. Il répond à la question « que vais-je réellement infliger ? » avant de lancer un seul dé.
+Ce dépôt contient les profils de factions que l'application **SigMath** propose en téléchargement (dossier `factions/`), et l'outil qui les compare chaque lundi à leur source (dossier `tools/`).
 
-> Outil de fan non officiel, sans lien avec Games Workshop. Warhammer Age of Sigmar est une marque de Games Workshop Limited.
+**Vous cherchez l'application ?** Tout est ici : **[SigMath, présentation et téléchargement](https://github.com/Grobelin/sigmath-app#readme)**.
 
-## Ce que fait l'application
+- [Dernière version Android](https://github.com/Grobelin/sigmath-app/releases/latest)
+- [Politique de confidentialité](https://github.com/Grobelin/sigmath-app/blob/main/PRIVACY.md)
+- [Un bug, une idée ?](https://docs.google.com/forms/d/e/1FAIpQLSfQg2J5MNrwYzFHQm8iJSjOCardl2DX7F2vG51TBHdhoBWorQ/viewform)
 
-- **Combat** : touches, blessures, sauvegardes, Ward, dégâts, rend, critiques et modificateurs ; distribution complète des résultats (pas seulement la moyenne), probabilité de détruire une unité, figurines tuées.
-- **Bibliothèque** : vos factions, unités et armées, avec profils d'armes et groupes ; import/export de vos données.
-- **Factions téléchargeables** : 26 factions de profils prêts à l'emploi, mises à jour depuis cette page.
-- **Partie** : suivi du score d'une partie (battleplan, tactiques de bataille, 5 rounds, initiative).
-- **7 langues** : français, anglais, allemand, espagnol, italien, polonais, portugais (Brésil).
-- Fonctionne **hors ligne** ; vos données restent sur votre téléphone.
-
-## Téléchargement
-
-- **Google Play** : *(lien à ajouter à la publication)*
-- **APK Android** (mises à jour intégrées) : voir la [dernière version](https://github.com/Grobelin/sigmath-releases/releases/latest).
-
-## Un bug, une idée ?
-
-[Formulaire de retours](https://docs.google.com/forms/d/e/1FAIpQLSfQg2J5MNrwYzFHQm8iJSjOCardl2DX7F2vG51TBHdhoBWorQ/viewform) (ou depuis l'app : « Bug ou idée ? »).
-
-## Soutenir le projet
-
-SigMath est fait en famille, par passion, et ne sera jamais commercialisé : pas de publicité, pas d'achat, rien n'est verrouillé. Si l'application vous est utile, vous pouvez offrir un café au développeur sur [Ko-fi](https://ko-fi.com/sigmath). C'est entièrement libre et ne débloque rien.
-
-## Données et vie privée
-
-[Politique de confidentialité complète (FR / EN)](PRIVACY.md).
-
-SigMath ne collecte aucune donnée personnelle, n'a pas de compte et ne contient ni publicité ni outil de mesure. Armées et unités sont stockées uniquement sur votre appareil. L'application contacte GitHub seulement pour télécharger les profils de factions que vous demandez (et, dans la version APK, pour chercher une mise à jour).
+Les versions encore présentes dans les « Releases » de ce dépôt servent seulement aux téléphones qui ont la 2.8.0 ou une version plus ancienne : la 2.9.0 les conduit vers la nouvelle adresse.
 
 ## Mentions
 
-Les noms de factions, d'unités et de règles appartiennent à leurs propriétaires. Les profils sont saisis par le développeur à titre d'aide de jeu ; en cas de demande du détenteur des droits, ils seront retirés.
+Outil de fan non officiel, sans lien avec Games Workshop. Les noms de factions, d'unités et de règles appartiennent à leurs propriétaires. Ces profils sont une aide de jeu ; en cas de demande du détenteur des droits, ils seront retirés. L'application reste alors utilisable avec les fiches que chacun crée.
