@@ -27,5 +27,37 @@
   "scourge of ghyran akhelian thrallmaster",
   "scourge of ghyran namarti thralls",
   "volturnos high king of the deep"
- ]
+ ],
+ "abilities": {
+  "akhelian allopex": "61e286f0f7",
+  "abyssal tendril": "4822caf1ec",
+  "incarnate of the deep": "d752746fbc",
+  "volturnos high king of the deep": "11364ab9f4",
+  "eidolon of mathlann aspect of the sea": "869f8262f0",
+  "eidolon of mathlann aspect of the storm": "6f81e49078",
+  "akhelian king": "2c6103edcd",
+  "akhelian thrallmaster": "64560bff40",
+  "ikon of the sea": "92b7593581",
+  "ikon of the storm": "e6bea73baf",
+  "akhelian ishlaen guard": "22882019f3",
+  "akhelian morrsarr guard": "72cde40fc1",
+  "akhelian leviadon": "46399002af",
+  "namarti reavers": "0659cc3e5b",
+  "namarti thralls": "95e0989bd6",
+  "scourge of aqshy namarti reavers": "7996ad6a02",
+  "isharann soulrender": "4355889816",
+  "isharann soulscryer": "e2d7864341",
+  "isharann tidecaster": "b6477a59ae",
+  "scourge of aqshy isharann tidecaster": "8218db6912",
+  "lotann warden of the soul ledgers": "27c06f7a70",
+  "mathaela oracle of the abyss": "a28815cf5f"
+ },
+ "auto": {
+  "Akhelian Leviadon": {
+   "Leviadon’s Scythed Fins and Crushing Jaws (Companion)": [
+    "Endommagé (10+ dégâts)"
+   ]
+  }
+ },
+ "unknown": {}
 }
